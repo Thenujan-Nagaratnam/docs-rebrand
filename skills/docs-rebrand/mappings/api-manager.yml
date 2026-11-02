@@ -66,6 +66,8 @@ vars:
   # "WSO2 API Platform" in the APK product's full name, "WSO2 API Platform for Kubernetes". It keeps "API Platform" when {platform} changes.
   apk_platform: "{brand} API Platform"
   kubernetes_gateway: "{brand} Kubernetes Gateway"
+  # Replaces "WSO2 Choreo Connect". Set it to "Choreo Connect" to drop the brand.
+  choreo_connect: "{brand} Choreo Connect"
 
   # The API Platform cloud product name, and its lowercase form in repository names.
   cloud_codename: "Bijira"
@@ -169,10 +171,10 @@ masks:
 # label: optional words added to the commit subject in direct.py commits.
 rules:
   # --- legal entity ---
-  # Values the product itself defines, kept as they are: key manager types (WSO2-IS, WSO2-IS-7), the WSO2-Identity-User header, WSO2-ALL-TENANTS, the default realm WSO2.ORG, LDAP names (dc=wso2), server output and its setting (meta_server:WSO2, Server=WSO2 Carbon Server, server="WSO2 Carbon Server", the version service response), the "wso2" folder inside a product home (<SI_HOME>/wso2/server), default install folders (/Library/WSO2, C:\Program Files\WSO2), Integration Studio download names, link text that names a repository, as in [wso2-am-stripe-plugin](https://github.com/...), the container group in --chown=wso2carbon:wso2, Kibana dashboard IDs (wso2-mi-overall), Prometheus metric names (org_wso2_...), the Server: WSO2-PassThrough-HTTP header, wso2_com.xml (named after the wso2.com domain), and the wso2-docs GitHub org.
+  # Values the product itself defines, kept as they are: key manager types (WSO2-IS, WSO2-IS-7), the WSO2-Identity-User header, WSO2-ALL-TENANTS, the default realm WSO2.ORG, LDAP names (dc=wso2), server output and its setting (meta_server:WSO2, Server=WSO2 Carbon Server, Server: WSO2 Carbon Server, server="WSO2 Carbon Server", the version service response, Prometheus help text "WSO2 choreo connect ..."), the "wso2" folder inside a product home (<SI_HOME>/wso2/server), default install folders (/Library/WSO2, C:\Program Files\WSO2), Integration Studio download names, link text that names a repository, as in [wso2-am-stripe-plugin](https://github.com/...) or [wso2-am-stripe-plugin repository](https://github.com/...), the container group in --chown=wso2carbon:wso2, Kibana dashboard IDs (wso2-mi-overall), Prometheus metric names (org_wso2_...), the Server: WSO2-PassThrough-HTTP header, wso2_com.xml (named after the wso2.com domain), the wso2-docs GitHub org, "WSO2 Carbon Server" as a quoted or default header value, the log service names WSO2-APIM and WSO2-SYNAPSE, Java source paths (src/main/java/org/wso2/...), and user store domains such as WSO2.COM/user1.
   - id: product-values
     label: product values
-    find: '\bWSO2-(?:IS-7|IS|Identity-User|ALL-TENANTS)\b|\bWSO2\.ORG\b|(?i:(?<=dc=)wso2\b)|(?<=meta_server:)WSO2|(?<=Server=)WSO2(?= Carbon Server)|(?<=server=")WSO2(?= Carbon Server)|(?<=<return>)WSO2(?= API Manager-)|(?i:(?:(?<=_HOME>/)|(?<=_HOME\}/)|(?<=_HOME/))wso2)(?=/)|(?<=/Library/)WSO2(?=/)|(?<=Program Files\\)WSO2(?=\\)|\bWSO2(?=-Integration-Studio-\d)|(?<=\[)[\w.-]*wso2[\w.-]*(?=\]\(https?://)|(?<=--chown=wso2carbon:)wso2\b|\bwso2-mi-[\w-]+|(?<=\borg_)wso2(?=_)|\bWSO2(?=-PassThrough-HTTP)|\bwso2_com\.xml\b|\bwso2-docs(?=/WSO2_EI)'
+    find: '\bWSO2-(?:IS-7|IS|Identity-User|ALL-TENANTS)\b|\bWSO2\.ORG\b|(?i:(?<=dc=)wso2\b)|(?<=meta_server:)WSO2|(?<=Server=)WSO2(?= Carbon Server)|(?<=Server: )WSO2(?= Carbon Server)|(?<=help: ")WSO2(?= choreo connect)|(?<=server=")WSO2(?= Carbon Server)|(?<=<return>)WSO2(?= API Manager-)|(?i:(?:(?<=_HOME>/)|(?<=_HOME\}/)|(?<=_HOME/))wso2)(?=/)|(?<=/Library/)WSO2(?=/)|(?<=Program Files\\)WSO2(?=\\)|\bWSO2(?=-Integration-Studio-\d)|(?<=\[)[\w./-]*wso2[\w./-]*(?=\]\(https?://|[^\]\n]*\]\(https?://github\.com/)|(?<=--chown=wso2carbon:)wso2\b|\bwso2-mi-[\w-]+|(?<=\borg_)wso2(?=_)|\bWSO2(?=-PassThrough-HTTP)|\bwso2_com\.xml\b|\bwso2-docs(?=/WSO2_EI)|(?<=["“]|>)WSO2(?= Carbon Server)|(?<=&quot;)WSO2(?= Carbon Server)|(?<=server = ")WSO2(?= Carbon Server)|\bWSO2-(?:APIM|SYNAPSE)\b|(?<=org/)wso2(?=/)|\bWSO2\.COM\b'
     replace: '\g<0>'
     keep: true
   # Copyright footer ">WSO2</a> LLC": the company name goes inside the link and the legal entity type after it.
@@ -412,6 +414,10 @@ rules:
     find: '\bAPI Platform\b'
     replace: '{platform}'
     context: prose
+  # "WSO2 Choreo Connect" -> {choreo_connect}.
+  - id: choreo-connect
+    find: '\bWSO2 Choreo Connect\b'
+    replace: '{choreo_connect}'
   # "WSO2 Kubernetes Gateway" -> {kubernetes_gateway}.
   - id: kubernetes-gateway
     find: '\bWSO2 Kubernetes Gateway\b'
@@ -428,16 +434,16 @@ rules:
     replace: '{cloud_slug}'
 
   # --- whatever is left of the brand ---
-  # "WSO2" doing something, as in "WSO2 provides", "WSO2 hosts", "WSO2 and customers" -> {company}.
+  # "WSO2" doing something, as in "WSO2 provides", "WSO2 recommends", "WSO2 issues patches", "WSO2 and customers" -> {company}. "WSO2 supports" and "WSO2 has a default" describe the product, so they keep the brand.
   - id: company-acts
     label: as the company doing something
-    find: '(?<![\w./-])WSO2(?= (?:provides|hosts|runs|manages|publishes|handles|shipped|upgrades|offers|maintains|recommends|supports|releases|delivers|develops|owns|operates|gives|is|has|does|will|can|and)\b)'
+    find: '(?<![\w./-])WSO2(?= (?:provides?|hosts|runs|manages|publishes|handles|shipped|upgrades|offers|maintains|recommends|recommended|releases|delivers|develops|owns|operates|gives|issues|introduces|discusses|is|are|was|does|will|can|and|no longer|has (?:identified|done|deprecated|empirically|come|been))\b)'
     replace: '{company}'
     context: prose
-  # "WSO2" followed by punctuation or "to", as in "managed by WSO2," or "want WSO2 to host it" -> {company}. A line ending in "WSO2" is left to the brand rule, because a product name can wrap onto the next line.
+  # "WSO2" followed by punctuation or "to", as in "managed by WSO2," or "want WSO2 to host it" -> {company}. Also "We at WSO2" and "released by WSO2 after". Not after "or" (in lists such as "Google, or WSO2", the product) or "In" ("In WSO2, ..." means the products). A line ending in "WSO2" is left to the brand rule, because a product name can wrap onto the next line.
   - id: company-object
     label: as the company after a word such as by
-    find: '(?<![\w./-])WSO2(?=\)|<|[,.;:!?](?!\w)| (?:to|so|plus|or)\b)|(?<=name="author" content=")WSO2(?=")'
+    find: '(?<![\w./-])(?<!\bor )(?<!\bIn )WSO2(?=\)|<|[,.;:!?](?!\w)| (?:to|so|plus|or)\b)|(?<=\bby )WSO2(?= (?:after|before|in|for|on|at|with)\b)|(?<=\bWe at )WSO2\b|(?<=name="author" content=")WSO2(?=")'
     replace: '{company}'
     context: prose
   # "wso2" or "WSO2" at the end of a longer sample name in code, as in slwso2 and mailtoWSO2 -> {ident_lower} or {ident_upper}. Code value: stays the same unless the variable is changed.

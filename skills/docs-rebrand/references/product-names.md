@@ -91,6 +91,12 @@ To rename any of these differently, add a rule and a variable to `mappings/api-m
 | Ballerina | 32 | 46 |
 | Bijira | 37 | 0 |
 
+## API Manager docs: product name settings added later
+
+| Current | Variable | Note |
+| --- | --- | --- |
+| WSO2 Choreo Connect | `choreo_connect` | Set it to `Choreo Connect` to drop the brand. The lowercase "WSO2 choreo connect" only appears in Prometheus help text and stays |
+
 ## Decisions needed
 
 - Bijira: keep, or replace with `<brand> API Management Cloud`?

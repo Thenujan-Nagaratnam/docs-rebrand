@@ -60,8 +60,8 @@ Version worktrees go next to the clone, in `rebrand-worktrees/`, unless `DOCS_RE
    python3 ${CLAUDE_SKILL_DIR}/scripts/rebrand_version.py <site> <version> --build
    ```
 
-   This applies the names as one commit per rule, such as "Rebrand: replace "WSO2 API Manager" with "Acme API Manager"", then builds before and after. It must report 0 new warnings. Use `--no-commit` to leave the changes uncommitted instead.
-7. **Read the changes.** The checks can't tell whether a change is right. Go through every distinct change in the diff (`git diff --word-diff`), and look for link addresses that changed, product values (folders, file names, IDs, headers, metric names, server output) that changed, and company or brand forms that read wrong. Fix the rules and rerun from step 2.
+   This applies the names as one commit per rule, such as "Rebrand: replace "WSO2 API Manager" with "Acme API Manager"", then builds before and after. It must report 0 new warnings. Use `--no-commit` to leave the changes uncommitted instead. If the user keeps the names in a local file, pass it with `--names`. API Manager 4.1.0 and older don't build in the shared environment (they need Python 3.9 and their own `en/requirements.txt`), so build them separately or skip `--build`.
+7. **Read the changes.** The checks can't tell whether a change is right. Also confirm each branch sits on the latest upstream (`git rev-list --count HEAD..origin/<version>` is 0). Go through every distinct change in the diff (`git diff --word-diff`), and look for link addresses that changed, product values (folders, file names, IDs, headers, metric names, server output) that changed, and company or brand forms that read wrong. Fix the rules and rerun from step 2.
 8. **Report:** the branch, the number of commits, the files changed, the warning comparison, and anything that needs a decision. Don't push or open a pull request unless asked, and don't add a Co-Authored-By trailer to commits.
 
 ## Rules of thumb

@@ -53,6 +53,10 @@ It never pushes or opens a pull request.
 
 Each site gets a build environment in `~/.cache/docs-rebrand/` the first time it runs, which takes a few minutes.
 
+### Keep the names private
+
+To keep the final names out of the repository, put them in a local file, such as `~/.config/docs-rebrand/names.yml`, and pass it with `--names`.
+
 ### Update
 
 The final names live in `skills/docs-rebrand/names.yml` in this repository, so everyone gets them with the plugin. When the names or rules change, update your copy:
@@ -123,11 +127,12 @@ Page file names and URLs are never renamed.
 
 | Site and version | Status |
 | --- | --- |
-| API Platform `main` | Checks pass; changes read by hand; a test build had the same 43 warnings and 1,830 pages before and after |
-| API Manager 4.7.0 | Checks pass; changes read by hand; a test build had the same 85 warnings and 1,319 pages before and after |
-| API Manager `master`, 4.6.0 to 3.0.0 | Checks pass; changes read by hand |
+| API Platform `main` | Checks pass; changes read by hand; same build warnings before and after |
+| API Manager `master`, 4.6.0, 4.4.0, 4.2.0 | Checks pass; changes read by hand; same build warnings before and after |
+| API Manager 4.0.0, 3.1.0 | Checks pass; changes read by hand; same build warnings before and after with their own build environment (see below) |
+| API Manager 4.7.0, 4.5.0, 4.3.0, 4.1.0, 3.2.0, 3.0.0 | Checks pass; changes read by hand in an earlier round |
 
-Builds with `--build` use one environment per site. API Manager 3.0.0 and other old versions may need older theme packages, so their build can fail before the rebrand too.
+Builds with `--build` use one environment per site, with MkDocs 1.5.3. API Manager 4.1.0 and older pin MkDocs 1.0.4 and Material 4.5.1, which need Python 3.9 or older, so `--build` fails before the rebrand. Build those with their own `en/requirements.txt` in a Python 3.9 environment, plus `jinja2<3.1`, `markupsafe<2.1`, `click<8.1`, and `setuptools<70`.
 
 ## Files
 

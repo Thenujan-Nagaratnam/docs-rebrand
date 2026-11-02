@@ -204,10 +204,10 @@ masks:
 # label: optional words added to the commit subject in direct.py commits.
 # The heading-anchor rule is last so its commit follows the heading renames.
 rules:
-  # Values the product itself defines, kept as they are: the container user "wso2", the default log folder /var/log/wso2, the "wso2-crd" label value, GitHub references such as [wso2/gateway-controllers#307], and mirrored image paths.
+  # Values the product itself defines, kept as they are: the container user "wso2", the default log folder /var/log/wso2, the "wso2-crd" label value, GitHub references such as [wso2/gateway-controllers#307], mirrored image paths, the key manager type `wso2is`, and VS Code extension IDs in `code --install-extension WSO2.<name>`.
   - id: product-values
     label: product values
-    find: '(?<=user \(`)wso2(?=`\))|(?<=user \()wso2(?=\))|/var/log/wso2\b|(?<=restapi-target: )wso2-crd\b|(?<=restapi-target":")wso2-crd\b|(?<=\[)wso2(?=/[\w.-]+#\d+\])|(?<=registry\.company\.com/)wso2(?=/)'
+    find: '(?<=user \(`)wso2(?=`\))|(?<=user \()wso2(?=\))|/var/log/wso2\b|(?<=restapi-target: )wso2-crd\b|(?<=restapi-target":")wso2-crd\b|(?<=\[)wso2(?=/[\w.-]+#\d+\])|(?<=registry\.company\.com/)wso2(?=/)|(?<=`)wso2is(?=`)|(?<=install-extension )WSO2(?=\.)'
     replace: '\g<0>'
     keep: true
   # Copyright footer ">WSO2</a> LLC.": the company name goes inside the link and the legal entity type after it.
@@ -455,16 +455,16 @@ rules:
   - id: cloud-slug
     find: '(?i)bijira'
     replace: '{cloud_slug}'
-  # "WSO2" doing something, as in "WSO2 provides", "WSO2 hosts", "WSO2 and customers" -> {company}.
+  # "WSO2" doing something, as in "WSO2 provides", "WSO2 recommends", "WSO2 issues patches", "WSO2 and customers" -> {company}. "WSO2 supports" and "WSO2 has a default" describe the product, so they keep the brand.
   - id: company-acts
     label: as the company doing something
-    find: '(?<![\w./-])WSO2(?= (?:provides|hosts|runs|manages|publishes|handles|shipped|upgrades|offers|maintains|recommends|supports|releases|delivers|develops|owns|operates|gives|is|has|does|will|can|and)\b)'
+    find: '(?<![\w./-])WSO2(?= (?:provides?|hosts|runs|manages|publishes|handles|shipped|upgrades|offers|maintains|recommends|recommended|releases|delivers|develops|owns|operates|gives|issues|introduces|discusses|is|are|was|does|will|can|and|no longer|has (?:identified|done|deprecated|empirically|come|been))\b)'
     replace: '{company}'
     context: prose
-  # "WSO2" followed by punctuation or "to", as in "managed by WSO2," or "want WSO2 to host it" -> {company}. A line ending in "WSO2" is left to the brand rule, because a product name can wrap onto the next line.
+  # "WSO2" followed by punctuation or "to", as in "managed by WSO2," or "want WSO2 to host it" -> {company}. Also "We at WSO2" and "released by WSO2 after". Not after "or" (in lists such as "Google, or WSO2", the product) or "In" ("In WSO2, ..." means the products). A line ending in "WSO2" is left to the brand rule, because a product name can wrap onto the next line.
   - id: company-object
     label: as the company after a word such as by
-    find: '(?<![\w./-])WSO2(?=\)|<|[,.;:!?](?!\w)| (?:to|so|plus|or)\b)|(?<=name="author" content=")WSO2(?=")'
+    find: '(?<![\w./-])(?<!\bor )(?<!\bIn )WSO2(?=\)|<|[,.;:!?](?!\w)| (?:to|so|plus|or)\b)|(?<=\bby )WSO2(?= (?:after|before|in|for|on|at|with)\b)|(?<=\bWe at )WSO2\b|(?<=name="author" content=")WSO2(?=")'
     replace: '{company}'
     context: prose
   # Any "WSO2" still left inside code samples, such as sample display names -> {sample_brand}.
