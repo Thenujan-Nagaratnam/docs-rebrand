@@ -16,7 +16,7 @@ content_type: "overview"
 
 API Platform Cloud is next-generation, AI-native SaaS solution for full lifecycle API management, built to meet the demands of cloud-native and AI-driven ecosystems. Designed to simplify and accelerate API development, deployment, security, and monitoring, API Platform Cloud offers a unified control plane to manage all your APIs, whether they’re internal, external, or AI-powered, across hybrid and multi-cloud environments.
 
-Powered by the proven foundation of WSO2 API Manager and enriched with key innovations from Choreo, API Platform Cloud delivers a seamless developer experience, intelligent governance, and enterprise-grade scalability.
+Powered by the proven foundation of Choreo API Manager and enriched with key innovations from Choreo, API Platform Cloud delivers a seamless developer experience, intelligent governance, and enterprise-grade scalability.
 
 ## Key Capabilities of API Platform Cloud
 

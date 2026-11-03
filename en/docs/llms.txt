@@ -325,7 +325,7 @@
 
 ## API Manager
 
-- [API Manager Overview](https://wso2.com/api-platform/docs/api-manager/overview.md): WSO2 API Manager: the self-hosted full-stack product for on-premises and air-gapped deployments
+- [API Manager Overview](https://wso2.com/api-platform/docs/api-manager/overview.md): Choreo API Manager: the self-hosted full-stack product for on-premises and air-gapped deployments
 
 ## API Gateway (Standalone)
 
@@ -354,7 +354,7 @@
 - [Resources and Scaling](https://wso2.com/api-platform/docs/api-gateway/1.2.0/deployment/production-deployment/resources-and-scaling.md): Set CPU and memory resource limits, pod anti-affinity rules, Horizontal Pod Autoscaler, and Pod Disruption Budget for API Platform Gateway
 - [Deploy and Verify](https://wso2.com/api-platform/docs/api-gateway/1.2.0/deployment/production-deployment/deploy-and-verify.md): Install API Platform Gateway using Helm, verify that pods and services are healthy, and perform upgrade and rollback procedures
 - [Control Plane Connection](https://wso2.com/api-platform/docs/api-gateway/1.2.0/deployment/production-deployment/control-plane-connection.md): Connect the standalone gateway to the API Platform control plane
-- [Bottom-Up API Deployment](https://wso2.com/api-platform/docs/api-gateway/1.2.0/deployment/deploying-apis/bottom-up-api-deployment.md): Deploy REST APIs directly to API Platform Gateway and automatically sync them to on-prem WSO2 API Manager
+- [Bottom-Up API Deployment](https://wso2.com/api-platform/docs/api-gateway/1.2.0/deployment/deploying-apis/bottom-up-api-deployment.md): Deploy REST APIs directly to API Platform Gateway and automatically sync them to on-prem Choreo API Manager
 - [API Gateway Logging](https://wso2.com/api-platform/docs/api-gateway/1.2.0/observability/logging.md): Set up the logging stack for the standalone gateway using Fluent Bit for collection, OpenSearch for storage, and OpenSearch Dashboards for visualization
 - [API Gateway Traffic Logging](https://wso2.com/api-platform/docs/api-gateway/1.2.0/observability/traffic-logging.md): Emit a structured JSON log line for every request through API Platform Gateway to stdout, a rotating file, or a batched HTTP receiver, with configurable header/body capture, redaction, and CEL-derived custom properties
 - [API Gateway Tracing](https://wso2.com/api-platform/docs/api-gateway/1.2.0/observability/tracing/overview.md): Set up distributed tracing for the standalone gateway using an OpenTelemetry Collector and Jaeger

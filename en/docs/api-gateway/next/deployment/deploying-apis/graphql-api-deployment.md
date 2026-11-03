@@ -237,7 +237,7 @@ Deleting an API removes its definition and its API keys.
 
 If the gateway is connected to the API Control Plane, it also sends each GraphQL API that you deploy directly to the control plane. The control plane shows the API as **Gateway-managed**. You can view the API there, but you can't edit or deploy it from the control plane. For more information, see [Manage a GraphQL API](../../../../api-control-plane/next/graphql-apis/manage-graphql-api.md#gateway-managed-graphql-apis).
 
-The gateway sends the API only when `controller.controlplane.deployment_sync_enabled` is `true`, which is the default. It doesn't send GraphQL APIs to an on-premises WSO2 API Manager. For REST APIs and API Manager, see [Bottom-Up API Deployment Guide](bottom-up-api-deployment.md).
+The gateway sends the API only when `controller.controlplane.deployment_sync_enabled` is `true`, which is the default. It doesn't send GraphQL APIs to an on-premises Choreo API Manager. For REST APIs and API Manager, see [Bottom-Up API Deployment Guide](bottom-up-api-deployment.md).
 
 ## Related topics
 

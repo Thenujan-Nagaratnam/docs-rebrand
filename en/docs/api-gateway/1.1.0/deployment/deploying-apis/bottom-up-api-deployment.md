@@ -1,6 +1,6 @@
 ---
 title: "Bottom-Up API Deployment Guide"
-description: "Deploy REST APIs directly to API Platform Gateway and automatically sync them to on-prem WSO2 API Manager using bottom-up deployment."
+description: "Deploy REST APIs directly to API Platform Gateway and automatically sync them to on-prem Choreo API Manager using bottom-up deployment."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/1.1.0/deployment/deploying-apis/bottom-up-api-deployment/
 md_url: https://wso2.com/api-platform/docs/api-gateway/1.1.0/deployment/deploying-apis/bottom-up-api-deployment.md
 tags:

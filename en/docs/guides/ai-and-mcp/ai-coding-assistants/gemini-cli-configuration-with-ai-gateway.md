@@ -239,7 +239,7 @@ Google Gemini CLI will now send requests through WSO2 API Platform instead of di
 
 ### View API Analytics and Insights
 
-By routing Gemini CLI requests through the WSO2 API Manager AI Gateway, you automatically gain access to built-in analytics and reporting capabilities.
+By routing Gemini CLI requests through the Choreo API Manager AI Gateway, you automatically gain access to built-in analytics and reporting capabilities.
 
 WSO2 provides integrated analytics, powered by Moesif, and also supports integration with external tools such as the ELK stack (**Elasticsearch**, **Logstash**, **Kibana**) and Choreo Analytics.
 
@@ -253,7 +253,7 @@ For more information on Analytics, refer to the official [WSO2 API Platform Docu
 
 ### Implement Choreo AI Gateway Guardrails for Enhanced Control
 
-WSO2 API Manager AI Gateway guardrails enable granular control over the data exchanged between Gemini CLI and the Google Gemini API.
+Choreo API Manager AI Gateway guardrails enable granular control over the data exchanged between Gemini CLI and the Google Gemini API.
 
 By applying guardrails, you can enforce security and compliance policies.
 
@@ -267,7 +267,7 @@ For more information on AI Guardrails, refer to the official [WSO2 API Platform 
 
 ### Rate limiting at AI Gateway
 
-WSO2 API Manager AI Gateway supports request-based and token-based rate limiting for AI APIs. This allows you to control Gemini CLI usage when requests are routed through the Gateway.
+Choreo API Manager AI Gateway supports request-based and token-based rate limiting for AI APIs. This allows you to control Gemini CLI usage when requests are routed through the Gateway.
 
 For example, you can create an AI subscription policy with a limited request count or total token count, and apply it when subscribing to the Gemini API. Once Gemini CLI invokes the API through that subscription, the Gateway enforces the selected quota automatically. If the configured limit is exceeded, subsequent requests are throttled until the quota resets.
 
@@ -275,7 +275,7 @@ This helps control token consumption and avoid unexpected costs.
 
 The following screenshot illustrates Gemini CLI operating under a minute-level token limit, where requests are delayed until the quota is refreshed.
 
-[![Gemini CLI terminal showing a response about WSO2 API Manager documentation repository contents](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/gemini-cli/gemini-cli-rate-limit-example.png)](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/gemini-cli/gemini-cli-rate-limit-example.png)
+[![Gemini CLI terminal showing a response about Choreo API Manager documentation repository contents](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/gemini-cli/gemini-cli-rate-limit-example.png)](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/gemini-cli/gemini-cli-rate-limit-example.png)
 
 For more information on Rate Limiting and other policies, refer to the official [WSO2 API Platform documentation](https://wso2.com/api-platform/docs/ai-workspace/policies/overview/)
 
@@ -283,11 +283,11 @@ For more information on Rate Limiting and other policies, refer to the official 
 
 ### Multi-Model Routing
 
-WSO2 API Manager AI Gateway supports multi-model routing, allowing you to dynamically route requests to different AI models based on defined conditions or strategies.
+Choreo API Manager AI Gateway supports multi-model routing, allowing you to dynamically route requests to different AI models based on defined conditions or strategies.
 
 This is useful when working with Gemini CLI in scenarios such as fallback handling, load balancing, or cost optimization. Instead of sending all requests to a single model, the Gateway can intelligently distribute or reroute requests across multiple endpoints.
 
-For example, the following screenshot illustrates Gemini CLI being proxied through WSO2 API Manager AI Gateway, where the user explicitly requests the `gemini-3.1-pro-preview` model. Since this model has exceeded its usage limits, the request fails.
+For example, the following screenshot illustrates Gemini CLI being proxied through Choreo API Manager AI Gateway, where the user explicitly requests the `gemini-3.1-pro-preview` model. Since this model has exceeded its usage limits, the request fails.
 
 [![Gemini CLI terminal showing "Usage limit reached for all Pro models" error after requesting gemini-3.1-pro-preview](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/gemini-cli/gemini-cli-multi-model-routing-example-1.png)](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/gemini-cli/gemini-cli-multi-model-routing-example-1.png)
 
@@ -303,7 +303,7 @@ For more information on Multi-Model Routing, refer to the official [WSO2 API Pla
 
 ### Prompt Decorator
 
-WSO2 API Manager AI Gateway supports Prompt Decorators, which allow you to modify or enrich prompts before they are sent to the backend AI provider. This is useful for enforcing consistent instructions, adding system-level context, or guiding model behavior without requiring changes in the client application.
+Choreo API Manager AI Gateway supports Prompt Decorators, which allow you to modify or enrich prompts before they are sent to the backend AI provider. This is useful for enforcing consistent instructions, adding system-level context, or guiding model behavior without requiring changes in the client application.
 
 As a simple example, you can configure a Prompt Decorator in the request flow to prepend a system instruction to all incoming prompts:
 

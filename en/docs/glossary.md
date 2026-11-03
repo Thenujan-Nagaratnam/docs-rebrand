@@ -42,7 +42,7 @@ For more information, see the [AI Workspace overview](ai-workspace/1.0.0/overvie
 
 ### API Control Plane
 
-In the API Control Plane, you design, publish, version, and govern APIs through a web UI or configuration files. The API Control Plane distributes policies to all connected gateways, and the gateways enforce those policies. API Platform Cloud and WSO2 API Manager both include the API Control Plane.
+In the API Control Plane, you design, publish, version, and govern APIs through a web UI or configuration files. The API Control Plane distributes policies to all connected gateways, and the gateways enforce those policies. API Platform Cloud and Choreo API Manager both include the API Control Plane.
 
 For more information, see [Platform components](index.md#platform-components).
 
@@ -126,7 +126,7 @@ For more information, see [Data planes](cloud/bijira-concepts/data-planes.md).
 In a developer portal, consumers discover and subscribe to APIs. The term refers to different components:
 
 - **API Platform Cloud:** the Cloud documentation uses Developer Portal for its version of the [API Portal](#api-portal).
-- **WSO2 API Manager:** API Manager includes its own Developer Portal in its self-hosted control plane.
+- **Choreo API Manager:** API Manager includes its own Developer Portal in its self-hosted control plane.
 
 For more information, see [API Portal](#api-portal) and the [API Manager overview](api-manager/overview.md).
 

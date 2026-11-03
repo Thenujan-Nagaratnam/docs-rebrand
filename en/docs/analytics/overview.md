@@ -36,7 +36,7 @@ For self-hosted Platform API and AI gateways, follow these instructions:
 * [Moesif Analytics in API Gateway](../api-gateway/1.2.0/analytics/moesif-analytics.md)  
 * [Moesif Analytics in AI Gateway](../ai-gateway/1.2.0/analytics/moesif-analytics.md) 
 
-### Self-Managed WSO2 API Manager
+### Self-Managed Choreo API Manager
 
 Follow the instructions in [Moesif Analytics Integration in API Manager docs](https://apim.docs.wso2.com/en/latest/monitoring/api-analytics/moesif-analytics/moesif-integration-guide/).
 
