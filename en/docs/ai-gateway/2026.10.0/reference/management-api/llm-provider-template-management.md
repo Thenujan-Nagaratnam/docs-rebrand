@@ -1,6 +1,6 @@
 ---
 title: "Management API: LLM Provider Template Management"
-description: "REST API reference for creating, listing, updating, and deleting LLM provider templates in API Platform Gateway."
+description: "REST API reference for creating, listing, updating, and deleting LLM provider templates in Choreo API Gateway."
 canonical_url: https://wso2.com/api-platform/docs/ai-gateway/2026.10.0/reference/management-api/llm-provider-template-management/
 md_url: https://wso2.com/api-platform/docs/ai-gateway/2026.10.0/reference/management-api/llm-provider-template-management.md
 tags:

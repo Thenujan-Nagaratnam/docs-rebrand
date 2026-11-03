@@ -14,7 +14,7 @@ content_type: "overview"
 
 # Choreo Kubernetes Gateway (V2.0.0)
 
-API Platform Gateway is the latest evolution of the WSO2 Kubernetes gateway experience.  
+Choreo API Gateway is the latest evolution of the WSO2 Kubernetes gateway experience.  
 If you are coming from WSO2 Kubernetes gateway `1.3.0`, treat this as the successor track with a broader API Platform integration model and improved Kubernetes-native workflows.
 
 - Previous generation (reference): [APK 1.3.0 docs](https://apk.docs.wso2.com/en/latest/)

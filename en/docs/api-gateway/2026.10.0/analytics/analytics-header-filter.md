@@ -1,6 +1,6 @@
 ---
 title: "Analytics Header Filter Policy"
-description: "Control which request and response headers are captured in analytics using allow or deny mode in API Platform Gateway."
+description: "Control which request and response headers are captured in analytics using allow or deny mode in Choreo API Gateway."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/2026.10.0/analytics/analytics-header-filter/
 md_url: https://wso2.com/api-platform/docs/api-gateway/2026.10.0/analytics/analytics-header-filter.md
 tags:

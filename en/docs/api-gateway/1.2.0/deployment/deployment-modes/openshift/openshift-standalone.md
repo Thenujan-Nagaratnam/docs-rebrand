@@ -1,6 +1,6 @@
 ---
 title: "Deploy on OpenShift in Standalone Mode"
-description: "Install API Platform Gateway on Red Hat OpenShift with the gateway Helm chart, and expose its APIs through OpenShift Routes."
+description: "Install Choreo API Gateway on Red Hat OpenShift with the gateway Helm chart, and expose its APIs through OpenShift Routes."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/1.2.0/deployment/deployment-modes/openshift/openshift-standalone/
 md_url: https://wso2.com/api-platform/docs/api-gateway/1.2.0/deployment/deployment-modes/openshift/openshift-standalone.md
 tags:
@@ -14,9 +14,9 @@ last_updated: 2026-10-24
 content_type: "how-to"
 ---
 
-# Deploy API Platform Gateway on OpenShift in standalone mode
+# Deploy Choreo API Gateway on OpenShift in standalone mode
 
-This guide explains how to run API Platform Gateway on Red Hat OpenShift with the gateway Helm chart only, without the Gateway Operator. It's intended for platform engineers who deploy and operate the gateway.
+This guide explains how to run Choreo API Gateway on Red Hat OpenShift with the gateway Helm chart only, without the Gateway Operator. It's intended for platform engineers who deploy and operate the gateway.
 
 Gateway artifacts can be deployed on OpenShift using the same Helm charts, Docker images, and configuration model as standard Kubernetes deployments. By default, OpenShift may assign a random UID to the container process within the project's permitted range. Containers typically run with GID 0 (the root group), allowing applications to access files and directories with appropriate group permissions without requiring root privileges. When deploying gateway artifacts, ensure that the pod and container security contexts configured through the Helm chart values are compatible with the Security Context Constraints (SCCs) enforced by your OpenShift cluster. Review the [Security context](#security-context) section for configuration guidance.
 

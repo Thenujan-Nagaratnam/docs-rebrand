@@ -1,6 +1,6 @@
 ---
 title: "Minimum resource requirements"
-description: "Baseline CPU and memory requirements for API Platform Gateway setup and production planning."
+description: "Baseline CPU and memory requirements for Choreo API Gateway setup and production planning."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/1.2.0/setup/resource-requirement/
 md_url: https://wso2.com/api-platform/docs/api-gateway/1.2.0/setup/resource-requirement.md
 tags:
@@ -14,7 +14,7 @@ content_type: "reference"
 
 # Minimum resource requirements
 
-Use these values as the minimum baseline when you plan API Platform Gateway capacity.
+Use these values as the minimum baseline when you plan Choreo API Gateway capacity.
 
 ## Minimum baseline for Kubernetes
 

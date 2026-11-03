@@ -1,6 +1,6 @@
 ---
 title: "Immutable Gateway"
-description: "Run API Platform Gateway in immutable mode, loading API configurations from files at startup for GitOps and immutable infrastructure workflows."
+description: "Run Choreo API Gateway in immutable mode, loading API configurations from files at startup for GitOps and immutable infrastructure workflows."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/2026.10.0/deployment/deployment-modes/immutable-gateway/
 md_url: https://wso2.com/api-platform/docs/api-gateway/2026.10.0/deployment/deployment-modes/immutable-gateway.md
 tags:
@@ -14,7 +14,7 @@ content_type: "how-to"
 
 # Immutable Gateway (V4.0.0)
 
-This guide explains how to run the API Platform Gateway in **immutable mode**, where API configurations are loaded from files at startup instead of being managed through the REST API.
+This guide explains how to run the Choreo API Gateway in **immutable mode**, where API configurations are loaded from files at startup instead of being managed through the REST API.
 
 Immutable Gateway is the latest evolution of the Micro Gateway experience.  
 If you are coming from Micro Gateway `3.2.x`, treat this as the successor track with enhanced API Platform integration, cloud-native deployment patterns, and improved artifact management workflows.

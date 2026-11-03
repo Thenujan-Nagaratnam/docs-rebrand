@@ -49,7 +49,7 @@ docker --version
 docker compose version
 ```
 
-<!-- Replace ${version} with the actual release version of the API Platform Gateway. -->
+<!-- Replace ${version} with the actual release version of the Choreo API Gateway. -->
 ```bash
 # Download distribution.
 wget https://github.com/wso2/api-platform/releases/download/ai-gateway/v1.1.0/wso2apip-ai-gateway-1.1.0.zip
@@ -88,7 +88,7 @@ curl http://localhost:9094/health
 
 ## Deploy an OpenAI LLM provider configuration
 
-The API Platform Gateway currently includes first-class support for the OpenAI LLM provider. As a platform administrator, replace `<openai-apikey>` with your openai API key and run the following command to deploy a sample OpenAI LLM provider.
+The Choreo API Gateway currently includes first-class support for the OpenAI LLM provider. As a platform administrator, replace `<openai-apikey>` with your openai API key and run the following command to deploy a sample OpenAI LLM provider.
 
 ```bash
 curl -X POST http://localhost:9090/api/management/v0.9/llm-providers \

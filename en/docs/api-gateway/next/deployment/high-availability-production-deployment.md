@@ -1,6 +1,6 @@
 ---
 title: "High-Availability Production Deployment"
-description: "Deploy API Platform Gateway in a highly available, production-grade configuration on Kubernetes with Helm, an external database (PostgreSQL or SQL Server), and replicated workloads."
+description: "Deploy Choreo API Gateway in a highly available, production-grade configuration on Kubernetes with Helm, an external database (PostgreSQL or SQL Server), and replicated workloads."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/next/deployment/high-availability-production-deployment/
 md_url: https://wso2.com/api-platform/docs/api-gateway/next/deployment/high-availability-production-deployment.md
 tags:
@@ -15,7 +15,7 @@ content_type: "how-to"
 
 # High-Availability Production Deployment
 
-This guide covers deploying the API Platform Gateway in a production-grade, highly available configuration using Helm on Kubernetes. Security is hardened, an external database (PostgreSQL or SQL Server) backs the deployment state, and workloads are replicated across nodes.
+This guide covers deploying the Choreo API Gateway in a production-grade, highly available configuration using Helm on Kubernetes. Security is hardened, an external database (PostgreSQL or SQL Server) backs the deployment state, and workloads are replicated across nodes.
 
 ## Prerequisites
 

@@ -1,6 +1,6 @@
 ---
 title: "Prometheus Queries"
-description: "Useful PromQL queries for monitoring API Platform Gateway controller, router, and policy engine metrics."
+description: "Useful PromQL queries for monitoring Choreo API Gateway controller, router, and policy engine metrics."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/1.2.0/observability/metrics/prometheus-queries/
 md_url: https://wso2.com/api-platform/docs/api-gateway/1.2.0/observability/metrics/prometheus-queries.md
 tags:

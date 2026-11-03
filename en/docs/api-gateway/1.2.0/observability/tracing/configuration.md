@@ -1,6 +1,6 @@
 ---
 title: "Tracing Configuration Options"
-description: "Configure distributed tracing for API Platform Gateway: sampling rates, OTLP collector endpoints, and batch export settings."
+description: "Configure distributed tracing for Choreo API Gateway: sampling rates, OTLP collector endpoints, and batch export settings."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/1.2.0/observability/tracing/configuration/
 md_url: https://wso2.com/api-platform/docs/api-gateway/1.2.0/observability/tracing/configuration.md
 tags:

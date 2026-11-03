@@ -1,6 +1,6 @@
 ---
 title: "Distributed Tracing Overview"
-description: "Overview of the distributed tracing architecture for API Platform Gateway: how components export traces through the OpenTelemetry Collector to Jaeger."
+description: "Overview of the distributed tracing architecture for Choreo API Gateway: how components export traces through the OpenTelemetry Collector to Jaeger."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/next/observability/tracing/overview/
 md_url: https://wso2.com/api-platform/docs/api-gateway/next/observability/tracing/overview.md
 tags:
@@ -14,7 +14,7 @@ content_type: "concept"
 
 # Gateway Tracing
 
-This guide explains how to implement and configure distributed tracing for the API Platform Gateway components.
+This guide explains how to implement and configure distributed tracing for the Choreo API Gateway components.
 
 ## Overview
 

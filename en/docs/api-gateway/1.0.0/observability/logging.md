@@ -1,6 +1,6 @@
 ---
 title: "Configure Centralized Logging"
-description: "Set up centralized log collection for API Platform Gateway using Fluent Bit, OpenSearch, and OpenSearch Dashboards."
+description: "Set up centralized log collection for Choreo API Gateway using Fluent Bit, OpenSearch, and OpenSearch Dashboards."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/1.0.0/observability/logging/
 md_url: https://wso2.com/api-platform/docs/api-gateway/1.0.0/observability/logging.md
 tags:
@@ -14,7 +14,7 @@ content_type: "how-to"
 
 # Gateway Logging
 
-This guide explains how to implement and configure logging for the API Platform Gateway components.
+This guide explains how to implement and configure logging for the Choreo API Gateway components.
 
 ## Overview
 

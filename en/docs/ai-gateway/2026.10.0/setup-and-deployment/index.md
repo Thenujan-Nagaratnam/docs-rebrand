@@ -36,7 +36,7 @@ Set the gateway's own configuration and give it a database to persist against.
 
 | Page | What it covers |
 |------|----------------|
-| [Gateway configuration and environment interpolation](configuration.md) | How the API Platform Gateway loads its `config.toml`, injects environment values through interpolation tokens, and bootstraps required keys and certificates. |
+| [Gateway configuration and environment interpolation](configuration.md) | How the Choreo API Gateway loads its `config.toml`, injects environment values through interpolation tokens, and bootstraps required keys and certificates. |
 | [Set up the database](database-setup.md) | Create the database and apply the Gateway Controller schema for PostgreSQL or SQL Server before starting the Choreo AI Gateway. |
 
 ## Secure the gateway

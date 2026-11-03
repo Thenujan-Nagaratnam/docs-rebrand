@@ -17,7 +17,7 @@ content_type: "how-to"
 
 # Gateway logs
 
-This guide explains how to implement and configure logging for the API Platform Gateway components.
+This guide explains how to implement and configure logging for the Choreo API Gateway components.
 
 ## Overview
 

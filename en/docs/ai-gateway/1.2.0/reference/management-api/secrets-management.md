@@ -1,6 +1,6 @@
 ---
 title: "Management API: Secrets Management"
-description: "REST API reference for creating, listing, retrieving, updating, and deleting secrets in API Platform Gateway."
+description: "REST API reference for creating, listing, retrieving, updating, and deleting secrets in Choreo API Gateway."
 canonical_url: https://wso2.com/api-platform/docs/ai-gateway/1.2.0/reference/management-api/secrets-management/
 md_url: https://wso2.com/api-platform/docs/ai-gateway/1.2.0/reference/management-api/secrets-management.md
 tags:

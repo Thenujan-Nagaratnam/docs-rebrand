@@ -1,6 +1,6 @@
 ---
 title: "Metrics Best Practices and Troubleshooting"
-description: "Best practices for correlating API Platform Gateway metrics with logs and traces, and guidance for troubleshooting common metrics issues."
+description: "Best practices for correlating Choreo API Gateway metrics with logs and traces, and guidance for troubleshooting common metrics issues."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/2026.10.0/observability/metrics/best-practices-and-troubleshooting/
 md_url: https://wso2.com/api-platform/docs/api-gateway/2026.10.0/observability/metrics/best-practices-and-troubleshooting.md
 tags:

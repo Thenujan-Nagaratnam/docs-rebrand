@@ -1,6 +1,6 @@
 ---
 title: "Gateway Controller Management API"
-description: "Overview of the API Platform Gateway Controller REST API for managing REST APIs, MCP proxies, LLM providers, certificates, and secrets."
+description: "Overview of the Choreo API Gateway Controller REST API for managing REST APIs, MCP proxies, LLM providers, certificates, and secrets."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/1.2.0/gateway-controller-management-api/overview/
 md_url: https://wso2.com/api-platform/docs/api-gateway/1.2.0/gateway-controller-management-api/overview.md
 tags:

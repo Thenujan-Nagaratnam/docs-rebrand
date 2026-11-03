@@ -1,6 +1,6 @@
 ---
 title: "Deploy with the Kubernetes Gateway Operator"
-description: "Deploy API Platform Gateway on Kubernetes using the operator with APIGateway and RestApi CRDs, or using the standard Kubernetes Gateway API with HTTPRoute."
+description: "Deploy Choreo API Gateway on Kubernetes using the operator with APIGateway and RestApi CRDs, or using the standard Kubernetes Gateway API with HTTPRoute."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/1.0.0/deployment/deployment-modes/kubernetes/gateway-operator/
 md_url: https://wso2.com/api-platform/docs/api-gateway/1.0.0/deployment/deployment-modes/kubernetes/gateway-operator.md
 tags:
@@ -13,7 +13,7 @@ last_updated: 2026-06-17
 content_type: "how-to"
 ---
 
-# Kubernetes Operator for API Platform Gateway
+# Kubernetes Operator for Choreo API Gateway
 
 The Choreo API Gateway Operator enables native Kubernetes deployment using a GitOps-friendly, operator-based model. It manages the full lifecycle of API gateways and REST APIs. You can use **either** platform CRDs **or** the **Kubernetes Gateway API** on the same operator build.
 

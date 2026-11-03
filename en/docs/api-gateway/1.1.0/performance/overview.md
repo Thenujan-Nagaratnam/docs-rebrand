@@ -1,5 +1,5 @@
 ---
-title: "API Platform Gateway Performance"
+title: "Choreo API Gateway Performance"
 description: "Review Choreo API Gateway performance test methodology, deployment architecture, metrics, and benchmark results for two-CPU and four-CPU gateway runtime configurations."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/1.1.0/performance/overview/
 md_url: https://wso2.com/api-platform/docs/api-gateway/1.1.0/performance/overview.md
@@ -13,7 +13,7 @@ last_updated: 2026-07-01
 content_type: "overview"
 ---
 
-# API Platform Gateway Performance
+# Choreo API Gateway Performance
 
 The performance of the Choreo API Gateway was evaluated using the following APIs, both of which invoke a simple Netty HTTP Echo Service. As the name suggests, the Netty service echoes back any request it receives.
 

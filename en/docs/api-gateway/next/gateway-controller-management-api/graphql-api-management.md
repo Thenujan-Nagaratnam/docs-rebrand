@@ -1,6 +1,6 @@
 ---
 title: "Management API: GraphQL API Management"
-description: "REST API reference for creating, listing, updating, and deleting GraphQL API configurations and their API keys in API Platform Gateway."
+description: "REST API reference for creating, listing, updating, and deleting GraphQL API configurations and their API keys in Choreo API Gateway."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/next/gateway-controller-management-api/graphql-api-management/
 md_url: https://wso2.com/api-platform/docs/api-gateway/next/gateway-controller-management-api/graphql-api-management.md
 tags:

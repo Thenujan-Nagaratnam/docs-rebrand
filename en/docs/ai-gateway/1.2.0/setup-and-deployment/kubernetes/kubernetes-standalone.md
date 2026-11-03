@@ -12,9 +12,9 @@ last_updated: 2026-10-21
 content_type: "how-to"
 ---
 
-# API Platform Gateway - Kubernetes Standalone Mode
+# Choreo API Gateway - Kubernetes Standalone Mode
 
-This guide explains how to run API Platform Gateway in **Standalone Mode** using the gateway Helm chart only (without the Gateway Operator).
+This guide explains how to run Choreo API Gateway in **Standalone Mode** using the gateway Helm chart only (without the Gateway Operator).
 
 Standalone mode is recommended when you want:
 
@@ -26,7 +26,7 @@ For mode selection and architecture context, see [Choreo Kubernetes Gateway depl
 
 ## What Gets Deployed
 
-The gateway chart deploys the runtime components used by API Platform Gateway (controller and gateway runtime workloads) from chart templates and values.
+The gateway chart deploys the runtime components used by Choreo API Gateway (controller and gateway runtime workloads) from chart templates and values.
 
 Chart reference:
 

@@ -1,6 +1,6 @@
 ---
 title: "GraphQL APIs overview"
-description: "Expose a GraphQL backend through the API Platform Gateway and manage its schema, policies, deployments, and API keys from the API Control Plane."
+description: "Expose a GraphQL backend through the Choreo API Gateway and manage its schema, policies, deployments, and API keys from the API Control Plane."
 canonical_url: https://wso2.com/api-platform/docs/api-control-plane/next/graphql-apis/overview/
 md_url: https://wso2.com/api-platform/docs/api-control-plane/next/graphql-apis/overview.md
 tags:
@@ -13,7 +13,7 @@ content_type: "overview"
 
 # GraphQL APIs overview
 
-A GraphQL API in the API Control Plane exposes a GraphQL backend through the API Platform Gateway. You define the API once in the control plane, then deploy it to one or more gateways. This guide is for API developers and platform teams who manage GraphQL backends.
+A GraphQL API in the API Control Plane exposes a GraphQL backend through the Choreo API Gateway. You define the API once in the control plane, then deploy it to one or more gateways. This guide is for API developers and platform teams who manage GraphQL backends.
 
 GraphQL uses a single endpoint and a typed schema. Clients send a query or mutation that names exactly the fields they need, and the backend returns only those fields.
 

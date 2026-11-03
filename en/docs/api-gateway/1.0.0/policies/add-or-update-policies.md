@@ -1,6 +1,6 @@
 ---
 title: "Add or Update Policies in a Gateway"
-description: "Add a Policy Hub or local policy to an API Platform Gateway, or update a policy to a different version, by editing build.yaml and rebuilding the image."
+description: "Add a Policy Hub or local policy to a Choreo API Gateway, or update a policy to a different version, by editing build.yaml and rebuilding the image."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/1.0.0/policies/add-or-update-policies/
 md_url: https://wso2.com/api-platform/docs/api-gateway/1.0.0/policies/add-or-update-policies.md
 tags:

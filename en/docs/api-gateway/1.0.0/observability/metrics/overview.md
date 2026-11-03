@@ -1,6 +1,6 @@
 ---
 title: "Gateway Metrics"
-description: "Configure metrics collection for API Platform Gateway components using Prometheus and Grafana, with reference dashboards and alerting."
+description: "Configure metrics collection for Choreo API Gateway components using Prometheus and Grafana, with reference dashboards and alerting."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/1.0.0/observability/metrics/overview/
 md_url: https://wso2.com/api-platform/docs/api-gateway/1.0.0/observability/metrics/overview.md
 tags:
@@ -14,7 +14,7 @@ content_type: "how-to"
 
 # Gateway Metrics
 
-This guide explains how to implement and configure metrics collection for the API Platform Gateway components.
+This guide explains how to implement and configure metrics collection for the Choreo API Gateway components.
 
 ## Overview
 

@@ -1,6 +1,6 @@
 ---
 title: "Management API: LLM Proxy Management"
-description: "REST API reference for creating, listing, updating, and deleting LLM proxy configurations and API keys in API Platform Gateway."
+description: "REST API reference for creating, listing, updating, and deleting LLM proxy configurations and API keys in Choreo API Gateway."
 canonical_url: https://wso2.com/api-platform/docs/ai-gateway/next/reference/management-api/llm-proxy-management/
 md_url: https://wso2.com/api-platform/docs/ai-gateway/next/reference/management-api/llm-proxy-management.md
 tags:

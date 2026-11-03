@@ -1,6 +1,6 @@
 ---
 title: "Deploy a GraphQL API to the Gateway"
-description: "Deploy, secure, update, and remove GraphQL APIs directly on API Platform Gateway with the gateway controller management API or the ap CLI, without a control plane."
+description: "Deploy, secure, update, and remove GraphQL APIs directly on Choreo API Gateway with the gateway controller management API or the ap CLI, without a control plane."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/next/deployment/deploying-apis/graphql-api-deployment/
 md_url: https://wso2.com/api-platform/docs/api-gateway/next/deployment/deploying-apis/graphql-api-deployment.md
 tags:
@@ -14,7 +14,7 @@ content_type: "how-to"
 
 # Deploy a GraphQL API to the Gateway
 
-You can deploy a GraphQL API directly to API Platform Gateway, without an API Control Plane. You describe the API in a `GraphQLApi` YAML file and send it to the gateway controller, either with the management API or with the `ap` CLI. The gateway starts serving the API as soon as you deploy it.
+You can deploy a GraphQL API directly to Choreo API Gateway, without an API Control Plane. You describe the API in a `GraphQLApi` YAML file and send it to the gateway controller, either with the management API or with the `ap` CLI. The gateway starts serving the API as soon as you deploy it.
 
 This guide is for developers and platform teams who run a gateway on its own or who manage APIs from CI/CD. To design and deploy GraphQL APIs from the control plane instead, see [GraphQL APIs overview](../../../../api-control-plane/next/graphql-apis/overview.md).
 

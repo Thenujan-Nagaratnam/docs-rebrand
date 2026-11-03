@@ -1,6 +1,6 @@
 ---
 title: "Tracing Best Practices and Troubleshooting"
-description: "Best practices for distributed tracing in API Platform Gateway: sampling strategies, production recommendations, and troubleshooting guidance."
+description: "Best practices for distributed tracing in Choreo API Gateway: sampling strategies, production recommendations, and troubleshooting guidance."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/2026.10.0/observability/tracing/best-practices-and-troubleshooting/
 md_url: https://wso2.com/api-platform/docs/api-gateway/2026.10.0/observability/tracing/best-practices-and-troubleshooting.md
 tags:

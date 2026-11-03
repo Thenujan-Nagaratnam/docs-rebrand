@@ -1,5 +1,5 @@
 ---
-title: "API Platform Gateway Performance"
+title: "Choreo API Gateway Performance"
 description: "Review Choreo API Gateway performance test methodology, Amazon EKS deployment architecture, metrics, and benchmark results for two-CPU and four-CPU gateway runtime configurations."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/next/performance/overview/
 md_url: https://wso2.com/api-platform/docs/api-gateway/next/performance/overview.md
@@ -13,7 +13,7 @@ last_updated: 2026-08-10
 content_type: "overview"
 ---
 
-# API Platform Gateway Performance
+# Choreo API Gateway Performance
 
 The performance of the Choreo API Gateway was evaluated using the following APIs, both of which invoke a simple Netty HTTP Echo Service running on the same Amazon EKS cluster as the gateway. As the name suggests, the Netty service echoes back any request it receives.
 

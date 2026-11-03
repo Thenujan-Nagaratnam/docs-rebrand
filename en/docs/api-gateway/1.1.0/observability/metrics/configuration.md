@@ -1,6 +1,6 @@
 ---
 title: "Metrics Configuration Options"
-description: "Configure Prometheus scrape intervals and custom metrics endpoints for API Platform Gateway components."
+description: "Configure Prometheus scrape intervals and custom metrics endpoints for Choreo API Gateway components."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/1.1.0/observability/metrics/configuration/
 md_url: https://wso2.com/api-platform/docs/api-gateway/1.1.0/observability/metrics/configuration.md
 tags:

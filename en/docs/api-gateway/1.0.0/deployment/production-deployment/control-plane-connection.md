@@ -1,6 +1,6 @@
 ---
 title: "Control Plane Connection"
-description: "Connect API Platform Gateway to a Choreo APIM or API Platform Cloud control plane for top-down or bottom-up API synchronization."
+description: "Connect Choreo API Gateway to a Choreo APIM or API Platform Cloud control plane for top-down or bottom-up API synchronization."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/1.0.0/deployment/production-deployment/control-plane-connection/
 md_url: https://wso2.com/api-platform/docs/api-gateway/1.0.0/deployment/production-deployment/control-plane-connection.md
 tags:

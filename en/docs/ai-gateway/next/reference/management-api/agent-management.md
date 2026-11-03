@@ -1,6 +1,6 @@
 ---
 title: "Management API: Agent Management"
-description: "REST API reference for creating, listing, updating, and deleting A2A agent configurations and their API keys in API Platform Gateway."
+description: "REST API reference for creating, listing, updating, and deleting A2A agent configurations and their API keys in Choreo API Gateway."
 canonical_url: https://wso2.com/api-platform/docs/ai-gateway/next/reference/management-api/agent-management/
 md_url: https://wso2.com/api-platform/docs/ai-gateway/next/reference/management-api/agent-management.md
 tags:

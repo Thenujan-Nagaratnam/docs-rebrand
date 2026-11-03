@@ -17,4 +17,4 @@ The API Control Plane is where you design, publish, version, and govern APIs. It
 
 ## What you can manage
 
-- [GraphQL APIs](graphql-apis/overview.md): expose a GraphQL backend through the API Platform Gateway.
+- [GraphQL APIs](graphql-apis/overview.md): expose a GraphQL backend through the Choreo API Gateway.

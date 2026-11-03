@@ -1,6 +1,6 @@
 ---
-title: "API Platform Gateway Quick Start Guide"
-description: "Run API Platform Gateway with Docker Compose, deploy your first REST API configuration, and invoke it through the gateway in minutes."
+title: "Choreo API Gateway Quick Start Guide"
+description: "Run Choreo API Gateway with Docker Compose, deploy your first REST API configuration, and invoke it through the gateway in minutes."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/2026.10.0/quick-start-guide/
 md_url: https://wso2.com/api-platform/docs/api-gateway/2026.10.0/quick-start-guide.md
 tags:
@@ -37,7 +37,7 @@ docker compose version
 
 You also need WSO2 subscription credentials to pull the gateway images from the WSO2 private registry (`registry.wso2.com`).
 
-Download the API Platform Gateway 2026.10.0 distribution from the [WSO2 downloads page]({{ sts_downloads_page }}), or download [`wso2apip-api-gateway-stsrelease-2026.10.0.zip`](../../assets/files/gateway/2026.10.0/wso2apip-api-gateway-stsrelease-2026.10.0.zip) directly. Then run the following commands from the folder where you saved it.
+Download the Choreo API Gateway 2026.10.0 distribution from the [WSO2 downloads page]({{ sts_downloads_page }}), or download [`wso2apip-api-gateway-stsrelease-2026.10.0.zip`](../../assets/files/gateway/2026.10.0/wso2apip-api-gateway-stsrelease-2026.10.0.zip) directly. Then run the following commands from the folder where you saved it.
 
 ```bash
 # Unzip the downloaded distribution.

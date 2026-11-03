@@ -1,6 +1,6 @@
 ---
 title: "Export Metrics to Alternative Backends"
-description: "Export API Platform Gateway metrics to alternative backends including AWS CloudWatch, Datadog, and other Prometheus-compatible systems."
+description: "Export Choreo API Gateway metrics to alternative backends including AWS CloudWatch, Datadog, and other Prometheus-compatible systems."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/1.1.0/observability/metrics/alternative-backends/
 md_url: https://wso2.com/api-platform/docs/api-gateway/1.1.0/observability/metrics/alternative-backends.md
 tags:

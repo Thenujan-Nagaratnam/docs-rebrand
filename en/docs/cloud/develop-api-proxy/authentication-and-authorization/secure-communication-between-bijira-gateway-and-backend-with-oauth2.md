@@ -12,19 +12,19 @@ last_updated: 2026-06-18
 content_type: "how-to"
 ---
 
-# Secure Communication Between the API Platform Gateway and Your Backend with OAuth2
+# Secure Communication Between the Choreo API Gateway and Your Backend with OAuth2
 
 OAuth2 is an industry-standard authorization framework that enables secure, delegated access to protected resources without exposing user credentials. By issuing scoped access tokens, OAuth2 ensures that clients can authenticate to backend services in a controlled, auditable manner.
 
 ## Configure OAuth2 to establish secure connectivity
 
-When you need the API Platform Gateway to call your backend over OAuth2, use the Outbound OAuth2 mediation policy. This policy obtains an access token from your key manager and injects it into the outbound request..
+When you need the Choreo API Gateway to call your backend over OAuth2, use the Outbound OAuth2 mediation policy. This policy obtains an access token from your key manager and injects it into the outbound request..
 
 ### Prerequisites
 
 - **Protected Backend**: The target endpoint must enforce OAuth2 (e.g., bearer-token validation).
 - **Token Endpoint**: The URL of the Key manager's token endpoint that protects your backend.
-- **OAuth2 Application Credentials**: A client ID and secret for an OAuth2 application dedicated to the API Platform Gateway's outbound calls.
+- **OAuth2 Application Credentials**: A client ID and secret for an OAuth2 application dedicated to the Choreo API Gateway's outbound calls.
 
 !!! note
     Only the client-credentials grant type is currently supported.

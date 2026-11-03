@@ -1,6 +1,6 @@
 ---
 title: "Configure Upstream Timeouts"
-description: "Configure the upstream TCP connection timeout in API Platform Gateway to protect against slow or unreachable backend services."
+description: "Configure the upstream TCP connection timeout in Choreo API Gateway to protect against slow or unreachable backend services."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/1.0.0/setup/upstream-timeouts/
 md_url: https://wso2.com/api-platform/docs/api-gateway/1.0.0/setup/upstream-timeouts.md
 tags:
@@ -14,7 +14,7 @@ content_type: "how-to"
 
 # Gateway Upstream Timeouts
 
-This guide explains how to configure **upstream connect timeouts** for the API Platform Gateway router so that requests to slow or unreachable backends fail within a predictable time instead of hanging indefinitely.
+This guide explains how to configure **upstream connect timeouts** for the Choreo API Gateway router so that requests to slow or unreachable backends fail within a predictable time instead of hanging indefinitely.
 
 ## Overview
 

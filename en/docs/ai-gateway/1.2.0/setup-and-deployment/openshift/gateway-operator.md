@@ -1,6 +1,6 @@
 ---
 title: "Deploy on OpenShift with the Gateway Operator"
-description: "Install the API Platform Gateway Operator on Red Hat OpenShift for AI Gateway, and create gateways and APIs that you expose through OpenShift Routes."
+description: "Install the Choreo API Gateway Operator on Red Hat OpenShift for AI Gateway, and create gateways and APIs that you expose through OpenShift Routes."
 canonical_url: https://wso2.com/api-platform/docs/ai-gateway/1.2.0/setup-and-deployment/openshift/gateway-operator/
 md_url: https://wso2.com/api-platform/docs/ai-gateway/1.2.0/setup-and-deployment/openshift/gateway-operator.md
 tags:

@@ -1,6 +1,6 @@
 ---
 title: "Artifact Templating"
-description: "Use Go text template expressions in API Platform Gateway YAML artifacts to inject environment variables and dynamic values at startup."
+description: "Use Go text template expressions in Choreo API Gateway YAML artifacts to inject environment variables and dynamic values at startup."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/1.2.0/setup/artifact-templating/
 md_url: https://wso2.com/api-platform/docs/api-gateway/1.2.0/setup/artifact-templating.md
 tags:

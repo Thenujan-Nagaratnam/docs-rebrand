@@ -1,6 +1,6 @@
 ---
 title: "Write a Custom Gateway Policy"
-description: "Write a custom policy for API Platform Gateway using the Go SDK: implement request and response hooks in the policy chain."
+description: "Write a custom policy for Choreo API Gateway using the Go SDK: implement request and response hooks in the policy chain."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/next/policies/custom-policies/writing-a-custom-policy/
 md_url: https://wso2.com/api-platform/docs/api-gateway/next/policies/custom-policies/writing-a-custom-policy.md
 tags:
@@ -14,9 +14,9 @@ content_type: "how-to"
 
 # Writing a Custom Policy
 
-This guide shows how to write a custom policy in API Platform Gateway.
+This guide shows how to write a custom policy in Choreo API Gateway.
 
-For full API details, see the [API Platform Gateway's Custom Policy SDK Documentation](https://pkg.go.dev/github.com/wso2/api-platform/sdk/core/policy/v1alpha2).
+For full API details, see the [Choreo API Gateway's Custom Policy SDK Documentation](https://pkg.go.dev/github.com/wso2/api-platform/sdk/core/policy/v1alpha2).
 
 ## How It Works
 

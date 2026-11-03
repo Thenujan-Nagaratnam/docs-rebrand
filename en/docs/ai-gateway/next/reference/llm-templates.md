@@ -26,7 +26,7 @@ This page is the reference for that extraction mechanism: which templates ship, 
 
 ## Out-of-the-Box Supported Templates
 
-The API Platform Gateway ships with the following pre-configured LLM provider templates that platform administrators can use immediately without any additional configuration:
+The Choreo API Gateway ships with the following pre-configured LLM provider templates that platform administrators can use immediately without any additional configuration:
 
 | Template ID | Display Name | Provider |
 |-------------|--------------|----------|

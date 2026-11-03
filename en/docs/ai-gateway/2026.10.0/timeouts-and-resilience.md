@@ -17,7 +17,7 @@ content_type: "how-to"
 
 # Timeouts and resilience
 
-This guide explains how to configure **timeouts** for the API Platform Gateway so that requests to slow or unreachable backends, and slow downstream clients, fail within a predictable time instead of hanging indefinitely.
+This guide explains how to configure **timeouts** for the Choreo API Gateway so that requests to slow or unreachable backends, and slow downstream clients, fail within a predictable time instead of hanging indefinitely.
 
 Timeouts work differently from the policies you attach to a proxy or provider. You configure them through the `resilience` block on an `LlmProvider`, `LlmProxy`, or `Mcp` resource, rather than by attaching a policy.
 

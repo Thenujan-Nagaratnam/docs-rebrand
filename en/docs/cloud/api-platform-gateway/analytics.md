@@ -195,7 +195,7 @@ scrape_configs:
 
 ### Visualizing with Grafana
 
-Import the API Platform Gateway dashboard in Grafana:
+Import the Choreo API Gateway dashboard in Grafana:
 
 1. Add Prometheus as a data source.
 2. Import dashboard ID: `12345` (example).

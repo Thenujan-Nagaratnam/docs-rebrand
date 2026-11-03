@@ -1,6 +1,6 @@
 ---
 title: "Enable Metrics"
-description: "Enable and configure Prometheus metrics collection for API Platform Gateway components in config.toml."
+description: "Enable and configure Prometheus metrics collection for Choreo API Gateway components in config.toml."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/next/observability/metrics/enabling-metrics/
 md_url: https://wso2.com/api-platform/docs/api-gateway/next/observability/metrics/enabling-metrics.md
 tags:

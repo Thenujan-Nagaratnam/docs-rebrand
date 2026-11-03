@@ -1,6 +1,6 @@
 ---
 title: "View Traces in Jaeger"
-description: "Access the Jaeger UI and search for distributed traces from API Platform Gateway components."
+description: "Access the Jaeger UI and search for distributed traces from Choreo API Gateway components."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/next/observability/tracing/viewing-traces-in-jaeger/
 md_url: https://wso2.com/api-platform/docs/api-gateway/next/observability/tracing/viewing-traces-in-jaeger.md
 tags:

@@ -12,9 +12,9 @@ last_updated: 2026-06-18
 content_type: "how-to"
 ---
 
-# Secure Communication Between the API Platform Gateway and Your Backend with Mutual TLS
+# Secure Communication Between the Choreo API Gateway and Your Backend with Mutual TLS
 
-To establish secure communication between the API Platform Gateway and your backend, you can configure mutual TLS.
+To establish secure communication between the Choreo API Gateway and your backend, you can configure mutual TLS.
 
 Mutual TLS authentication involves both the client and server validating each other’s certificates before establishing a connection. The following diagram depicts this scenario:
 
@@ -22,7 +22,7 @@ Mutual TLS authentication involves both the client and server validating each ot
 
 ## Configure mutual TLS to establish secure connectivity
 
-To establish secure connectivity between the API Platform Gateway and your backend using mutual TLS, you must add the certificate of the backend (server certificate) to API Platform and add the certificate of API Platform (client certificate) as a trusted certificate in the backend.
+To establish secure connectivity between the Choreo API Gateway and your backend using mutual TLS, you must add the certificate of the backend (server certificate) to API Platform and add the certificate of API Platform (client certificate) as a trusted certificate in the backend.
 
 ### Step 1: Configure the backend certificate 
 

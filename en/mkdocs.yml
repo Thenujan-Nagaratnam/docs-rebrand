@@ -141,8 +141,8 @@ nav:
             - Secure API Access with API Platform STS: cloud/develop-api-proxy/authentication-and-authorization/secure-api-access-with-bijira-sts.md
             - Secure API Access with Azure AD: cloud/develop-api-proxy/authentication-and-authorization/secure-api-access-with-azure-ad.md
             - Secure API Access with an External Key Manager: cloud/develop-api-proxy/authentication-and-authorization/secure-api-access-with-external-idp.md
-            - Secure Communication Between the API Platform Gateway and Your Backend with OAuth2: cloud/develop-api-proxy/authentication-and-authorization/secure-communication-between-bijira-gateway-and-backend-with-oauth2.md
-            - Secure Communication Between the API Platform Gateway and Your Backend with Mutual TLS: cloud/develop-api-proxy/authentication-and-authorization/secure-communication-between-the-bijira-gateway-and-your-backend-with-mutual-tls.md
+            - Secure Communication Between the Choreo API Gateway and Your Backend with OAuth2: cloud/develop-api-proxy/authentication-and-authorization/secure-communication-between-bijira-gateway-and-backend-with-oauth2.md
+            - Secure Communication Between the Choreo API Gateway and Your Backend with Mutual TLS: cloud/develop-api-proxy/authentication-and-authorization/secure-communication-between-the-bijira-gateway-and-your-backend-with-mutual-tls.md
         - Policy:
             - Overview: cloud/develop-api-proxy/policy/overview.md
             - Policies: cloud/develop-api-proxy/policy/policies.md
@@ -2274,7 +2274,7 @@ plugins:
         api-monetization/overview.md: monetization/overview.md
         api-monetization/subscribe-to-paid-plan.md: monetization/subscribe-to-paid-plan.md
         api-monetization/view-billing-and-usage.md: monetization/view-billing-and-usage.md
-        # API Platform Gateway
+        # Choreo API Gateway
         api-platform-gateway/analytics.md: cloud/api-platform-gateway/analytics.md
         api-platform-gateway/apply-custom-policies-to-apis.md: cloud/api-platform-gateway/apply-custom-policies-to-apis.md
         api-platform-gateway/build-gateway-with-custom-policies.md: cloud/api-platform-gateway/build-gateway-with-custom-policies.md

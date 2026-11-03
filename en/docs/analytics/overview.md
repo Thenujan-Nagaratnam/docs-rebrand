@@ -21,7 +21,7 @@ This document describes the setup processes and the available features to help y
 Moesif is available in: 
 
 * SaaS/cloud-managed endpoints in Choreo API Management Cloud  
-* Self-managed, hybrid deployments using the self-hosted API Platform Gateway and API Manager
+* Self-managed, hybrid deployments using the self-hosted Choreo API Gateway and API Manager
 
 ### SaaS control plane in Choreo API Management Cloud
 
