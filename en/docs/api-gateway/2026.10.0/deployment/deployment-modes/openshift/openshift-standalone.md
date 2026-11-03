@@ -167,10 +167,10 @@ The gateway controller encrypts sensitive data at rest with an AES-256 key. The 
 
     ```bash
     helm registry login registry.wso2.com
-    oc create secret docker-registry wso2-subscription-creds \
+    oc create secret docker-registry choreo-subscription-creds \
       --docker-server=registry.wso2.com \
-      --docker-username=<wso2-username> \
-      --docker-password=<wso2-password> \
+      --docker-username=<choreo-username> \
+      --docker-password=<choreo-password> \
       -n <PROJECT-NAME>
     ```
 
@@ -193,7 +193,7 @@ The gateway controller encrypts sensitive data at rest with an AES-256 key. The 
     ```yaml
     wso2:
       subscription:
-        imagePullSecret: wso2-subscription-creds
+        imagePullSecret: choreo-subscription-creds
     ```
 
     **Encryption key:** reference the Secret from [Step 5](#step-5):

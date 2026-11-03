@@ -195,7 +195,7 @@ The AI Workspace UI needs its own Secret only for OpenID Connect (OIDC) login. F
         global:
           wso2:
             subscription:
-              imagePullSecret: wso2-subscription-creds
+              imagePullSecret: choreo-subscription-creds
         platform-api:
           image:
             tag: "0.16.0.4"
@@ -988,7 +988,7 @@ With a Choreo subscription, set the pull secret once. The chart attaches it to e
 global:
   wso2:
     subscription:
-      imagePullSecret: wso2-subscription-creds
+      imagePullSecret: choreo-subscription-creds
 ```
 
 #### Verify the hardening { #openshift-harden-verify }

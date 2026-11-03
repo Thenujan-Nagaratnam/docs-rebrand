@@ -70,10 +70,10 @@ helm registry login registry.wso2.com
 Create an image pull secret so the cluster can pull the gateway images. Create it in the namespace you install into:
 
 ```bash
-kubectl create secret docker-registry wso2-subscription-creds \
+kubectl create secret docker-registry choreo-subscription-creds \
   --docker-server=registry.wso2.com \
-  --docker-username=<wso2-username> \
-  --docker-password=<wso2-password>
+  --docker-username=<choreo-username> \
+  --docker-password=<choreo-password>
 # For a non-default namespace, add `-n <namespace>`.
 ```
 
@@ -103,7 +103,7 @@ Use one of the following patterns.
 ```bash
 helm install ap-gateway oci://registry.wso2.com/wso2-api-platform/sts/helm-charts/gateway \
   --version 2026.10.0 \
-  --set wso2.subscription.imagePullSecret=wso2-subscription-creds \
+  --set wso2.subscription.imagePullSecret=choreo-subscription-creds \
   --set gateway.controller.encryptionKeys.enabled=true \
   --set gateway.controller.encryptionKeys.secretName=gateway-encryption-keys
 ```
@@ -115,7 +115,7 @@ kubectl create namespace api-gateway
 
 helm install ap-gateway oci://registry.wso2.com/wso2-api-platform/sts/helm-charts/gateway \
   --version 2026.10.0 \
-  --set wso2.subscription.imagePullSecret=wso2-subscription-creds \
+  --set wso2.subscription.imagePullSecret=choreo-subscription-creds \
   --namespace api-gateway \
   --set gateway.controller.encryptionKeys.enabled=true \
   --set gateway.controller.encryptionKeys.secretName=gateway-encryption-keys
@@ -126,7 +126,7 @@ helm install ap-gateway oci://registry.wso2.com/wso2-api-platform/sts/helm-chart
 ```bash
 helm install ap-gateway oci://registry.wso2.com/wso2-api-platform/sts/helm-charts/gateway \
   --version 2026.10.0 \
-  --set wso2.subscription.imagePullSecret=wso2-subscription-creds \
+  --set wso2.subscription.imagePullSecret=choreo-subscription-creds \
   --set gateway.controller.controlPlane.host="platform.example.com" \
   --set gateway.controller.controlPlane.port=8443 \
   --set gateway.controller.controlPlane.token.value="your-token-here" \
@@ -141,7 +141,7 @@ helm install ap-gateway oci://registry.wso2.com/wso2-api-platform/sts/helm-chart
 ```yaml
 wso2:
   subscription:
-    imagePullSecret: wso2-subscription-creds
+    imagePullSecret: choreo-subscription-creds
 gateway:
   controller:
     encryptionKeys:
@@ -214,7 +214,7 @@ Refer to inline comments in chart `values.yaml` for all supported fields.
 ```bash
 helm install ap-gateway oci://registry.wso2.com/wso2-api-platform/sts/helm-charts/gateway \
   --version 2026.10.0 \
-  --set wso2.subscription.imagePullSecret=wso2-subscription-creds \
+  --set wso2.subscription.imagePullSecret=choreo-subscription-creds \
   --set gateway.controller.tls.enabled=true
 ```
 
@@ -246,7 +246,7 @@ kubectl create secret tls gateway-tls \
 
 helm install ap-gateway oci://registry.wso2.com/wso2-api-platform/sts/helm-charts/gateway \
   --version 2026.10.0 \
-  --set wso2.subscription.imagePullSecret=wso2-subscription-creds \
+  --set wso2.subscription.imagePullSecret=choreo-subscription-creds \
   --set gateway.controller.tls.enabled=true \
   --set gateway.controller.tls.certificateProvider=secret \
   --set gateway.controller.tls.secret.name=gateway-tls
@@ -263,7 +263,7 @@ kubectl create secret generic upstream-ca-certs \
 
 helm install ap-gateway oci://registry.wso2.com/wso2-api-platform/sts/helm-charts/gateway \
   --version 2026.10.0 \
-  --set wso2.subscription.imagePullSecret=wso2-subscription-creds \
+  --set wso2.subscription.imagePullSecret=choreo-subscription-creds \
   --set gateway.controller.upstreamCerts.enabled=true \
   --set gateway.controller.upstreamCerts.secretName=upstream-ca-certs
 ```

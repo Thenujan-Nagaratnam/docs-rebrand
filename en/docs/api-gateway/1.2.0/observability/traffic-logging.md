@@ -397,7 +397,7 @@ selected type is a **startup error**, not a silently unauthenticated `POST` carr
     ```toml
     # Splunk HEC
     [traffic_logging.http]
-    endpoint = "https://splunk.example.com:8088/services/collector/raw?sourcetype=wso2:gateway:traffic"
+    endpoint = "https://splunk.example.com:8088/services/collector/raw?sourcetype=choreo:gateway:traffic"
 
     [traffic_logging.http.auth]
     type = "header"

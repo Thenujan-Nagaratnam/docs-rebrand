@@ -86,7 +86,7 @@ If omitted, all types are returned.
       "expiresAt": "2019-08-24T14:15:22Z",
       "issuer": "api-platform-devportal",
       "allowedTargets": "string",
-      "artifactId": "wso2-openai-provider",
+      "artifactId": "choreo-openai-provider",
       "artifactType": "RestApi"
     }
   ],

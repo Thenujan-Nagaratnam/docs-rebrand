@@ -42,7 +42,7 @@ Use secrets to keep raw API keys, tokens, and passwords out of your artifact con
 
 When you create or update an **LLM Provider** or **MCP Proxy** through the AI Workspace UI and fill in an upstream API key or auth value, the UI automatically:
 
-1. Creates a secret via `POST /api/v0.9/secrets` using a deterministic handle derived from the resource ID (for example, `wso2-openai-provider-api-key`).
+1. Creates a secret via `POST /api/v0.9/secrets` using a deterministic handle derived from the resource ID (for example, `choreo-openai-provider-api-key`).
 2. Substitutes the credential with the {% raw %}`{{ secret "handle" }}`{% endraw %} placeholder before saving the resource.
 
 The raw credential is sent to the secrets API only once and is never stored in the artifact configuration. Re-saving a resource that already contains a placeholder skips the secret creation step.
@@ -93,7 +93,7 @@ Content-Type: multipart/form-data; boundary=----FormBoundary
 ------FormBoundary
 Content-Disposition: form-data; name="id"
 
-wso2-openai-key
+choreo-openai-key
 ------FormBoundary
 Content-Disposition: form-data; name="displayName"
 
@@ -117,7 +117,7 @@ sk-xxx
 
 ```json
 {
-  "id": "wso2-openai-key",
+  "id": "choreo-openai-key",
   "displayName": "Choreo OpenAI API Key",
   "createdBy": "john.doe",
   "updatedBy": "john.doe",
@@ -158,7 +158,7 @@ Returns metadata for all secrets in the organization. Plaintext values are never
   "count": 1,
   "list": [
     {
-      "id": "wso2-openai-key",
+      "id": "choreo-openai-key",
       "displayName": "Choreo OpenAI API Key",
       "description": "API key for Choreo OpenAI integration",
       "type": "GENERIC",
@@ -190,7 +190,7 @@ Returns metadata for a single secret. The plaintext value isn't included.
 
 ```json
 {
-  "id": "wso2-openai-key",
+  "id": "choreo-openai-key",
   "displayName": "Choreo OpenAI API Key",
   "description": "API key for Choreo OpenAI integration",
   "type": "GENERIC",
@@ -230,7 +230,7 @@ Re-encrypts and stores a new value. Because `id` is immutable, all {% raw %}`{{ 
 **Example request**
 
 ```http
-PUT /api/v0.9/secrets/wso2-openai-key
+PUT /api/v0.9/secrets/choreo-openai-key
 Authorization: Bearer <JWT>
 Content-Type: multipart/form-data; boundary=----FormBoundary
 
@@ -253,7 +253,7 @@ Rotated on 2026-06-26 — old key decommissioned
 
 ```json
 {
-  "id": "wso2-openai-key",
+  "id": "choreo-openai-key",
   "displayName": "Choreo OpenAI API Key (rotated)",
   "createdBy": "john.doe",
   "updatedBy": "john.doe",
@@ -331,7 +331,7 @@ spec:
     auth:
       type: api-key
       header: Authorization
-      value: 'Bearer {{ secret "wso2-openai-key" }}'
+      value: 'Bearer {{ secret "choreo-openai-key" }}'
 ```
 {% endraw %}
 

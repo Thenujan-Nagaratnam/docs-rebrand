@@ -115,7 +115,7 @@ Required scopes (the token must carry at least one of): `ap:gateway_custom_polic
 
 ```shell
 
-curl -X POST https://localhost:9243/api/v0.9/gateway-custom-policies/sync?gatewayId=prod-gateway-01&policyName=set-wso2-headers&policyVersion=1.0.0 \
+curl -X POST https://localhost:9243/api/v0.9/gateway-custom-policies/sync?gatewayId=prod-gateway-01&policyName=set-choreo-headers&policyVersion=1.0.0 \
   -H 'Authorization: Bearer {access_token}' \
   -H 'Accept: application/json'
 

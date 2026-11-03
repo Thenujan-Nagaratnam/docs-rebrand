@@ -39,7 +39,7 @@ Deploy a new LLM proxy configuration.
 
 ```json
 {
-  "id": "wso2-con-assistant",
+  "id": "choreo-con-assistant",
   "displayName": "Choreo Con Assistant",
   "description": "Customer support assistant",
   "version": "v1.0",
@@ -47,7 +47,7 @@ Deploy a new LLM proxy configuration.
   "context": "/openai",
   "vhost": "api.openai.com",
   "provider": {
-    "id": "wso2-openai-provider",
+    "id": "choreo-openai-provider",
     "auth": {
       "type": "api-key",
       "header": "X-API-Key",
@@ -149,7 +149,7 @@ Required scopes (the token must carry at least one of): `ap:llm_proxy:create`, `
 
 ```json
 {
-  "id": "wso2-con-assistant",
+  "id": "choreo-con-assistant",
   "displayName": "Choreo Con Assistant",
   "description": "Customer support assistant",
   "createdBy": "john.doe",
@@ -160,7 +160,7 @@ Required scopes (the token must carry at least one of): `ap:llm_proxy:create`, `
   "context": "/openai",
   "vhost": "api.openai.com",
   "provider": {
-    "id": "wso2-openai-provider",
+    "id": "choreo-openai-provider",
     "auth": {
       "type": "api-key",
       "header": "X-API-Key"
@@ -375,14 +375,14 @@ Required scopes (the token must carry at least one of): `ap:llm_proxy:read`, `ap
   "count": 2,
   "list": [
     {
-      "id": "wso2-con-assistant",
+      "id": "choreo-con-assistant",
       "displayName": "Choreo Con Assistant",
       "description": "Customer support assistant",
       "createdBy": "john.doe",
-      "context": "/wso2-con-assistant",
+      "context": "/choreo-con-assistant",
       "version": "v1.0",
       "projectId": "default-project",
-      "provider": "wso2-openai-provider",
+      "provider": "choreo-openai-provider",
       "status": "deployed",
       "createdAt": "2025-11-25T10:30:00Z",
       "updatedAt": "2025-11-25T10:30:00Z",
@@ -465,7 +465,7 @@ Required scopes (the token must carry at least one of): `ap:llm_proxy:read`, `ap
 
 ```json
 {
-  "id": "wso2-con-assistant",
+  "id": "choreo-con-assistant",
   "displayName": "Choreo Con Assistant",
   "description": "Customer support assistant",
   "createdBy": "john.doe",
@@ -476,7 +476,7 @@ Required scopes (the token must carry at least one of): `ap:llm_proxy:read`, `ap
   "context": "/openai",
   "vhost": "api.openai.com",
   "provider": {
-    "id": "wso2-openai-provider",
+    "id": "choreo-openai-provider",
     "auth": {
       "type": "api-key",
       "header": "X-API-Key"
@@ -622,7 +622,7 @@ Update the configuration of an existing LLM proxy.
 
 ```json
 {
-  "id": "wso2-con-assistant",
+  "id": "choreo-con-assistant",
   "displayName": "Choreo Con Assistant",
   "description": "Customer support assistant",
   "version": "v1.0",
@@ -630,7 +630,7 @@ Update the configuration of an existing LLM proxy.
   "context": "/openai",
   "vhost": "api.openai.com",
   "provider": {
-    "id": "wso2-openai-provider",
+    "id": "choreo-openai-provider",
     "auth": {
       "type": "api-key",
       "header": "X-API-Key",
@@ -733,7 +733,7 @@ Required scopes (the token must carry at least one of): `ap:llm_proxy:update`, `
 
 ```json
 {
-  "id": "wso2-con-assistant",
+  "id": "choreo-con-assistant",
   "displayName": "Choreo Con Assistant",
   "description": "Customer support assistant",
   "createdBy": "john.doe",
@@ -744,7 +744,7 @@ Required scopes (the token must carry at least one of): `ap:llm_proxy:update`, `
   "context": "/openai",
   "vhost": "api.openai.com",
   "provider": {
-    "id": "wso2-openai-provider",
+    "id": "choreo-openai-provider",
     "auth": {
       "type": "api-key",
       "header": "X-API-Key"

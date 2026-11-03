@@ -174,7 +174,7 @@ The proxy belongs to a project (the `project-id` annotation) and links to the LL
 apiVersion: gateway.api-platform.wso2.com/v1
 kind: LlmProxy
 metadata:
-  name: wso2con-assistant
+  name: choreocon-assistant
   annotations:
     "gateway.api-platform.wso2.com/project-id": "default"   # ← must be an existing project
 spec:

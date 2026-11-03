@@ -152,14 +152,14 @@ If you have a Choreo Subscription, images are pulled from the Choreo private reg
 
 **Step 1 — Create the image pull secret**
 
-Create a `docker-registry` Secret in the namespace where the chart will be installed (replace `<namespace>`, `<wso2-email>`, and `<wso2-password-or-token>` with your values):
+Create a `docker-registry` Secret in the namespace where the chart will be installed (replace `<namespace>`, `<choreo-email>`, and `<choreo-password-or-token>` with your values):
 
 ```bash
-kubectl create secret docker-registry wso2-subscription-creds \
+kubectl create secret docker-registry choreo-subscription-creds \
   --namespace <namespace> \
   --docker-server=registry.wso2.com \
-  --docker-username=<wso2-email> \
-  --docker-password=<wso2-password-or-token>
+  --docker-username=<choreo-email> \
+  --docker-password=<choreo-password-or-token>
 ```
 
 !!! note
@@ -170,7 +170,7 @@ kubectl create secret docker-registry wso2-subscription-creds \
 ```yaml
 wso2:
   subscription:
-    imagePullSecret: wso2-subscription-creds
+    imagePullSecret: choreo-subscription-creds
 ```
 
 Setting this field causes the chart to:

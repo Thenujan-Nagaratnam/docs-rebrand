@@ -50,7 +50,7 @@ Add a new LLM proxy to the Gateway. A proxy defines how to interact with an LLM 
     "version": "v1.0",
     "context": "/openai-proxy",
     "provider": {
-      "id": "wso2-openai-provider"
+      "id": "choreo-openai-provider"
     },
     "policies": []
   }
@@ -88,7 +88,7 @@ Required roles: `admin`, `developer`
     "version": "v1.0",
     "context": "/openai-proxy",
     "provider": {
-      "id": "wso2-openai-provider"
+      "id": "choreo-openai-provider"
     },
     "policies": []
   },
@@ -175,7 +175,7 @@ Required roles: `admin`, `developer`
         "version": "v1.0",
         "context": "/openai-proxy",
         "provider": {
-          "id": "wso2-openai-provider"
+          "id": "choreo-openai-provider"
         },
         "policies": []
       },
@@ -314,7 +314,7 @@ Required roles: `admin`, `developer`
     "version": "v1.0",
     "context": "/openai-proxy",
     "provider": {
-      "id": "wso2-openai-provider"
+      "id": "choreo-openai-provider"
     },
     "policies": []
   },
@@ -370,7 +370,7 @@ Update an existing LLM proxy in the Gateway.
     "version": "v1.0",
     "context": "/openai-proxy",
     "provider": {
-      "id": "wso2-openai-provider"
+      "id": "choreo-openai-provider"
     },
     "policies": []
   }
@@ -409,7 +409,7 @@ Required roles: `admin`, `developer`
     "version": "v1.0",
     "context": "/openai-proxy",
     "provider": {
-      "id": "wso2-openai-provider"
+      "id": "choreo-openai-provider"
     },
     "policies": []
   },

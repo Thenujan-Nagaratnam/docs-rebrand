@@ -30,7 +30,7 @@ curl -X POST https://localhost:9243/api/v0.9/secrets \
   -H 'Authorization: Bearer {access_token}' \
   -H 'Content-Type: multipart/form-data' \
   -H 'Accept: application/json' \
-  -F 'id=wso2-openai-key' \
+  -F 'id=choreo-openai-key' \
   -F 'displayName=Choreo OpenAI API Key' \
   -F 'description=Primary API key for Choreo OpenAI integration' \
   -F 'value=sk-xxx' \
@@ -61,7 +61,7 @@ Required scopes (the token must carry at least one of): `ap:secret:create`, `ap:
 
 ```json
 {
-  "id": "wso2-openai-key",
+  "id": "choreo-openai-key",
   "displayName": "Choreo OpenAI API Key",
   "createdBy": "john.doe",
   "updatedBy": "john.doe",
@@ -201,7 +201,7 @@ Required scopes (the token must carry at least one of): `ap:secret:read`, `ap:se
   "count": 0,
   "list": [
     {
-      "id": "wso2-openai-key",
+      "id": "choreo-openai-key",
       "displayName": "Choreo OpenAI API Key",
       "description": "string",
       "type": "GENERIC",
@@ -318,7 +318,7 @@ Required scopes (the token must carry at least one of): `ap:secret:read`, `ap:se
 
 ```json
 {
-  "id": "wso2-openai-key",
+  "id": "choreo-openai-key",
   "displayName": "Choreo OpenAI API Key",
   "description": "string",
   "type": "GENERIC",
@@ -397,7 +397,7 @@ curl -X PUT https://localhost:9243/api/v0.9/secrets/{secretId} \
   -H 'Authorization: Bearer {access_token}' \
   -H 'Content-Type: multipart/form-data' \
   -H 'Accept: application/json' \
-  -F 'id=wso2-openai-key' \
+  -F 'id=choreo-openai-key' \
   -F 'displayName=string' \
   -F 'description=string' \
   -F 'value=string'
@@ -430,7 +430,7 @@ Required scopes (the token must carry at least one of): `ap:secret:update`, `ap:
 
 ```json
 {
-  "id": "wso2-openai-key",
+  "id": "choreo-openai-key",
   "displayName": "Choreo OpenAI API Key",
   "createdBy": "john.doe",
   "updatedBy": "john.doe",
@@ -596,7 +596,7 @@ Required scopes (the token must carry at least one of): `ap:secret:delete`, `ap:
     "references": [
       {
         "type": "llm_provider",
-        "handle": "wso2-openai-provider",
+        "handle": "choreo-openai-provider",
         "name": "Choreo OpenAI Provider"
       }
     ]

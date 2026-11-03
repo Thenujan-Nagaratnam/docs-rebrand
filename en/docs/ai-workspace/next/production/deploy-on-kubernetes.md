@@ -899,7 +899,7 @@ With a Choreo subscription, set the pull secret once. The chart attaches it to e
 global:
   wso2:
     subscription:
-      imagePullSecret: wso2-subscription-creds
+      imagePullSecret: choreo-subscription-creds
 ```
 
 ### Verify the hardening { #harden-verify }

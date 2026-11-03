@@ -39,7 +39,7 @@ Deploy a new LLM provider configuration.
 
 ```json
 {
-  "id": "wso2-openai-provider",
+  "id": "choreo-openai-provider",
   "displayName": "Choreo OpenAI Provider",
   "description": "Primary OpenAI provider",
   "version": "v1.0",
@@ -266,7 +266,7 @@ Required scopes (the token must carry at least one of): `ap:llm_provider:create`
 
 ```json
 {
-  "id": "wso2-openai-provider",
+  "id": "choreo-openai-provider",
   "displayName": "Choreo OpenAI Provider",
   "description": "Primary OpenAI provider",
   "createdBy": "john.doe",
@@ -594,7 +594,7 @@ Required scopes (the token must carry at least one of): `ap:llm_provider:read`, 
   "count": 2,
   "list": [
     {
-      "id": "wso2-openai-provider",
+      "id": "choreo-openai-provider",
       "displayName": "Choreo OpenAI Provider",
       "description": "Primary OpenAI provider",
       "createdBy": "john.doe",
@@ -682,7 +682,7 @@ Required scopes (the token must carry at least one of): `ap:llm_provider:read`, 
 
 ```json
 {
-  "id": "wso2-openai-provider",
+  "id": "choreo-openai-provider",
   "displayName": "Choreo OpenAI Provider",
   "description": "Primary OpenAI provider",
   "createdBy": "john.doe",
@@ -957,7 +957,7 @@ Update the configuration of an existing LLM provider.
 
 ```json
 {
-  "id": "wso2-openai-provider",
+  "id": "choreo-openai-provider",
   "displayName": "Choreo OpenAI Provider",
   "description": "Primary OpenAI provider",
   "version": "v1.0",
@@ -1185,7 +1185,7 @@ Required scopes (the token must carry at least one of): `ap:llm_provider:update`
 
 ```json
 {
-  "id": "wso2-openai-provider",
+  "id": "choreo-openai-provider",
   "displayName": "Choreo OpenAI Provider",
   "description": "Primary OpenAI provider",
   "createdBy": "john.doe",
@@ -1611,14 +1611,14 @@ Required scopes (the token must carry at least one of): `ap:llm_proxy:deployment
   "count": 2,
   "list": [
     {
-      "id": "wso2-con-assistant",
+      "id": "choreo-con-assistant",
       "displayName": "Choreo Con Assistant",
       "description": "Customer support assistant",
       "createdBy": "john.doe",
-      "context": "/wso2-con-assistant",
+      "context": "/choreo-con-assistant",
       "version": "v1.0",
       "projectId": "default-project",
-      "provider": "wso2-openai-provider",
+      "provider": "choreo-openai-provider",
       "status": "deployed",
       "createdAt": "2025-11-25T10:30:00Z",
       "updatedAt": "2025-11-25T10:30:00Z",

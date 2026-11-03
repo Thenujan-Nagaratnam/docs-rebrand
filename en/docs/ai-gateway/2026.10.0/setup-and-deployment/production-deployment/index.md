@@ -131,17 +131,17 @@ gateway:
 
 The gateway images come from the Choreo private registry (`registry.wso2.com`), so the cluster needs your Choreo subscription credentials to pull them.
 
-Create an image pull Secret in the namespace you install into. Replace `<namespace>` and `<wso2-email>` with your values, then enter your password or token at the prompt:
+Create an image pull Secret in the namespace you install into. Replace `<namespace>` and `<choreo-email>` with your values, then enter your password or token at the prompt:
 
 ```bash
 read -rsp "Choreo password or token: " WSO2_TOKEN && echo
-WSO2_USER='<wso2-email>'
+WSO2_USER='<choreo-email>'
 
 json_escape() { printf '%s' "$1" | sed -e 's/\\/\\\\/g' -e 's/"/\\"/g'; }
 
 printf '{"auths":{"registry.wso2.com":{"username":"%s","password":"%s"}}}' \
   "$(json_escape "$WSO2_USER")" "$(json_escape "$WSO2_TOKEN")" |
-  kubectl create secret generic wso2-subscription-creds \
+  kubectl create secret generic choreo-subscription-creds \
     --namespace <namespace> \
     --type=kubernetes.io/dockerconfigjson \
     --from-file=.dockerconfigjson=/dev/stdin
@@ -156,7 +156,7 @@ Then name that Secret in `values.yaml`:
 ```yaml
 wso2:
   subscription:
-    imagePullSecret: wso2-subscription-creds
+    imagePullSecret: choreo-subscription-creds
 ```
 
 Setting this field injects the Secret into the `imagePullSecrets` block of every component. An explicit `image.repository` override, such as an internal mirror, passes through unchanged.

@@ -236,7 +236,7 @@ This guide puts the gateway settings in a ConfigMap. To apply a setting to every
         ```yaml
         wso2:
           subscription:
-            imagePullSecret: wso2-subscription-creds
+            imagePullSecret: choreo-subscription-creds
         gateway:
           controller:
             image:

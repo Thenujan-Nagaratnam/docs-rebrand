@@ -185,7 +185,7 @@ For optional inputs, such as database passwords and the OpenID Connect (OIDC) cl
         global:
           wso2:
             subscription:
-              imagePullSecret: wso2-subscription-creds
+              imagePullSecret: choreo-subscription-creds
         platform-api:
           image:
             tag: "0.16.0.4"

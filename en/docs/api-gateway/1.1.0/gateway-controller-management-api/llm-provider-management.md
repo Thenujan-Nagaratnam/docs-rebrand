@@ -43,7 +43,7 @@ Add a new LLM provider to the Gateway. A provider defines how to interact with a
   "apiVersion": "gateway.api-platform.wso2.com/v1alpha1",
   "kind": "LlmProvider",
   "metadata": {
-    "name": "wso2-openai-provider"
+    "name": "choreo-openai-provider"
   },
   "spec": {
     "displayName": "OpenAI Provider",
@@ -109,7 +109,7 @@ Required roles: `admin`
   "apiVersion": "gateway.api-platform.wso2.com/v1alpha1",
   "kind": "LlmProvider",
   "metadata": {
-    "name": "wso2-openai-provider"
+    "name": "choreo-openai-provider"
   },
   "spec": {
     "displayName": "OpenAI Provider",
@@ -149,7 +149,7 @@ Required roles: `admin`
     }
   },
   "status": {
-    "id": "wso2-openai-provider",
+    "id": "choreo-openai-provider",
     "state": "deployed",
     "createdAt": "2026-04-24T07:21:13Z",
     "updatedAt": "2026-04-24T07:21:13Z",
@@ -224,7 +224,7 @@ Required roles: `admin`, `developer`
       "apiVersion": "gateway.api-platform.wso2.com/v1alpha1",
       "kind": "LlmProvider",
       "metadata": {
-        "name": "wso2-openai-provider"
+        "name": "choreo-openai-provider"
       },
       "spec": {
         "displayName": "OpenAI Provider",
@@ -264,7 +264,7 @@ Required roles: `admin`, `developer`
         }
       },
       "status": {
-        "id": "wso2-openai-provider",
+        "id": "choreo-openai-provider",
         "state": "deployed",
         "createdAt": "2026-04-24T07:21:13Z",
         "updatedAt": "2026-04-24T07:21:13Z",
@@ -432,7 +432,7 @@ Required roles: `admin`, `developer`
   "apiVersion": "gateway.api-platform.wso2.com/v1alpha1",
   "kind": "LlmProvider",
   "metadata": {
-    "name": "wso2-openai-provider"
+    "name": "choreo-openai-provider"
   },
   "spec": {
     "displayName": "OpenAI Provider",
@@ -472,7 +472,7 @@ Required roles: `admin`, `developer`
     }
   },
   "status": {
-    "id": "wso2-openai-provider",
+    "id": "choreo-openai-provider",
     "state": "deployed",
     "createdAt": "2026-04-24T07:21:13Z",
     "updatedAt": "2026-04-24T07:21:13Z",
@@ -516,7 +516,7 @@ Update an existing LLM provider in the Gateway.
   "apiVersion": "gateway.api-platform.wso2.com/v1alpha1",
   "kind": "LlmProvider",
   "metadata": {
-    "name": "wso2-openai-provider"
+    "name": "choreo-openai-provider"
   },
   "spec": {
     "displayName": "OpenAI Provider",
@@ -583,7 +583,7 @@ Required roles: `admin`
   "apiVersion": "gateway.api-platform.wso2.com/v1alpha1",
   "kind": "LlmProvider",
   "metadata": {
-    "name": "wso2-openai-provider"
+    "name": "choreo-openai-provider"
   },
   "spec": {
     "displayName": "OpenAI Provider",
@@ -623,7 +623,7 @@ Required roles: `admin`
     }
   },
   "status": {
-    "id": "wso2-openai-provider",
+    "id": "choreo-openai-provider",
     "state": "deployed",
     "createdAt": "2026-04-24T07:21:13Z",
     "updatedAt": "2026-04-24T07:21:13Z",
@@ -682,7 +682,7 @@ Required roles: `admin`
 {
   "status": "success",
   "message": "LLM provider deleted successfully",
-  "id": "wso2-openai-provider"
+  "id": "choreo-openai-provider"
 }
 ```
 

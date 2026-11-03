@@ -186,7 +186,7 @@ The gateway controller encrypts sensitive data at rest with an AES-256 key. The 
         ```yaml
         wso2:
           subscription:
-            imagePullSecret: wso2-subscription-creds
+            imagePullSecret: choreo-subscription-creds
         gateway:
           controller:
             image:
