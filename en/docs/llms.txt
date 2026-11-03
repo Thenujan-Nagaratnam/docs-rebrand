@@ -162,7 +162,7 @@
 ## AI Workspace (Standalone)
 
 - [AI Workspace Overview](https://wso2.com/api-platform/docs/ai-workspace/1.0.0/overview.md): The self-hosted control plane for AI: manage LLM providers, MCP proxies, GenAI applications, and AI policies, deployed with Docker Compose
-- [About this release](https://wso2.com/api-platform/docs/ai-workspace/1.0.0/about-this-release.md): Features, compatible product versions, key considerations, and known limitations of WSO2 AI Workspace 1.0.0.
+- [About this release](https://wso2.com/api-platform/docs/ai-workspace/1.0.0/about-this-release.md): Features, compatible product versions, key considerations, and known limitations of Choreo AI Workspace 1.0.0.
 - [AI Workspace Quick Start Guide](https://wso2.com/api-platform/docs/ai-workspace/1.0.0/getting-started.md): Run AI Workspace locally with Docker Compose, connect an AI Gateway, configure an LLM provider, and run a real prompt through it
 - [AI Workspace configuration and environment interpolation](https://wso2.com/api-platform/docs/ai-workspace/1.0.0/setting-up/configuration.md): How AI Workspace and the Platform API load config.toml, inject environment values and mounted files through interpolation tokens, and keep secrets out of it.
 - [Change the ports AI Workspace uses](https://wso2.com/api-platform/docs/ai-workspace/1.0.0/setting-up/ports.md): Move the AI Workspace and Platform API off their default ports, either by remapping the published host port or by changing the port each service listens on.

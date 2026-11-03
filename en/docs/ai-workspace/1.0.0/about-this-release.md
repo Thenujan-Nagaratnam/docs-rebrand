@@ -1,6 +1,6 @@
 ---
 title: "About this release"
-description: "Features, compatible product versions, key considerations, and known limitations of WSO2 AI Workspace 1.0.0."
+description: "Features, compatible product versions, key considerations, and known limitations of Choreo AI Workspace 1.0.0."
 canonical_url: https://wso2.com/api-platform/docs/ai-workspace/1.0.0/about-this-release/
 md_url: https://wso2.com/api-platform/docs/ai-workspace/1.0.0/about-this-release.md
 tags:
@@ -16,7 +16,7 @@ content_type: "reference"
 
 AI Workspace is the control plane for managing how applications access artificial intelligence (AI) services. Platform teams register [AI Gateway runtimes](ai-gateways/setting-up.md) in it, configure large language model (LLM) [providers](llm-providers/overview.md) and [proxies](llm-proxies/overview.md), attach [AI policies](policies/overview.md), and manage [credentials](secrets-management.md). Developers then point their applications and agents at the deployed endpoints. It runs as a distribution you deploy yourself, keeps its own database, and reaches gateways through explicit deployment rather than automatic propagation.
 
-**WSO2 AI Workspace 1.0.0** is the first AI Workspace release. Every capability listed below is available for the first time, so there is no predecessor to upgrade from.
+**Choreo AI Workspace 1.0.0** is the first AI Workspace release. Every capability listed below is available for the first time, so there is no predecessor to upgrade from.
 
 For more information on AI Workspace, see the [AI Workspace overview](overview.md).
 

@@ -64,14 +64,14 @@ Before you begin, make sure you have:
 - An OAuth 2.0 identity provider that publishes a JSON Web Key Set (JWKS) endpoint, such as Asgardeo, Microsoft Entra ID, Okta, Keycloak, or Auth0. You need this only for JWT authentication.
 - [Claude Code](https://code.claude.com/docs/en/overview) installed
 
-## Step 1: Start an AI Gateway on WSO2 AI Workspace
+## Step 1: Start an AI Gateway on Choreo AI Workspace
 
 !!! note
     If you have created and activated an AI Gateway instance, skip over to step 2.
 
 If an AI Gateway is not already created, follow these steps:
 
-1. **Log in to the WSO2 AI Workspace** as an admin.
+1. **Log in to the Choreo AI Workspace** as an admin.
 
 2. Make sure you are at the organization level. Then select the organization from the header tab at the top of the page.
 

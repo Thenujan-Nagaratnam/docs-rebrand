@@ -60,7 +60,7 @@ The LLM proxy is deployed on the AI Gateway, which sits between your application
 
 ## Step 1: Create an organization and project
 
-Go to the [WSO2 AI Workspace](https://ai-workspace.bijira.dev/) and sign in with your Google, GitHub, or Microsoft account.
+Go to the [Choreo AI Workspace](https://ai-workspace.bijira.dev/) and sign in with your Google, GitHub, or Microsoft account.
 
 If this is your first time signing in, you'll be prompted to create an organization. Enter a name, accept the privacy policy and terms of use, and click **Create**.
 
