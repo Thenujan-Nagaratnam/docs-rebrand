@@ -25,7 +25,7 @@ verification.
 automatically scoped to this organization.
 
 **Supported signing algorithms**: RS256, RS384, RS512 (RSA) and ES256, ES384, ES512 (ECDSA).
-Works with any standards-compliant IDP (Keycloak, Azure AD, Okta, Auth0, WSO2 IS, etc.).
+Works with any standards-compliant IDP (Keycloak, Azure AD, Okta, Auth0, Choreo IS, etc.).
 
 ## Scope-Based Access Control
 
