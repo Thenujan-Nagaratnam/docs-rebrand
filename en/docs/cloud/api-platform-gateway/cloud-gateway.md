@@ -11,7 +11,7 @@ The API Management Cloud Gateway is the default gateway available in your organi
 | Feature | Description |
 |---------|-------------|
 | **Zero Setup** | No infrastructure provisioning or configuration required |
-| **Fully Managed** | WSO2 handles all operations, scaling, and maintenance |
+| **Fully Managed** | Choreo Labs handles all operations, scaling, and maintenance |
 | **High Availability** | Built-in redundancy with automatic failover |
 | **Auto-Scaling** | Automatically scales based on API traffic |
 | **Global Reach** | Available across multiple cloud regions |

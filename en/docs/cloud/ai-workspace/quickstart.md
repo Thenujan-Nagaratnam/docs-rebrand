@@ -47,7 +47,7 @@ It's written for platform engineers, developers, and anyone evaluating AI Worksp
 
 The gateway you run fans out to both back ends:
 
-![AI Gateway routes requests to an LLM provider and an MCP server, configured by AI Workspace, which WSO2 hosts](../../assets/img/ai-gateway/ai-workspace/quickstart/architecture-overview.svg)
+![AI Gateway routes requests to an LLM provider and an MCP server, configured by AI Workspace, which Choreo Labs hosts](../../assets/img/ai-gateway/ai-workspace/quickstart/architecture-overview.svg)
 
 ## Before you start
 

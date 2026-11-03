@@ -52,8 +52,8 @@ Each component is a separate product. You can start with one gateway and add the
 
 Choreo API Management supports the following deployment models:
 
-- **Cloud (SaaS):** WSO2 runs the control plane and gateways for you as a software as a service (SaaS) offering.
-- **Hybrid:** WSO2 runs the control plane, and the gateways run in your infrastructure. Your traffic never leaves your infrastructure.
+- **Cloud (SaaS):** Choreo Labs runs the control plane and gateways for you as a software as a service (SaaS) offering.
+- **Hybrid:** Choreo Labs runs the control plane, and the gateways run in your infrastructure. Your traffic never leaves your infrastructure.
 - **Self-managed:** everything runs in your infrastructure, with multi-tenancy and air-gapped support.
 - **Standalone:** a gateway runs alone, with no control plane, and you configure it as code.
 
@@ -337,7 +337,7 @@ Rolling upgrades drain pods gracefully. A pod stops taking new requests and fini
 
 Yes. Policies and guardrails come from the Policy Hub on their own version track. A policy release doesn't affect running gateways, and any gateway version can use any Policy Hub policy.
 
-Independent versioning matters because AI evolves rapidly. New risks and model behaviors appear between gateway releases, and you shouldn't have to wait for a full upgrade to address them. For example, WSO2 shipped the Jev guardrails weeks after the gateway release. You can adopt protections as soon as WSO2 publishes them, without upgrading or redeploying the gateway.
+Independent versioning matters because AI evolves rapidly. New risks and model behaviors appear between gateway releases, and you shouldn't have to wait for a full upgrade to address them. For example, Choreo Labs shipped the Jev guardrails weeks after the gateway release. You can adopt protections as soon as Choreo Labs publishes them, without upgrading or redeploying the gateway.
 
 For more information, see the [Policy Hub](policy-hub/overview.md).
 
@@ -346,10 +346,10 @@ For more information, see the [Policy Hub](policy-hub/overview.md).
 Upgrade responsibility depends on the deployment model:
 
 - **Self-managed:** you control upgrades and their timing, with WSO2 update tools. The published support service level agreement (SLA) covers each version.
-- **Hybrid:** WSO2 upgrades the SaaS control plane, and you upgrade your gateways. The control plane stays compatible with earlier gateway versions within the support SLA.
-- **Cloud:** WSO2 manages planned upgrades and migrations, and announces them in advance.
+- **Hybrid:** Choreo Labs upgrades the SaaS control plane, and you upgrade your gateways. The control plane stays compatible with earlier gateway versions within the support SLA.
+- **Cloud:** Choreo Labs manages planned upgrades and migrations, and announces them in advance.
 
-WSO2 publishes releases, dates, and end-of-life information in the WSO2 Release Matrix.
+Choreo Labs publishes releases, dates, and end-of-life information in the WSO2 Release Matrix.
 
 ### How are upstream model version changes handled?
 
@@ -452,7 +452,7 @@ The AI Gateway protects MCP interactions in the following ways:
 - MCP-specific rate limits per capability, with several quotas
 - PII masking and URL validation on MCP traffic
 - Tool input validation and output inspection through custom policies
-- Tool poisoning detection, using the [tool poisoning detection model](https://huggingface.co/wso2/tool-poisoning-detection) that WSO2 publishes on Hugging Face
+- Tool poisoning detection, using the [tool poisoning detection model](https://huggingface.co/wso2/tool-poisoning-detection) that Choreo Labs publishes on Hugging Face
 - User context passed to upstream MCP servers after authentication terminates at the gateway
 
 ### What guardrails apply to agents and high-risk actions?

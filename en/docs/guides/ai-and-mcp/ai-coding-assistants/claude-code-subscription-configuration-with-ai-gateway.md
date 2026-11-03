@@ -289,7 +289,7 @@ Claude Code sends requests through Choreo API Management instead of directly cal
 
 By routing Claude Code requests through the Choreo AI Gateway, you automatically gain access to built-in analytics and reporting capabilities.
 
-WSO2 provides integrated analytics, powered by Moesif, and also supports integration with external tools such as the ELK stack (**Elasticsearch**, **Logstash**, **Kibana**) and Choreo Analytics.
+Choreo Labs provides integrated analytics, powered by Moesif, and also supports integration with external tools such as the ELK stack (**Elasticsearch**, **Logstash**, **Kibana**) and Choreo Analytics.
 
 Because the authentication policy identifies the developer behind every request, these reports break usage down per user rather than per shared credential. That shows how a single subscription is consumed across teams.
 

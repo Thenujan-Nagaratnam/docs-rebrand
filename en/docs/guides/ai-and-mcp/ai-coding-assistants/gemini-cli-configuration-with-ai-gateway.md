@@ -241,7 +241,7 @@ Google Gemini CLI will now send requests through Choreo API Management instead o
 
 By routing Gemini CLI requests through the Choreo API Manager AI Gateway, you automatically gain access to built-in analytics and reporting capabilities.
 
-WSO2 provides integrated analytics, powered by Moesif, and also supports integration with external tools such as the ELK stack (**Elasticsearch**, **Logstash**, **Kibana**) and Choreo Analytics.
+Choreo Labs provides integrated analytics, powered by Moesif, and also supports integration with external tools such as the ELK stack (**Elasticsearch**, **Logstash**, **Kibana**) and Choreo Analytics.
 
 The following example shows Moesif being used to view analytics.  
 

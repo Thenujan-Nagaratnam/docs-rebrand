@@ -37,12 +37,12 @@ If you are looking for a web console where you can create APIs, configure AI gat
 
 The next question is: **who runs the infrastructure?**
 
-* **Option A: Cloud (WSO2 hosts everything)**
+* **Option A: Cloud (Choreo Labs hosts everything)**
     
     ![Option A: Choreo Cloud control plane with API Gateway and AI Gateway in cloud data plane, connecting to external LLMs and services](assets/img/overview/option-a-cloud-light.webp#only-light)
     ![Option A: Choreo Cloud control plane with API Gateway and AI Gateway in cloud data plane, connecting to external LLMs and services](assets/img/overview/option-a-cloud-dark.webp#only-dark)
 
-    The fastest way to get started. WSO2 runs the control plane (where you design and manage APIs) and the data plane (the gateways, where traffic flows). Sign up and start creating APIs within minutes. There is no infrastructure to manage.
+    The fastest way to get started. Choreo Labs runs the control plane (where you design and manage APIs) and the data plane (the gateways, where traffic flows). Sign up and start creating APIs within minutes. There is no infrastructure to manage.
 
     * **Best for:** Startups, mid-market companies, AI POCs, and teams that want to ship fast without managing infrastructure.
 
@@ -50,7 +50,7 @@ The next question is: **who runs the infrastructure?**
 
     * [Cloud documentation](cloud/introduction/what-is-bijira.md)
 
-* **Option B: Hybrid (WSO2 hosts the control plane, you host the gateways)**
+* **Option B: Hybrid (Choreo Labs hosts the control plane, you host the gateways)**
     
     ![Option B: Choreo Cloud control plane with self-hosted API Gateway and AI Gateway in customer data center, connecting to external LLMs](assets/img/overview/option-b-hybird-light.webp#only-light)
     ![Option B: Choreo Cloud control plane with self-hosted API Gateway and AI Gateway in customer data center, connecting to external LLMs](assets/img/overview/option-b-hybird-dark.webp#only-dark)
