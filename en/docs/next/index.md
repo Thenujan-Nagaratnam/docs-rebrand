@@ -42,8 +42,8 @@ The next question is: **who runs the infrastructure?**
 
 * **Option A: Cloud (WSO2 hosts everything)**
     
-    ![Option A: WSO2 Cloud control plane with API Gateway and AI Gateway in cloud data plane, connecting to external LLMs and services](../assets/img/overview/option-a-cloud-light.webp#only-light)
-    ![Option A: WSO2 Cloud control plane with API Gateway and AI Gateway in cloud data plane, connecting to external LLMs and services](../assets/img/overview/option-a-cloud-dark.webp#only-dark)
+    ![Option A: Choreo Cloud control plane with API Gateway and AI Gateway in cloud data plane, connecting to external LLMs and services](../assets/img/overview/option-a-cloud-light.webp#only-light)
+    ![Option A: Choreo Cloud control plane with API Gateway and AI Gateway in cloud data plane, connecting to external LLMs and services](../assets/img/overview/option-a-cloud-dark.webp#only-dark)
 
     The fastest way to get started. WSO2 runs the control plane (where you design and manage APIs) and the data plane (the gateways, where traffic flows). Sign up and start creating APIs within minutes. There is no infrastructure to manage.
 
@@ -55,8 +55,8 @@ The next question is: **who runs the infrastructure?**
 
 * **Option B: Hybrid (WSO2 hosts the control plane, you host the gateways)**
     
-    ![Option B: WSO2 Cloud control plane with self-hosted API Gateway and AI Gateway in customer data center, connecting to external LLMs](../assets/img/overview/option-b-hybird-light.webp#only-light)
-    ![Option B: WSO2 Cloud control plane with self-hosted API Gateway and AI Gateway in customer data center, connecting to external LLMs](../assets/img/overview/option-b-hybird-dark.webp#only-dark)
+    ![Option B: Choreo Cloud control plane with self-hosted API Gateway and AI Gateway in customer data center, connecting to external LLMs](../assets/img/overview/option-b-hybird-light.webp#only-light)
+    ![Option B: Choreo Cloud control plane with self-hosted API Gateway and AI Gateway in customer data center, connecting to external LLMs](../assets/img/overview/option-b-hybird-dark.webp#only-dark)
 
     You get the convenience of a cloud managed control plane (the UI where you design and govern APIs), but the gateways run in your own data center or cloud account. API traffic never leaves the infrastructure that you manage. This satisfies the majority of data residency requirements globally.
 

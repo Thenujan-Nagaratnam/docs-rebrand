@@ -318,7 +318,7 @@ For a walkthrough, see the [AI Gateway quick start guide](ai-gateway/1.2.0/quick
 
 You can deploy the AI Gateway in the following ways:
 
-- **Cloud:** the control plane and gateway run in WSO2 Cloud.
+- **Cloud:** the control plane and gateway run in Choreo Cloud.
 - **Hybrid:** the gateway runs in your infrastructure and connects to AI Workspace in the cloud.
 - **Self-managed:** AI Workspace, the AI Gateway, and MCP Hub all run in your infrastructure.
 - **Standalone:** only the gateway runs, with no control plane.

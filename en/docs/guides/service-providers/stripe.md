@@ -33,7 +33,7 @@ A step-by-step guide for billing with Stripe.
 
 ## Stripe billing for APIs
 
-In WSO2 Cloud, API Platform creates the Stripe products and prices for your plans and reports usage to Stripe, so you don't write billing code.
+In Choreo Cloud, API Platform creates the Stripe products and prices for your plans and reports usage to Stripe, so you don't write billing code.
 
 <div class="vendor-cap" markdown="1">
 
