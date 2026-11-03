@@ -1,6 +1,6 @@
 ---
 title: "Customize Developer Portal as an MCP Hub"
-description: "Switch the WSO2 API Platform Developer Portal to MCP Hub mode for a streamlined, MCP-only browsing and theming experience."
+description: "Switch the Choreo API Management Developer Portal to MCP Hub mode for a streamlined, MCP-only browsing and theming experience."
 canonical_url: https://wso2.com/api-platform/docs/cloud/mcp-servers/devportal-mcp-hub/
 md_url: https://wso2.com/api-platform/docs/cloud/mcp-servers/devportal-mcp-hub.md
 tags:
