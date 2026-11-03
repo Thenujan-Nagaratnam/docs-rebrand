@@ -232,7 +232,7 @@ The platform also provides the following security features:
 You onboard agents as applications. Each agent gets its own credentials, subscriptions, scopes, policies, and analytics identity. Agent authentication works as follows:
 
 - **Flows:** OAuth2 client credentials, JWT bearer token exchange, mTLS, and API keys with IP address or Classless Inter-Domain Routing (CIDR) restrictions.
-- **Identity providers:** WSO2 Identity Server, Okta, Keycloak, Microsoft Entra ID, Auth0, and PingFederate.
+- **Identity providers:** Choreo Identity Server, Okta, Keycloak, Microsoft Entra ID, Auth0, and PingFederate.
 - **Identity propagation:** the gateway forwards the agent identity to backends in the `X-JWT-Assertion` header.
 - **Usage limits:** per-subscription token quotas limit each agent's LLM usage.
 
@@ -388,7 +388,7 @@ The gateway works with any identity provider that supports standard protocols:
 - **Standards:** OAuth2, OIDC, SAML, JWT, and API keys.
 - **Identity providers:** Microsoft Entra ID, Okta, Keycloak, Auth0, PingFederate, Google, and any other OIDC or SAML provider.
 
-With WSO2 Identity Server, you can also federate across these providers. You can add single sign-on (SSO), multi-factor authentication (MFA), and adaptive authentication too.
+With Choreo Identity Server, you can also federate across these providers. You can add single sign-on (SSO), multi-factor authentication (MFA), and adaptive authentication too.
 
 ### At what levels can access policies be enforced?
 

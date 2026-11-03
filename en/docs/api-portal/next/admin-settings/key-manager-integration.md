@@ -84,7 +84,7 @@ Rows marked **In the portal** apply only when the portal registers applications.
 | Type | Use for |
 |---|---|
 | `thunderid` | ThunderID. A short property list tuned to that key manager — see [Set up ThunderID](key-manager-thunder.md). |
-| `wso2is` | WSO2 Identity Server, using its DCR v1.1 API. |
+| `wso2is` | Choreo Identity Server, using its DCR v1.1 API. |
 | `asgardeo` | Asgardeo. |
 | `custom` | Any key manager implementing RFC 7591 and RFC 7592, with no driver of its own — see [Set up any DCR-compatible key manager](key-manager-custom-dcr.md). |
 | `provision` | No registration at all: developers import a client ID they created elsewhere. |
