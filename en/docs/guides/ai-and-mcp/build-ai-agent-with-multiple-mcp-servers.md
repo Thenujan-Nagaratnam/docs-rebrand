@@ -1,6 +1,6 @@
 ---
 title: "Build an AI agent that uses aggregated MCP tools from multiple APIs"
-description: "Connect an AI agent to three independently governed MCP servers — CRM, Orders, and Knowledge Base — through the WSO2 AI Gateway, with token budgeting and PII masking on every reasoning call."
+description: "Connect an AI agent to three independently governed MCP servers — CRM, Orders, and Knowledge Base — through the Choreo AI Gateway, with token budgeting and PII masking on every reasoning call."
 canonical_url: https://wso2.com/api-platform/docs/guides/ai-and-mcp/build-ai-agent-with-multiple-mcp-servers/
 md_url: https://wso2.com/api-platform/docs/guides/ai-and-mcp/build-ai-agent-with-multiple-mcp-servers.md
 tags:
@@ -18,7 +18,7 @@ content_type: "tutorial"
 
 ## Overview
 
-This guide shows you how to connect a Python AI agent to three separately governed MCP servers; a CRM, an order management system, and a knowledge base, all through the WSO2 AI Gateway. By the end, you'll have a running agent that can answer multi-step questions like "Find customer C-4821, check their latest order, and tell me if there are any relevant return policy articles" by discovering tools from all three servers at startup and routing each call through the gateway, where authentication, rate limits, and audit logs are enforced automatically.
+This guide shows you how to connect a Python AI agent to three separately governed MCP servers; a CRM, an order management system, and a knowledge base, all through the Choreo AI Gateway. By the end, you'll have a running agent that can answer multi-step questions like "Find customer C-4821, check their latest order, and tell me if there are any relevant return policy articles" by discovering tools from all three servers at startup and routing each call through the gateway, where authentication, rate limits, and audit logs are enforced automatically.
 
 The agent also calls Claude through a WSO2 LLM Gateway endpoint. Every reasoning call is token-budgeted, and customer data fetched from the CRM is PII-masked before it reaches Anthropic.
 
@@ -446,6 +446,6 @@ python agent.py
 
 ## Try the Sample
 
-The companion sample runs this setup locally using the WSO2 AI Gateway standalone and WireMock mock backends, no Bijira cloud account needed.
+The companion sample runs this setup locally using the Choreo AI Gateway standalone and WireMock mock backends, no Bijira cloud account needed.
 
 [View the sample on GitHub](https://github.com/wso2/api-platform/tree/main/samples/ai-agent-with-mcp)

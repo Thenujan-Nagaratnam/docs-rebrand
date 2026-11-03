@@ -283,7 +283,7 @@ The platform handles versions, deprecation, and retirement as follows:
 
 ## AI Gateway and AI Workspace
 
-### What is the WSO2 AI Gateway?
+### What is the Choreo AI Gateway?
 
 The AI Gateway sits between applications or agents and the models, tools, and agents they call. It's one of the platform's three gateways, and runs on the same Go-based runtime and policy engine as the API Gateway. It also shares the Policy Hub, API Portal and MCP Hub, and analytics. The only difference is that the AI Gateway has its own control plane, AI Workspace.
 

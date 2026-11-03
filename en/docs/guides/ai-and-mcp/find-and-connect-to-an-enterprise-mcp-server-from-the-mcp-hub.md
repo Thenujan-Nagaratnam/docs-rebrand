@@ -58,7 +58,7 @@ In this guide, you will walk through a scenario where an AI engineer is building
     |  tool call + OAuth2
     v
 +-----------------------------+
-|  WSO2 AI Gateway            |
+|  Choreo AI Gateway          |
 |  OAuth2 · rate limiting     |
 |  audit logging              |
 +-----------------------------+

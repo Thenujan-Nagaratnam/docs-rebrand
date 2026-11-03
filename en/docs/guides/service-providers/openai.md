@@ -33,7 +33,7 @@ A step-by-step guide for Codex CLI.
 
 ## AI Gateway with OpenAI models
 
-Route, secure, and govern traffic to OpenAI models through WSO2 AI Gateway, including traffic from Codex CLI.
+Route, secure, and govern traffic to OpenAI models through Choreo AI Gateway, including traffic from Codex CLI.
 
 <div class="vendor-cap" markdown="1">
 
@@ -111,8 +111,8 @@ WSO2 API Platform and OpenAI split the work like this:
 
 | Scenario | WSO2 role | OpenAI role | Runtime traffic |
 | --- | --- | --- | --- |
-| Codex CLI through AI Gateway | Authenticates developers and applies guardrails, rate limits, and analytics | Hosts the models and bills the API key | Goes through WSO2 AI Gateway to OpenAI |
-| Applications calling OpenAI models | Proxies and governs LLM requests | Hosts the models | Goes through WSO2 AI Gateway to OpenAI |
+| Codex CLI through AI Gateway | Authenticates developers and applies guardrails, rate limits, and analytics | Hosts the models and bills the API key | Goes through Choreo AI Gateway to OpenAI |
+| Applications calling OpenAI models | Proxies and governs LLM requests | Hosts the models | Goes through Choreo AI Gateway to OpenAI |
 | Semantic caching and guardrails | Runs the cache or guardrail policy | Returns embeddings for each prompt | The gateway calls the OpenAI embeddings API alongside each request |
 
 ## Learn more

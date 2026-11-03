@@ -34,7 +34,7 @@ A step-by-step guide for Gemini CLI.
 
 ## AI Gateway with Gemini models
 
-Route, secure, and govern traffic to Gemini models through WSO2 AI Gateway, including traffic from Gemini CLI.
+Route, secure, and govern traffic to Gemini models through Choreo AI Gateway, including traffic from Gemini CLI.
 
 <div class="vendor-cap" markdown="1">
 
@@ -117,8 +117,8 @@ WSO2 API Platform and Google split the work like this:
 
 | Scenario | WSO2 role | Google role | Runtime traffic |
 | --- | --- | --- | --- |
-| Gemini CLI through AI Gateway | Authenticates developers and applies guardrails, rate limits, and analytics | Hosts the Gemini models and bills the API key | Goes through WSO2 AI Gateway to the Gemini API |
-| Applications calling Gemini models | Proxies and governs LLM requests | Hosts the Gemini models | Goes through WSO2 AI Gateway to the Gemini API |
+| Gemini CLI through AI Gateway | Authenticates developers and applies guardrails, rate limits, and analytics | Hosts the Gemini models and bills the API key | Goes through Choreo AI Gateway to the Gemini API |
+| Applications calling Gemini models | Proxies and governs LLM requests | Hosts the Gemini models | Goes through Choreo AI Gateway to the Gemini API |
 | Gateway telemetry in Google Cloud | Emits metrics and traces from the gateway | Stores and displays the telemetry | The collector sends telemetry to Google Cloud without affecting API traffic |
 
 ## Learn more

@@ -61,7 +61,7 @@ Your application
     |  { "messages": [ { "role": "user", "content": "..." } ] }
     v
 +---------------------------------------------------------+
-|  WSO2 AI Gateway                                        |
+|  Choreo AI Gateway                                      |
 |  [ LLM Proxy ]                                          |
 |  1. content-length-guardrail                             |
 |  2. word-count-guardrail                                 |

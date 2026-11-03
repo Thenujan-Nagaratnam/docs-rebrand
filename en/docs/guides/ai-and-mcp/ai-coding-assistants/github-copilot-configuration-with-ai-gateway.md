@@ -20,7 +20,7 @@ content_type: "how-to"
 
 GitHub Copilot uses GitHub-hosted models by default. Its bring your own key (BYOK) option lets you point GitHub Copilot at a model provider of your choice instead.
 
-This guide shows you how to use BYOK to route GitHub Copilot requests through the WSO2 AI Gateway to OpenAI. When developers connect GitHub Copilot to OpenAI directly, each developer needs the OpenAI API key, and there is no central place to control or track how GitHub Copilot is used. By the end, you'll have GitHub Copilot sending requests to an App LLM Proxy on the WSO2 AI Gateway, where each request is authenticated with a WSO2 API Platform API key, governed by the policies you attach, and recorded in Insights.
+This guide shows you how to use BYOK to route GitHub Copilot requests through the Choreo AI Gateway to OpenAI. When developers connect GitHub Copilot to OpenAI directly, each developer needs the OpenAI API key, and there is no central place to control or track how GitHub Copilot is used. By the end, you'll have GitHub Copilot sending requests to an App LLM Proxy on the Choreo AI Gateway, where each request is authenticated with a WSO2 API Platform API key, governed by the policies you attach, and recorded in Insights.
 
 The guide covers two GitHub Copilot clients.
 
@@ -50,22 +50,22 @@ This guide uses the following terms.
 
 ## How the request flow works
 
-When a developer selects a model configured with BYOK, GitHub Copilot sends the chat and agent requests for that model to the URL configured for the model, instead of to GitHub-hosted models. In this setup, that URL is the invoke URL of an App LLM Proxy deployed on the WSO2 AI Gateway.
+When a developer selects a model configured with BYOK, GitHub Copilot sends the chat and agent requests for that model to the URL configured for the model, instead of to GitHub-hosted models. In this setup, that URL is the invoke URL of an App LLM Proxy deployed on the Choreo AI Gateway.
 
-The following diagram shows how a GitHub Copilot request travels through the WSO2 AI Gateway.
+The following diagram shows how a GitHub Copilot request travels through the Choreo AI Gateway.
 
-[![GitHub Copilot CLI and VS Code sending requests through the App LLM Proxy and OpenAI LLM provider on the WSO2 AI Gateway to OpenAI](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/github-copilot/request-flow.svg)](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/github-copilot/request-flow.svg)
+[![GitHub Copilot CLI and VS Code sending requests through the App LLM Proxy and OpenAI LLM provider on the Choreo AI Gateway to OpenAI](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/github-copilot/request-flow.svg)](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/github-copilot/request-flow.svg)
 
 1. **GitHub Copilot to the App LLM Proxy.** GitHub Copilot CLI or GitHub Copilot in VS Code sends the request to the App LLM Proxy, with the WSO2 API Platform API key in the `X-API-Key` header.
 2. **Policy enforcement.** The App LLM Proxy checks the API key, applies the policies attached to the proxy, such as guardrails, rate limits, and prompt decorators, and publishes analytics.
 3. **Forwarding to OpenAI.** The OpenAI LLM provider adds the OpenAI API key and forwards the request to OpenAI.
-4. **Response.** OpenAI streams the response back through the WSO2 AI Gateway to GitHub Copilot.
+4. **Response.** OpenAI streams the response back through the Choreo AI Gateway to GitHub Copilot.
 
 This setup provides the following benefits.
 
 - Developers never hold the OpenAI API key. The key is stored only in the OpenAI LLM provider.
 - Each developer or team can use a separate WSO2 API Platform API key, which you can revoke without affecting others.
-- You can add or change policies at the WSO2 AI Gateway without changing GitHub Copilot settings.
+- You can add or change policies at the Choreo AI Gateway without changing GitHub Copilot settings.
 
 ---
 
@@ -196,7 +196,7 @@ You use these values when configuring GitHub Copilot.
 
 ## Step 4: Configure SSL certificate trust
 
-When using a local WSO2 AI Gateway over HTTPS, GitHub Copilot must be able to trust the certificate presented by the gateway.
+When using a local Choreo AI Gateway over HTTPS, GitHub Copilot must be able to trust the certificate presented by the gateway.
 
 If the AI Gateway uses a certificate signed by a trusted certificate authority (CA), skip this step.
 
@@ -296,7 +296,7 @@ Copilot Chat in VS Code connects to the App LLM Proxy as a custom endpoint model
 
 3. Click **Add Models**, and then select **Custom Endpoint**.
 
-4. Provide a group name for the models. For example, `WSO2 AI Gateway`.
+4. Provide a group name for the models. For example, `Choreo AI Gateway`.
 
 5. Provide a display name, and enter the API key generated from WSO2 API Platform for the App LLM Proxy.
 
@@ -309,7 +309,7 @@ Copilot Chat in VS Code connects to the App LLM Proxy as a custom endpoint model
     ```json
     {
       "id": "gpt-4.1",
-      "name": "GPT-4.1 (WSO2 AI Gateway)",
+      "name": "GPT-4.1 (Choreo AI Gateway)",
       "url": "<INVOKE URL>/chat/completions",
       "toolCalling": true,
       "vision": true,
@@ -329,14 +329,14 @@ Copilot Chat in VS Code connects to the App LLM Proxy as a custom endpoint model
 
 1. Open the **Chat** view in VS Code.
 
-2. In the model picker, under **Other Models**, select **GPT-4.1 (WSO2 AI Gateway)**.
+2. In the model picker, under **Other Models**, select **GPT-4.1 (Choreo AI Gateway)**.
 
 3. Send a prompt.
 
 Copilot Chat sends requests through WSO2 API Platform instead of directly calling OpenAI.
 
 !!! note
-    The WSO2 AI Gateway governs the GitHub Copilot requests that use the model you configure in this guide. Other GitHub Copilot features continue to use GitHub's services. The bring your own key (BYOK) options in GitHub Copilot are controlled by GitHub and might change. For the latest information, see the [GitHub Copilot CLI documentation](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/use-byok-models) and the [VS Code language models documentation](https://code.visualstudio.com/docs/agent-customization/language-models).
+    The Choreo AI Gateway governs the GitHub Copilot requests that use the model you configure in this guide. Other GitHub Copilot features continue to use GitHub's services. The bring your own key (BYOK) options in GitHub Copilot are controlled by GitHub and might change. For the latest information, see the [GitHub Copilot CLI documentation](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/use-byok-models) and the [VS Code language models documentation](https://code.visualstudio.com/docs/agent-customization/language-models).
 
 ---
 
@@ -344,9 +344,9 @@ Copilot Chat sends requests through WSO2 API Platform instead of directly callin
 
 ### View analytics
 
-By routing GitHub Copilot requests through the WSO2 AI Gateway, you automatically gain access to built-in analytics and reporting capabilities.
+By routing GitHub Copilot requests through the Choreo AI Gateway, you automatically gain access to built-in analytics and reporting capabilities.
 
-WSO2 AI Gateway provides integrated analytics, powered by Moesif.
+Choreo AI Gateway provides integrated analytics, powered by Moesif.
 
 To view the analytics, click **Insights** in the left navigation panel of AI Workspace.
 
@@ -358,7 +358,7 @@ For more information, see [Integrate with Moesif](https://wso2.com/api-platform/
 
 ### Apply guardrails
 
-WSO2 AI Gateway guardrails enable granular control over the data exchanged between GitHub Copilot and the OpenAI API.
+Choreo AI Gateway guardrails enable granular control over the data exchanged between GitHub Copilot and the OpenAI API.
 
 By applying guardrails, you can enforce security and compliance policies such as the following.
 
@@ -378,7 +378,7 @@ For more information, see [PII masking regex guardrail](https://wso2.com/api-pla
 
 ### Limit request rates
 
-WSO2 AI Gateway supports request-based and token-based rate limiting for AI APIs. This allows you to control GitHub Copilot usage when requests are routed through the gateway.
+Choreo AI Gateway supports request-based and token-based rate limiting for AI APIs. This allows you to control GitHub Copilot usage when requests are routed through the gateway.
 
 For example, you can add a **Rate Limit - Basic** policy to the App LLM Proxy from the **Guardrails & Policies** tab, and set the number of requests allowed within a time window. The gateway enforces this limit on all requests to the proxy. If the configured limit is exceeded, subsequent requests are throttled until the time window resets.
 
@@ -394,7 +394,7 @@ For more information, see [Policies overview](https://wso2.com/api-platform/docs
 
 ### Add instructions with a prompt decorator
 
-WSO2 AI Gateway supports Prompt Decorators, which allow you to modify or enrich prompts before they are sent to the backend AI provider. This is useful for enforcing consistent instructions, adding system-level context, or guiding model behavior without requiring changes in the client application.
+Choreo AI Gateway supports Prompt Decorators, which allow you to modify or enrich prompts before they are sent to the backend AI provider. This is useful for enforcing consistent instructions, adding system-level context, or guiding model behavior without requiring changes in the client application.
 
 For example, you can configure a Prompt Decorator in the request flow to append an instruction to every prompt.
 

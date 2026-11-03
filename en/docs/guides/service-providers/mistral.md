@@ -18,7 +18,7 @@ WSO2 API Platform works alongside Mistral AI. Govern traffic to Mistral models, 
 
 ## AI Gateway with Mistral models
 
-Route, secure, and govern traffic to Mistral AI models through WSO2 AI Gateway.
+Route, secure, and govern traffic to Mistral AI models through Choreo AI Gateway.
 
 <div class="vendor-cap" markdown="1">
 
@@ -122,7 +122,7 @@ WSO2 API Platform and Mistral AI split the work like this:
 
 | Scenario | WSO2 role | Mistral role | Runtime traffic |
 | --- | --- | --- | --- |
-| Applications calling Mistral models | Proxies and governs LLM requests | Hosts the models | Goes through WSO2 AI Gateway to Mistral |
+| Applications calling Mistral models | Proxies and governs LLM requests | Hosts the models | Goes through Choreo AI Gateway to Mistral |
 | Semantic caching and guardrails | Runs the cache or guardrail policy | Returns embeddings for each prompt | The gateway calls the Mistral embeddings API alongside each request |
 
 ## Learn more

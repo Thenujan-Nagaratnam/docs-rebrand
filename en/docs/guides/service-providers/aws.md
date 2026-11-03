@@ -24,7 +24,7 @@ Step-by-step guides for AWS. Guides are part of this documentation. Tutorials ar
 
 <div class="vendor-guide-list" markdown="1">
 
-- [Use Amazon Bedrock and Bedrock Guardrails with WSO2 AI Gateway](https://wso2.com/api-platform/learn/aws-bedrock-llm-guardrails-wso2-ai-gateway/)
+- [Use Amazon Bedrock and Bedrock Guardrails with Choreo AI Gateway](https://wso2.com/api-platform/learn/aws-bedrock-llm-guardrails-wso2-ai-gateway/)
 
     Register Bedrock in AI Workspace, create an App LLM Proxy, attach a native Bedrock Guardrail, and verify request and response validation.
 
@@ -40,7 +40,7 @@ Step-by-step guides for AWS. Guides are part of this documentation. Tutorials ar
 
 ## AI Gateway with Amazon Bedrock
 
-Route, secure, and govern traffic to foundation models on Amazon Bedrock through WSO2 AI Gateway, without changing your client applications.
+Route, secure, and govern traffic to foundation models on Amazon Bedrock through Choreo AI Gateway, without changing your client applications.
 
 <div class="vendor-cap" markdown="1">
 
@@ -62,7 +62,7 @@ Connect Amazon Bedrock and manage its models and credentials centrally.
 
 <div class="vendor-links" data-deployments="self-hosted" markdown="1">
 
-- [Use Amazon Bedrock and Bedrock Guardrails with WSO2 AI Gateway](https://wso2.com/api-platform/learn/aws-bedrock-llm-guardrails-wso2-ai-gateway/) <span class="vendor-meta">Learn Hub tutorial</span>
+- [Use Amazon Bedrock and Bedrock Guardrails with Choreo AI Gateway](https://wso2.com/api-platform/learn/aws-bedrock-llm-guardrails-wso2-ai-gateway/) <span class="vendor-meta">Learn Hub tutorial</span>
 - [Amazon Bedrock provider](../../ai-gateway/2026.09.24/gateway-artifacts/llm-provider/supported-providers/aws-bedrock.md) <span class="vendor-meta">AI Gateway</span>
 - [Configure an LLM provider](../../ai-workspace/1.0.0/llm-providers/configure-provider.md#authentication) <span class="vendor-meta">AI Workspace</span>
 
@@ -253,7 +253,7 @@ WSO2 API Platform and AWS split the work like this:
 
 | Scenario | WSO2 role | AWS role | Runtime traffic |
 | --- | --- | --- | --- |
-| Amazon Bedrock through AI Gateway | Proxies and governs AI requests | Hosts the selected model and optional Bedrock guardrail | Goes through WSO2 AI Gateway to Amazon Bedrock |
+| Amazon Bedrock through AI Gateway | Proxies and governs AI requests | Hosts the selected model and optional Bedrock guardrail | Goes through Choreo AI Gateway to Amazon Bedrock |
 | Amazon API Gateway discovery | Control plane, governance, catalog, and compliance | Hosts and runs the API | Goes directly to Amazon API Gateway |
 | Gateway deployed on AWS | Runs the gateway software and policies | Provides compute, workload identity, and observability backends | Depends on the deployed gateway topology |
 

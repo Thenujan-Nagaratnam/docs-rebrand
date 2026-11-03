@@ -20,7 +20,7 @@ WSO2 API Platform works alongside the Microsoft Azure services you already use. 
 
 ## AI Gateway with Azure OpenAI and Azure AI Foundry
 
-Route, secure, and govern traffic to your Azure model deployments through WSO2 AI Gateway.
+Route, secure, and govern traffic to your Azure model deployments through Choreo AI Gateway.
 
 <div class="vendor-cap" markdown="1">
 
@@ -213,7 +213,7 @@ WSO2 API Platform and Azure split the work like this:
 
 | Scenario | WSO2 role | Azure role | Runtime traffic |
 | --- | --- | --- | --- |
-| Azure OpenAI and AI Foundry through AI Gateway | Proxies and governs LLM requests, and tracks cost per deployment | Hosts the model deployments | Goes through WSO2 AI Gateway to your Azure deployment |
+| Azure OpenAI and AI Foundry through AI Gateway | Proxies and governs LLM requests, and tracks cost per deployment | Hosts the model deployments | Goes through Choreo AI Gateway to your Azure deployment |
 | Azure AI Content Safety | Runs the guardrail and blocks or passes the request | Scores the content | The gateway calls Content Safety alongside each request |
 | Entra ID and Azure Monitor | Validates Entra ID tokens and emits telemetry | Issues tokens, and stores and displays telemetry | API traffic goes through the WSO2 gateway, and telemetry goes to Azure Monitor |
 

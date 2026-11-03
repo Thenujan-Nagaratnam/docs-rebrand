@@ -24,7 +24,7 @@ Your application
     |  HTTPS + API key
     v
 +---------------------------------------+
-|  WSO2 AI Gateway                      |
+|  Choreo AI Gateway                    |
 |  [ LLM Proxy ]                        |
 |  auth · rate limiting · audit logging |
 +---------------------------------------+

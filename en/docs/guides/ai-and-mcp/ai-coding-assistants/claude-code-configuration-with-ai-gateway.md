@@ -255,7 +255,7 @@ For more information on Analytics, refer to the official [WSO2 API Platform Docu
 
 ---
 
-### Implement WSO2 AI Gateway Guardrails for Enhanced Control
+### Implement Choreo AI Gateway Guardrails for Enhanced Control
 
 Choreo AI Gateway guardrails enable granular control over the data exchanged between Claude Code and the Anthropic API.
 

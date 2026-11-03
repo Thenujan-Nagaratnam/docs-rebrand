@@ -216,7 +216,7 @@ AI Workspace deploys artifacts to the AI Gateway and shares a control plane with
 
 | Product | Compatible version |
 |---------|--------------------|
-| WSO2 AI Gateway | 1.2.0 |
+| Choreo AI Gateway | 1.2.0 |
 | WSO2 API Portal | 1.0.0 |
 
 ## Key changes

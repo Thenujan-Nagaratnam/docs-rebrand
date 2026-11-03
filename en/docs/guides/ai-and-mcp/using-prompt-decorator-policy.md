@@ -42,7 +42,7 @@ Your application
     |  { "messages": [ { "role": "user", "content": "Hi, I'd like to book a room." } ] }
     v
 +---------------------------------------------------+
-|  WSO2 AI Gateway                                  |
+|  Choreo AI Gateway                                |
 |  [ LLM Proxy ]                                    |
 |  auth · prompt decoration · audit logging         |
 |                                                   |

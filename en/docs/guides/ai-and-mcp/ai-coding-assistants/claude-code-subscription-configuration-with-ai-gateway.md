@@ -299,7 +299,7 @@ The following example shows Moesif being used to view analytics.
 
 For more information, see [Analytics overview](../../../analytics/overview.md).
 
-### Implement WSO2 AI Gateway guardrails for enhanced control
+### Implement Choreo AI Gateway guardrails for enhanced control
 
 Choreo AI Gateway guardrails enable granular control over the data exchanged between Claude Code and the Anthropic API.
 

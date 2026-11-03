@@ -68,7 +68,7 @@ Step-by-step guides for Claude Code and Claude Desktop. Guides are part of this 
 
 ## AI Gateway with Claude models
 
-Route, secure, and govern traffic to Claude models through WSO2 AI Gateway, including traffic from Claude Code.
+Route, secure, and govern traffic to Claude models through Choreo AI Gateway, including traffic from Claude Code.
 
 <div class="vendor-cap" markdown="1">
 
@@ -157,8 +157,8 @@ WSO2 API Platform and Anthropic split the work like this:
 
 | Scenario | WSO2 role | Anthropic role | Runtime traffic |
 | --- | --- | --- | --- |
-| Claude Code through AI Gateway | Authenticates developers and applies guardrails, rate limits, and analytics | Hosts the Claude models and bills the API key or subscription | Goes through WSO2 AI Gateway to Anthropic |
-| Applications calling Claude models | Proxies and governs LLM requests | Hosts the Claude models | Goes through WSO2 AI Gateway to Anthropic |
+| Claude Code through AI Gateway | Authenticates developers and applies guardrails, rate limits, and analytics | Hosts the Claude models and bills the API key or subscription | Goes through Choreo AI Gateway to Anthropic |
+| Applications calling Claude models | Proxies and governs LLM requests | Hosts the Claude models | Goes through Choreo AI Gateway to Anthropic |
 | Claude Desktop and Claude Code with governed tools | Proxies and governs your APIs and MCP servers | Provides the Claude client and model | Tool calls go through WSO2, and model requests go directly to Anthropic |
 
 ## Learn more

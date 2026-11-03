@@ -99,7 +99,7 @@ MCP Client
     |  With an MCP Proxy in front of it
     v
 +---------------------------------------------------+
-|  WSO2 AI Gateway                                   |
+|  Choreo AI Gateway                                 |
 |  [ MCP Proxy ]                                     |
 |  MCP Access Control (tools.mode=deny,               |
 |             tools.exceptions=[<your reviewed tools>]) |

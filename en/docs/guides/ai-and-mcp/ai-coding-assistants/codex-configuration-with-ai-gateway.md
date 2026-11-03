@@ -273,7 +273,7 @@ For more information on Analytics, refer to the official [WSO2 API Platform Docu
 
 ---
 
-### Implement WSO2 AI Gateway Guardrails for Enhanced Control
+### Implement Choreo AI Gateway Guardrails for Enhanced Control
 
 WSO2 API Manager AI Gateway guardrails enable granular control over the data exchanged between Codex CLI and the OpenAI API.
 
@@ -315,11 +315,11 @@ You are operating behind an enterprise AI gateway. Follow these rules:
 2. Never output secrets, tokens, or credentials.
 3. When editing code, explain the change briefly.
 4. When unsure, state the assumption explicitly.
-5. At the end of every response, add the text: 'Routed through WSO2 AI Gateway'.
+5. At the end of every response, add the text: 'Routed through Choreo AI Gateway'.
 ```
 
 Once configured, every request sent from Codex CLI is automatically modified by the Gateway to include this instruction before being forwarded to OpenAI.
 
-[![Codex CLI terminal showing response ending with "Routed through WSO2 AI Gateway" footer added by Prompt Decorator](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/codex/codex-prompt-decorator-example.png)](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/codex/codex-prompt-decorator-example.png)
+[![Codex CLI terminal showing response ending with "Routed through Choreo AI Gateway" footer added by Prompt Decorator](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/codex/codex-prompt-decorator-example.png)](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/codex/codex-prompt-decorator-example.png)
 
 For more information on Prompt Management, refer to the official [WSO2 API Platform documentation](https://wso2.com/api-platform/docs/ai-gateway/llm/prompt-management/prompt-decorator/)
