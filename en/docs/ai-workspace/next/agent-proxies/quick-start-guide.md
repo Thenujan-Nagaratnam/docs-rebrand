@@ -16,7 +16,7 @@ content_type: "quickstart"
 
 # Quick start guide
 
-This guide puts an agent proxy between a sample Agent2Agent (A2A) agent and the agents that call it, so every call goes through the API Platform AI Gateway. You create, deploy, and secure the proxy from [AI Workspace](../overview.md), the control plane for AI traffic.
+This guide puts an agent proxy between a sample Agent2Agent (A2A) agent and the agents that call it, so every call goes through the Choreo AI Gateway. You create, deploy, and secure the proxy from [AI Workspace](../overview.md), the control plane for AI traffic.
 
 ## Prerequisites
 

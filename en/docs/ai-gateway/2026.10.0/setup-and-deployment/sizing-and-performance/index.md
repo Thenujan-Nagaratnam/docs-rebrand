@@ -1,5 +1,5 @@
 ---
-title: "API Platform AI Gateway Performance"
+title: "Choreo AI Gateway Performance"
 description: "AI Gateway performance test methodology, deployment architecture, metrics, and benchmark results for two-CPU and four-CPU runtimes."
 canonical_url: https://wso2.com/api-platform/docs/ai-gateway/2026.10.0/setup-and-deployment/sizing-and-performance/
 md_url: https://wso2.com/api-platform/docs/ai-gateway/2026.10.0/setup-and-deployment/sizing-and-performance.md
@@ -13,7 +13,7 @@ last_updated: 2026-08-17
 content_type: "overview"
 ---
 
-# API Platform AI Gateway Performance
+# Choreo AI Gateway Performance
 
 The performance of the Choreo AI Gateway was evaluated using the following APIs, all of which invoke a simple Netty HTTP Echo Service as the backend. The Netty-based backend echoes each request after a configurable delay and with a configurable response size, simulating an LLM provider invocation.
 

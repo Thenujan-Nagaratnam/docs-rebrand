@@ -1,6 +1,6 @@
 ---
 title: "Gateway logs"
-description: "Configure centralized log collection for API Platform AI Gateway using Fluent Bit, OpenSearch, and alternative logging stacks."
+description: "Configure centralized log collection for Choreo AI Gateway using Fluent Bit, OpenSearch, and alternative logging stacks."
 canonical_url: https://wso2.com/api-platform/docs/ai-gateway/2026.10.0/logging-and-tracing/gateway-logs/
 md_url: https://wso2.com/api-platform/docs/ai-gateway/2026.10.0/logging-and-tracing/gateway-logs.md
 tags:

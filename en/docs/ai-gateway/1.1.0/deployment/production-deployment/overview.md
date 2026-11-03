@@ -1,6 +1,6 @@
 ---
 title: "Production Deployment Overview"
-description: "Plan a high-availability production deployment of API Platform AI Gateway 1.1.0 on Kubernetes with Helm, PostgreSQL, and replicated workloads."
+description: "Plan a high-availability production deployment of Choreo AI Gateway 1.1.0 on Kubernetes with Helm, PostgreSQL, and replicated workloads."
 canonical_url: https://wso2.com/api-platform/docs/ai-gateway/1.1.0/deployment/production-deployment/overview/
 md_url: https://wso2.com/api-platform/docs/ai-gateway/1.1.0/deployment/production-deployment/overview.md
 tags:
@@ -16,7 +16,7 @@ content_type: "concept"
 
 # Production deployment overview
 
-This section is for platform engineers and site reliability engineers who run API Platform AI Gateway 1.1.0 for an organization. It covers a highly available Helm deployment on Kubernetes:
+This section is for platform engineers and site reliability engineers who run Choreo AI Gateway 1.1.0 for an organization. It covers a highly available Helm deployment on Kubernetes:
 
 - Hardened security.
 - An external PostgreSQL database shared by every controller replica.

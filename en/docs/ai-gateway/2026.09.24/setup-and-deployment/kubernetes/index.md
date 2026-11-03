@@ -1,6 +1,6 @@
 ---
 title: "AI Gateway Kubernetes Deployment Modes"
-description: "Choose between standalone and operator-managed Kubernetes deployment modes for API Platform AI Gateway."
+description: "Choose between standalone and operator-managed Kubernetes deployment modes for Choreo AI Gateway."
 canonical_url: https://wso2.com/api-platform/docs/ai-gateway/next/setup-and-deployment/kubernetes/
 md_url: https://wso2.com/api-platform/docs/ai-gateway/next/setup-and-deployment/kubernetes.md
 tags:

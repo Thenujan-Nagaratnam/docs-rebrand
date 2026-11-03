@@ -16,7 +16,7 @@ content_type: "how-to"
 
 # Deploy AI Gateway on OpenShift in standalone mode
 
-This guide explains how to run API Platform AI Gateway on Red Hat OpenShift with the gateway Helm chart only, without the Gateway Operator. The AI Gateway runs the same gateway chart and images as API Platform Gateway, so the deployment steps are the same; the AI-specific steps are in [Step 8](#step-8) and [AI traffic on OpenShift](#ai-traffic). It's intended for platform engineers who deploy and operate the gateway.
+This guide explains how to run Choreo AI Gateway on Red Hat OpenShift with the gateway Helm chart only, without the Gateway Operator. The AI Gateway runs the same gateway chart and images as API Platform Gateway, so the deployment steps are the same; the AI-specific steps are in [Step 8](#step-8) and [AI traffic on OpenShift](#ai-traffic). It's intended for platform engineers who deploy and operate the gateway.
 
 Gateway artifacts can be deployed on OpenShift using the same Helm charts, Docker images, and configuration model as standard Kubernetes deployments. By default, OpenShift may assign a random UID to the container process within the project's permitted range. Containers typically run with GID 0 (the root group), allowing applications to access files and directories with appropriate group permissions without requiring root privileges. When deploying gateway artifacts, ensure that the pod and container security contexts configured through the Helm chart values are compatible with the Security Context Constraints (SCCs) enforced by your OpenShift cluster. Review the [Security context](#security-context) section for configuration guidance.
 

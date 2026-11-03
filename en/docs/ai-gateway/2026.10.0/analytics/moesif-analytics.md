@@ -1,6 +1,6 @@
 ---
 title: "Moesif Analytics"
-description: "Configure Moesif in API Platform AI Gateway to capture and publish API request and response data."
+description: "Configure Moesif in Choreo AI Gateway to capture and publish API request and response data."
 canonical_url: https://wso2.com/api-platform/docs/ai-gateway/2026.10.0/analytics/moesif-analytics/
 md_url: https://wso2.com/api-platform/docs/ai-gateway/2026.10.0/analytics/moesif-analytics.md
 tags:

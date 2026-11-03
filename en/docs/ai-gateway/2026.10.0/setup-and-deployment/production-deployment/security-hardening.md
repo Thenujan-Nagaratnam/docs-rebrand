@@ -1,6 +1,6 @@
 ---
 title: "Security Hardening"
-description: "Harden API Platform AI Gateway before production: AES-256 at-rest encryption keys, TLS for the listener and upstreams, and management API authentication."
+description: "Harden Choreo AI Gateway before production: AES-256 at-rest encryption keys, TLS for the listener and upstreams, and management API authentication."
 canonical_url: https://wso2.com/api-platform/docs/ai-gateway/2026.10.0/setup-and-deployment/production-deployment/security-hardening/
 md_url: https://wso2.com/api-platform/docs/ai-gateway/2026.10.0/setup-and-deployment/production-deployment/security-hardening.md
 tags:

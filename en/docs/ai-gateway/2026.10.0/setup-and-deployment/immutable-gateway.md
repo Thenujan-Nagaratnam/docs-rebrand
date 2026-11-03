@@ -1,6 +1,6 @@
 ---
 title: "Immutable Gateway"
-description: "Run API Platform AI Gateway in immutable mode, loading LLM and MCP configurations from files at startup for GitOps workflows."
+description: "Run Choreo AI Gateway in immutable mode, loading LLM and MCP configurations from files at startup for GitOps workflows."
 canonical_url: https://wso2.com/api-platform/docs/ai-gateway/2026.10.0/setup-and-deployment/immutable-gateway/
 md_url: https://wso2.com/api-platform/docs/ai-gateway/2026.10.0/setup-and-deployment/immutable-gateway.md
 tags:

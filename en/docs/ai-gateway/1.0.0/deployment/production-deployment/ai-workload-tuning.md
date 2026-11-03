@@ -1,6 +1,6 @@
 ---
 title: "Tune the Gateway for AI Traffic"
-description: "Tune API Platform AI Gateway for LLM and MCP traffic: streaming timeouts, guardrail limits, cost pricing data, and semantic cache backing."
+description: "Tune Choreo AI Gateway for LLM and MCP traffic: streaming timeouts, guardrail limits, cost pricing data, and semantic cache backing."
 canonical_url: https://wso2.com/api-platform/docs/ai-gateway/1.0.0/deployment/production-deployment/ai-workload-tuning/
 md_url: https://wso2.com/api-platform/docs/ai-gateway/1.0.0/deployment/production-deployment/ai-workload-tuning.md
 tags:

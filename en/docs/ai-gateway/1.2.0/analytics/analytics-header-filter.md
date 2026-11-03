@@ -1,6 +1,6 @@
 ---
 title: "Analytics Header Filter"
-description: "Control which request and response headers are sent to analytics backends using allow or deny mode in API Platform AI Gateway."
+description: "Control which request and response headers are sent to analytics backends using allow or deny mode in Choreo AI Gateway."
 canonical_url: https://wso2.com/api-platform/docs/ai-gateway/1.2.0/analytics/analytics-header-filter/
 md_url: https://wso2.com/api-platform/docs/ai-gateway/1.2.0/analytics/analytics-header-filter.md
 tags:

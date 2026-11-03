@@ -16,7 +16,7 @@ content_type: "quickstart"
 
 # Quick Start Guide
 
-This guide takes you from a downloaded distribution to a large language model (LLM) request routed through the API Platform AI Gateway. It then shows you how to govern that gateway from [AI Workspace](../../ai-workspace/next/overview.md), the control plane for AI traffic.
+This guide takes you from a downloaded distribution to a large language model (LLM) request routed through the Choreo AI Gateway. It then shows you how to govern that gateway from [AI Workspace](../../ai-workspace/next/overview.md), the control plane for AI traffic.
 
 ## Prerequisites
 
@@ -45,7 +45,7 @@ The **Windows (PowerShell)** examples on this page require PowerShell 7.3 or lat
 
 ## Start the gateway
 
-Download the API Platform AI Gateway 2026.10.0 distribution from the [WSO2 downloads page]({{ sts_downloads_page }}), or download [`wso2apip-ai-gateway-stsrelease-2026.10.0.zip`](../../assets/files/gateway/2026.10.0/wso2apip-ai-gateway-stsrelease-2026.10.0.zip) directly. Then run the following commands from the folder where you saved it.
+Download the Choreo AI Gateway 2026.10.0 distribution from the [WSO2 downloads page]({{ sts_downloads_page }}), or download [`wso2apip-ai-gateway-stsrelease-2026.10.0.zip`](../../assets/files/gateway/2026.10.0/wso2apip-ai-gateway-stsrelease-2026.10.0.zip) directly. Then run the following commands from the folder where you saved it.
 
 === "Linux / macOS"
 

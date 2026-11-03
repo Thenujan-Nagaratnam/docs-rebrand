@@ -1,6 +1,6 @@
 ---
 title: "LLM Provider Templates"
-description: "Reference for LLM Provider Templates in API Platform AI Gateway, covering built-in templates for OpenAI, Anthropic, Gemini, and more."
+description: "Reference for LLM Provider Templates in Choreo AI Gateway, covering built-in templates for OpenAI, Anthropic, Gemini, and more."
 canonical_url: https://wso2.com/api-platform/docs/ai-gateway/2026.10.0/reference/llm-templates/
 md_url: https://wso2.com/api-platform/docs/ai-gateway/2026.10.0/reference/llm-templates.md
 tags:

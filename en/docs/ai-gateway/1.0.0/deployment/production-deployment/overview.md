@@ -1,6 +1,6 @@
 ---
 title: "Production Deployment Overview"
-description: "Plan a production deployment of API Platform AI Gateway 1.0.0 on Kubernetes with Helm: hardened security, replicated runtimes, and a single controller."
+description: "Plan a production deployment of Choreo AI Gateway 1.0.0 on Kubernetes with Helm: hardened security, replicated runtimes, and a single controller."
 canonical_url: https://wso2.com/api-platform/docs/ai-gateway/1.0.0/deployment/production-deployment/overview/
 md_url: https://wso2.com/api-platform/docs/ai-gateway/1.0.0/deployment/production-deployment/overview.md
 tags:
@@ -15,7 +15,7 @@ content_type: "concept"
 
 # Production deployment overview
 
-This section is for platform engineers and site reliability engineers who run API Platform AI Gateway 1.0.0 for an organization. It covers a hardened Helm deployment on Kubernetes:
+This section is for platform engineers and site reliability engineers who run Choreo AI Gateway 1.0.0 for an organization. It covers a hardened Helm deployment on Kubernetes:
 
 - Encryption and Transport Layer Security (TLS).
 - Replicated gateway runtimes.

@@ -1,6 +1,6 @@
 ---
 title: "Gateway Tracing"
-description: "Configure distributed tracing for API Platform AI Gateway using OpenTelemetry and Jaeger, with support for cloud-native tracing backends."
+description: "Configure distributed tracing for Choreo AI Gateway using OpenTelemetry and Jaeger, with support for cloud-native tracing backends."
 canonical_url: https://wso2.com/api-platform/docs/ai-gateway/1.0.0/observability/tracing/
 md_url: https://wso2.com/api-platform/docs/ai-gateway/1.0.0/observability/tracing.md
 tags:
