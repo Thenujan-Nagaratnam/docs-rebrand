@@ -142,7 +142,7 @@ Routing, token limits, cost control, and the gateway's other policies work the s
 
 ## Federate with Amazon API Gateway
 
-Manage the APIs you run on Amazon API Gateway from the WSO2 control plane. Choreo API Management governs only the API metadata. Consumers continue to call Amazon API Gateway directly.
+Manage the APIs you run on Amazon API Gateway from the Choreo control plane. Choreo API Management governs only the API metadata. Consumers continue to call Amazon API Gateway directly.
 
 <div class="vendor-cap" markdown="1">
 
@@ -251,7 +251,7 @@ Export gateway logs, metrics, and traces through Fluent Bit, an OpenTelemetry Co
 
 Choreo API Management and AWS split the work like this:
 
-| Scenario | WSO2 role | AWS role | Runtime traffic |
+| Scenario | Choreo role | AWS role | Runtime traffic |
 | --- | --- | --- | --- |
 | Amazon Bedrock through AI Gateway | Proxies and governs AI requests | Hosts the selected model and optional Bedrock guardrail | Goes through Choreo AI Gateway to Amazon Bedrock |
 | Amazon API Gateway discovery | Control plane, governance, catalog, and compliance | Hosts and runs the API | Goes directly to Amazon API Gateway |

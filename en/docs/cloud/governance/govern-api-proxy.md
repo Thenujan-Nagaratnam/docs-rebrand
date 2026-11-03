@@ -70,7 +70,7 @@ Policies attach one or more rulesets to your organization's API proxies and defi
 
 4. Click **Create**.
 
-![Create Policy form showing name, description, Global applicability, Enforcement Details table with Update state and Notify buttons for On Error, On Warning, and On Info, plus selectable ruleset cards including Sample Ruleset, WSO2 API Design Guidelines, WSO2 Style Guidelines, and OWASP Top 10](../../assets/img/governance/add-policy.png)
+![Create Policy form showing name, description, Global applicability, Enforcement Details table with Update state and Notify buttons for On Error, On Warning, and On Info, plus selectable ruleset cards including Sample Ruleset, Choreo API Design Guidelines, Choreo Style Guidelines, and OWASP Top 10](../../assets/img/governance/add-policy.png)
 
 ### Enforcement Detail
 

@@ -107,7 +107,7 @@ End-to-end encryption is enforced using Cilium transparent encryption, ensuring 
 
 API Management supports flexible management models for private data planes, facilitating collaboration between Choreo Labs and customers across diverse scenarios.
 
-- **WSO2 Fully Managed – WSO2 Subscription:** Infrastructure and PDP are hosted under WSO2’s subscription.
-- **WSO2 Fully Managed – Customer Subscription:** Infrastructure is hosted under the customer’s subscription, but Choreo Labs manages the PDP.
+- **Choreo Fully Managed – Choreo Subscription:** Infrastructure and PDP are hosted under Choreo’s subscription.
+- **Choreo Fully Managed – Customer Subscription:** Infrastructure is hosted under the customer’s subscription, but Choreo Labs manages the PDP.
 - **Customer Self-Managed:** Choreo Labs provides installation scripts and updates, while the customer maintains full control of the infrastructure and operations.
 

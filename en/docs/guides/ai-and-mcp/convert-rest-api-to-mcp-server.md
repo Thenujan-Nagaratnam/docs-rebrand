@@ -20,7 +20,7 @@ content_type: "tutorial"
 This guide shows you how to expose an existing REST API as a governed MCP server that AI clients can query in natural language. Without this, every AI client that needs your API requires custom integration code with no authentication or rate limiting. By the end, you'll have a deployed MCP server reachable from Claude Desktop, with OAuth2 enforced by Choreo API Management at every tool call.
 
 !!! note
-    Claude Desktop only supports local stdio servers natively. This guide uses mcp-remote, a community-maintained local bridge, to connect Claude Desktop to the remote WSO2 MCP Gateway. If Claude Desktop adds native remote server support in the future, Step 9 will become simpler.
+    Claude Desktop only supports local stdio servers natively. This guide uses mcp-remote, a community-maintained local bridge, to connect Claude Desktop to the remote Choreo MCP Gateway. If Claude Desktop adds native remote server support in the future, Step 9 will become simpler.
 
 ---
 
@@ -32,7 +32,7 @@ Before you start, here are the Choreo API Management terms this guide uses:
 
 **MCP server** is the logical API resource you create in Choreo API Management. It wraps your REST API and exposes it as a set of tools that AI clients can call.
 
-**WSO2 MCP Gateway** is the infrastructure component that hosts and governs your MCP server — enforcing authentication, rate limits, and audit logging on every tool call.
+**Choreo MCP Gateway** is the infrastructure component that hosts and governs your MCP server — enforcing authentication, rate limits, and audit logging on every tool call.
 
 **Application** is a client identity in the Choreo API Management. You create an application to represent Claude Desktop, subscribe it to your MCP server, and generate the OAuth2 credentials it uses to authenticate.
 
@@ -80,7 +80,7 @@ Claude Desktop
 Reading List API backend
 ```
 
-Claude Desktop only supports local stdio servers. mcp-remote runs locally and bridges this gap: it receives stdio calls from Claude Desktop and forwards them to the WSO2 MCP Gateway over HTTPS with your OAuth2 bearer token attached. The gateway validates the token, applies rate limits, and logs every tool invocation before forwarding the request to your backend.
+Claude Desktop only supports local stdio servers. mcp-remote runs locally and bridges this gap: it receives stdio calls from Claude Desktop and forwards them to the Choreo MCP Gateway over HTTPS with your OAuth2 bearer token attached. The gateway validates the token, applies rate limits, and logs every tool invocation before forwarding the request to your backend.
 
 ---
 
@@ -157,7 +157,7 @@ Click **Save**. Then click **Deploy** from the navigation menu and select **Depl
 
 ## Step 4: Enable OAuth2 Authentication
 
-Enabling OAuth2 tells the WSO2 MCP Gateway to reject any tool call that doesn't include a valid bearer token. Unauthenticated requests never reach your backend.
+Enabling OAuth2 tells the Choreo MCP Gateway to reject any tool call that doesn't include a valid bearer token. Unauthenticated requests never reach your backend.
 
 In the side menu, scroll to **Deploy** and select **Security Settings**. Toggle **OAuth2** on and click **Apply**.
 
@@ -238,7 +238,7 @@ Generate the OAuth2 bearer token that Claude Desktop will use to authenticate ev
 
 ## Step 9: Paste the MCP Server Configuration into Claude Desktop
 
-Claude Desktop only supports local stdio servers via its config file, so you can't point it directly at the WSO2 MCP Gateway URL. mcp-remote solves this — it runs locally as a subprocess, receives calls from Claude Desktop over stdio, and forwards them to the gateway over HTTPS with your bearer token attached.
+Claude Desktop only supports local stdio servers via its config file, so you can't point it directly at the Choreo MCP Gateway URL. mcp-remote solves this — it runs locally as a subprocess, receives calls from Claude Desktop over stdio, and forwards them to the gateway over HTTPS with your bearer token attached.
 
 Open `claude_desktop_config.json` via **Settings > Developer > Edit Config** in Claude Desktop, or navigate to it directly:
 

@@ -1,6 +1,6 @@
 ---
 title: "Monetize MCP Tools with the Self-Hosted Gateway"
-description: "Front an MCP server with the WSO2 self-hosted AI gateway, publish per-tool-call usage to Moesif, and connect Stripe to bill AI agents for the MCP tools they call."
+description: "Front an MCP server with the Choreo self-hosted AI gateway, publish per-tool-call usage to Moesif, and connect Stripe to bill AI agents for the MCP tools they call."
 canonical_url: https://wso2.com/api-platform/docs/guides/monetization/mcp-tool-monetization/
 md_url: https://wso2.com/api-platform/docs/guides/monetization/mcp-tool-monetization.md
 tags:
@@ -312,7 +312,7 @@ Connect Moesif to Stripe so metered usage is converted into invoices and payment
 
 ## What you learned
 
-- Ran the WSO2 self-hosted AI gateway and deployed an authenticated MCP proxy in front of a backend MCP server.
+- Ran the Choreo self-hosted AI gateway and deployed an authenticated MCP proxy in front of a backend MCP server.
 - Enabled the gateway analytics publisher and configured Moesif to receive every MCP tool call as a usage event, without adding latency.
 - Created a usage-based billing meter in Moesif that counts MCP tool calls per consumer.
 - Connected Stripe as the billing provider so metered tool usage is invoiced and collected automatically.

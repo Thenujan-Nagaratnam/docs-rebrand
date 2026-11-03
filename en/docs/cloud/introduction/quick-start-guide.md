@@ -65,9 +65,9 @@ In this tutorial, you will use API Management to expose a service as an API prox
    ```http
    https://raw.githubusercontent.com/wso2/docs-bijira/refs/heads/main/en/docs/assets/files/sample-api.yaml
    ```
-3. On the **Create API Proxy from Contract** page, under **Gateway Type**, select **WSO2 Managed Gateway**, and then click **Create**. The completed form looks like this:
+3. On the **Create API Proxy from Contract** page, under **Gateway Type**, select **Choreo Managed Gateway**, and then click **Create**. The completed form looks like this:
 
-    ![Create API Proxy from Contract form with name, identifier, version, base path, description, HTTP type, WSO2 Managed Gateway, and target URL](../../assets/img/introduction/create-api-proxy-from-contract.png)
+    ![Create API Proxy from Contract form with name, identifier, version, base path, description, HTTP type, Choreo Managed Gateway, and target URL](../../assets/img/introduction/create-api-proxy-from-contract.png)
 
 ## Step 3: Test the API Proxy
 

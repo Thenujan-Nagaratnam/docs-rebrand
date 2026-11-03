@@ -912,7 +912,7 @@ ai-workspace-ui:
     pullPolicy: IfNotPresent
 ```
 
-With a WSO2 subscription, set the pull secret once. The chart attaches it to every pod and rewrites the default image repositories to the subscription registry:
+With a Choreo subscription, set the pull secret once. The chart attaches it to every pod and rewrites the default image repositories to the subscription registry:
 
 ```yaml
 global:

@@ -115,7 +115,7 @@ Point the collector at Cloud Monitoring for metrics and at Cloud Trace for trace
 
 Choreo API Management and Google split the work like this:
 
-| Scenario | WSO2 role | Google role | Runtime traffic |
+| Scenario | Choreo role | Google role | Runtime traffic |
 | --- | --- | --- | --- |
 | Gemini CLI through AI Gateway | Authenticates developers and applies guardrails, rate limits, and analytics | Hosts the Gemini models and bills the API key | Goes through Choreo AI Gateway to the Gemini API |
 | Applications calling Gemini models | Proxies and governs LLM requests | Hosts the Gemini models | Goes through Choreo AI Gateway to the Gemini API |

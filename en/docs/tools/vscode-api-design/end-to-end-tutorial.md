@@ -80,8 +80,8 @@ Outcome: Safe and precise structural edits.
 ## Step 5: Open a governance report and review findings
 
 1. In the designer, report cards are available for the following:
-   - WSO2 REST API AI Readiness Guidelines
-   - WSO2 REST API Design Guidelines
+   - Choreo REST API AI Readiness Guidelines
+   - Choreo REST API Design Guidelines
    - OWASP API Security Top 10
 2. Click any report card to open the full report and review its score and issue list.
 

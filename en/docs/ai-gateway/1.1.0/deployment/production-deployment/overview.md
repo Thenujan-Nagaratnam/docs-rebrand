@@ -122,12 +122,12 @@ gateway:
 !!! note
     Use the same tag for both components. Mixed versions between the controller and the runtime aren't supported. Keep the major version of the image tags aligned with the major version of the Helm chart.
 
-!!! note "WSO2 subscription users"
-    With a WSO2 subscription, use image tags that carry the U2 update version as a fourth digit, such as `1.1.0.1`, instead of the base `1.1.0` release. The fourth digit carries patch-level updates delivered through the WSO2 private registry.
+!!! note "Choreo subscription users"
+    With a Choreo subscription, use image tags that carry the U2 update version as a fourth digit, such as `1.1.0.1`, instead of the base `1.1.0` release. The fourth digit carries patch-level updates delivered through the Choreo private registry.
 
-### Pull images from the WSO2 private registry
+### Pull images from the Choreo private registry
 
-With a WSO2 subscription, images come from `registry.wso2.com` instead of the public GHCR registry. One chart field switches this on end to end.
+With a Choreo subscription, images come from `registry.wso2.com` instead of the public GHCR registry. One chart field switches this on end to end.
 
 Create an image pull Secret in the namespace you install into. Replace `<namespace>` and `<wso2-email>` with your values, then enter your password or token at the prompt:
 

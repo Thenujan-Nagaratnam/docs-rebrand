@@ -141,14 +141,14 @@ gateway:
 !!! note
     It is strongly recommended to use the same version tag for both the controller and runtime components to ensure compatibility and avoid unexpected behavior.
 
-!!! note "WSO2 Subscription Users"
-    If you have a WSO2 subscription, use image tags that include the **U2 update version (4th digit)**, for example `1.1.0.1`, instead of the base release `1.1.0`.
+!!! note "Choreo Subscription Users"
+    If you have a Choreo subscription, use image tags that include the **U2 update version (4th digit)**, for example `1.1.0.1`, instead of the base release `1.1.0`.
 
-    The 4th digit represents **patch-level (U2) updates**, which include the latest fixes and security updates delivered through the WSO2 private registry. See [WSO2 Subscription Users](#wso2-subscription-users) below for registry configuration.
+    The 4th digit represents **patch-level (U2) updates**, which include the latest fixes and security updates delivered through the Choreo private registry. See [Choreo Subscription Users](#wso2-subscription-users) below for registry configuration.
 
-### WSO2 Subscription Users
+### Choreo Subscription Users
 
-If you have a WSO2 Subscription, images are pulled from the WSO2 private registry (`registry.wso2.com`) instead of the public GHCR registry. A single Helm field activates this mode end-to-end.
+If you have a Choreo Subscription, images are pulled from the Choreo private registry (`registry.wso2.com`) instead of the public GHCR registry. A single Helm field activates this mode end-to-end.
 
 **Step 1 — Create the image pull secret**
 

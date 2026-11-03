@@ -1,6 +1,6 @@
 # API Management Cloud Gateway
 
-API Management Cloud Gateway is a fully managed, WSO2-hosted API gateway that provides instant API deployment with zero infrastructure management.
+API Management Cloud Gateway is a fully managed, Choreo-hosted API gateway that provides instant API deployment with zero infrastructure management.
 
 ## Overview
 

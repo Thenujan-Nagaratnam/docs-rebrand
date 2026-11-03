@@ -107,8 +107,8 @@ gateway:
 !!! note
     Use the same tag for both components. Mixed versions between the controller and the runtime aren't supported.
 
-!!! note "WSO2 subscription users"
-    With a WSO2 subscription, use image tags that carry the U2 update version as a fourth digit, such as `1.0.0.1`, instead of the base `1.0.0` release. The fourth digit carries patch-level updates delivered through the WSO2 private registry. Create a `docker-registry` Secret for `registry.wso2.com` in the install namespace and reference it through `imagePullSecrets` on each component.
+!!! note "Choreo subscription users"
+    With a Choreo subscription, use image tags that carry the U2 update version as a fourth digit, such as `1.0.0.1`, instead of the base `1.0.0` release. The fourth digit carries patch-level updates delivered through the Choreo private registry. Create a `docker-registry` Secret for `registry.wso2.com` in the install namespace and reference it through `imagePullSecrets` on each component.
 
 !!! warning "Leave development mode off"
     The chart exposes `gateway.developmentMode`, which relaxes security checks including the mandatory at-rest encryption key. Keep it at its default of `false` in every deployment that carries real traffic or real credentials.

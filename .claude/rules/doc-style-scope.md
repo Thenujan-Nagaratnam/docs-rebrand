@@ -13,4 +13,4 @@ under `en/docs/`.
   so plainly instead of inventing a rule to justify the change.
 - For anything these rules don't cover, follow the
   [Google developer documentation style guide](https://developers.google.com/style). Never
-  present a Google convention as a WSO2 rule.
+  present a Google convention as a Choreo rule.

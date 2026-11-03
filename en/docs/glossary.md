@@ -54,7 +54,7 @@ For more information, see the [API Gateway overview](api-gateway/1.2.0/overview.
 
 ### API Management Cloud
 
-API Management Cloud delivers Choreo API Management as a WSO2-managed software as a service (SaaS) offering. Choreo Labs runs the control plane. Your gateways run on WSO2-managed infrastructure or, in a [hybrid deployment](#hybrid-deployment), in your own infrastructure.
+API Management Cloud delivers Choreo API Management as a Choreo-managed software as a service (SaaS) offering. Choreo Labs runs the control plane. Your gateways run on Choreo-managed infrastructure or, in a [hybrid deployment](#hybrid-deployment), in your own infrastructure.
 
 For more information, see the [API Management Cloud overview](cloud/introduction/what-is-bijira.md) and the [deployment options comparison](index.md#how-do-the-three-options-compare).
 
@@ -113,7 +113,7 @@ For more information, see [Data planes](cloud/bijira-concepts/data-planes.md).
 
 Your gateways run in the data plane and process API traffic there, based on configuration from the control plane. A data plane takes one of the following forms:
 
-- WSO2 managed, in the cloud
+- Choreo managed, in the cloud
 - Self-hosted, in a hybrid or self-managed deployment
 - A federated third-party gateway
 
@@ -154,7 +154,7 @@ For more information, see the [guardrails overview](ai-gateway/1.2.0/guardrails/
 
 ### Hybrid deployment
 
-A hybrid deployment uses the WSO2-managed Cloud control plane with gateways that you host. Your API traffic stays in the infrastructure you manage.
+A hybrid deployment uses the Choreo-managed Cloud control plane with gateways that you host. Your API traffic stays in the infrastructure you manage.
 
 For more information, see [Self-Hosted Gateway](#self-hosted-gateway).
 

@@ -13,7 +13,7 @@ content_type: "overview"
 
 # Platform API v0.9.0
 
-This document specifies a **RESTful API** for WSO2 **API Management** - **Platform API**.
+This document specifies a **RESTful API** for Choreo **API Management** - **Platform API**.
 
 ## Authentication
 

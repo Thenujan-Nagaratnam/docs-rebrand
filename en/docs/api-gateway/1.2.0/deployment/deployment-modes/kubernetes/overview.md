@@ -14,8 +14,8 @@ content_type: "overview"
 
 # Choreo Kubernetes Gateway (V2.0.0)
 
-Choreo API Gateway is the latest evolution of the WSO2 Kubernetes gateway experience.  
-If you are coming from WSO2 Kubernetes gateway `1.3.0`, treat this as the successor track with a broader API Management integration model and improved Kubernetes-native workflows.
+Choreo API Gateway is the latest evolution of the Choreo Kubernetes gateway experience.  
+If you are coming from Choreo Kubernetes gateway `1.3.0`, treat this as the successor track with a broader API Management integration model and improved Kubernetes-native workflows.
 
 - Previous generation (reference): [APK 1.3.0 docs](https://apk.docs.wso2.com/en/latest/)
 - Current generation: Choreo Kubernetes Gateway V2.0.0 (this documentation set)
@@ -41,7 +41,7 @@ If you are coming from WSO2 Kubernetes gateway `1.3.0`, treat this as the succes
 
 ### Flexible API Exposure Model
 
-- Supports both WSO2-native CRDs and the standard Kubernetes Gateway API, avoiding vendor lock-in.
+- Supports both Choreo-native CRDs and the standard Kubernetes Gateway API, avoiding vendor lock-in.
 
 ### Extensible Policy Engine
 

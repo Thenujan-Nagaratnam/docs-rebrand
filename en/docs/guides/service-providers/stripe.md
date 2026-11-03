@@ -83,9 +83,9 @@ See what each subscriber used and what they were billed.
 
 Choreo API Management and Stripe split the work like this:
 
-| Scenario | WSO2 role | Stripe role | Runtime traffic |
+| Scenario | Choreo role | Stripe role | Runtime traffic |
 | --- | --- | --- | --- |
-| API monetization | Manages plans and subscriptions, and syncs per-request usage | Holds products and prices, invoices consumers, and collects payment | API calls go through the WSO2 gateway, and usage records go to Stripe |
+| API monetization | Manages plans and subscriptions, and syncs per-request usage | Holds products and prices, invoices consumers, and collects payment | API calls go through the Choreo gateway, and usage records go to Stripe |
 
 ## Learn more
 

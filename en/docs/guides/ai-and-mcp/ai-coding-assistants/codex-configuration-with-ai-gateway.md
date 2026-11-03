@@ -297,7 +297,7 @@ This helps control token consumption and avoid unexpected costs.
 
 The following screenshot illustrates Codex CLI operating under a configured AI Gateway rate limit.
 
-[![Codex CLI terminal showing a working indicator at the bottom while processing a WSO2-related query](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/codex/codex-rate-limit-example.png)](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/codex/codex-rate-limit-example.png)
+[![Codex CLI terminal showing a working indicator at the bottom while processing a Choreo-related query](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/codex/codex-rate-limit-example.png)](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/codex/codex-rate-limit-example.png)
 
 For more information on Rate Limiting and other policies, refer to the official [Choreo API Management documentation](https://wso2.com/api-platform/docs/ai-workspace/policies/overview/)
 

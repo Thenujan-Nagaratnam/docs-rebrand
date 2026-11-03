@@ -104,7 +104,7 @@ Choreo API Management supports the following API styles:
 - gRPC and other external contracts, registered and governed as third-party services
 - API Products, bundling resources from several APIs with their own lifecycle
 
-WSO2 Integrator and Ballerina compose several backends into one governed API.
+Choreo Integrator and Ballerina compose several backends into one governed API.
 
 ### How does generative AI help with API design?
 
@@ -345,11 +345,11 @@ For more information, see the [Policy Hub](policy-hub/overview.md).
 
 Upgrade responsibility depends on the deployment model:
 
-- **Self-managed:** you control upgrades and their timing, with WSO2 update tools. The published support service level agreement (SLA) covers each version.
+- **Self-managed:** you control upgrades and their timing, with Choreo update tools. The published support service level agreement (SLA) covers each version.
 - **Hybrid:** Choreo Labs upgrades the SaaS control plane, and you upgrade your gateways. The control plane stays compatible with earlier gateway versions within the support SLA.
 - **Cloud:** Choreo Labs manages planned upgrades and migrations, and announces them in advance.
 
-Choreo Labs publishes releases, dates, and end-of-life information in the WSO2 Release Matrix.
+Choreo Labs publishes releases, dates, and end-of-life information in the Choreo Release Matrix.
 
 ### How are upstream model version changes handled?
 
@@ -599,7 +599,7 @@ You then onboard the generated server to the AI Gateway for governance. For the 
 
 ### Can tools from several back-end systems be aggregated into one MCP server?
 
-Yes. WSO2 integration composes operations and resources from several APIs and systems into one governed MCP server.
+Yes. Choreo integration composes operations and resources from several APIs and systems into one governed MCP server.
 
 ### How are MCP servers governed at runtime?
 
@@ -761,7 +761,7 @@ For more information, see the [gateway federation overview](cloud/federation/ove
 
 ### Are analytics unified across gateways?
 
-Yes. Moesif is gateway-neutral, so one view covers WSO2 and third-party gateways. That view includes central alerts and webhooks.
+Yes. Moesif is gateway-neutral, so one view covers Choreo and third-party gateways. That view includes central alerts and webhooks.
 
 ## Analytics, monetization, and FinOps
 
@@ -809,7 +809,7 @@ Yes. Any agent routes model traffic through the gateway after you change its bas
 
 ### Can third-party agent management platforms integrate?
 
-Yes. The gateway exposes management APIs, OAuth-based identity, and OpenTelemetry events. WSO2 Agent Manager uses these interfaces, and any OpenTelemetry-compatible platform can do the same.
+Yes. The gateway exposes management APIs, OAuth-based identity, and OpenTelemetry events. Choreo Agent Manager uses these interfaces, and any OpenTelemetry-compatible platform can do the same.
 
 ### Can the AI Gateway run alongside other AI gateways?
 

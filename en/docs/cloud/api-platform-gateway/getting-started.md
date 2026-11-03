@@ -39,7 +39,7 @@ Before you begin, ensure you have:
 2. Go to **Organization Level** in API Management.
 3. From the left navigation, select **Admin** → **Gateways**.
 
-    ![Gateways page showing API Management tab with one WSO2-Managed gateway listed and Add Self-Hosted Gateway button](../../assets/img/api-platform-gateway/gateway/gateway-list-empty.png)
+    ![Gateways page showing API Management tab with one Choreo-Managed gateway listed and Add Self-Hosted Gateway button](../../assets/img/api-platform-gateway/gateway/gateway-list-empty.png)
 
 4. Select the **API Management** tab.
 5. Click **+ Add Self-Hosted Gateway**.

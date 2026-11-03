@@ -68,7 +68,7 @@ In this tutorial, you will use API Management to create an MCP Server from an HT
    ```
 3. The **Create MCP Server from Contract** page will be opened. Click **Create** to complete the MCP Server creation process.
 
-    ![Create MCP Server from Contract form with name Reading List API, identifier, version, base path, description, HTTP type, WSO2 Managed Gateway selected, and target URL fields](../../assets/img/introduction/mcp-create-server.png)
+    ![Create MCP Server from Contract form with name Reading List API, identifier, version, base path, description, HTTP type, Choreo Managed Gateway selected, and target URL fields](../../assets/img/introduction/mcp-create-server.png)
 
 ## Step 3: Test the MCP Server
 

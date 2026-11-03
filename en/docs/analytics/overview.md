@@ -12,7 +12,7 @@ last_updated: 2026-07-03
 content_type: "overview"
 ---
   
-Moesif Basic provides a frictionless and integrated API analytics experience in Choreo API Management at no additional expense under your current WSO2 subscription. Without any complex setup or instrumentation, you get real-time observability and telemetry across heterogeneous API environments. You can leverage this unified telemetry plane to monitor traffic, audit system behaviors, diagnose infrastructure latencies, and more. WSO2 gateways directly integrate with and route telemetry to Moesif, helping enterprise architects eliminate the overhead associated with constructing bespoke analytical pipelines.
+Moesif Basic provides a frictionless and integrated API analytics experience in Choreo API Management at no additional expense under your current Choreo subscription. Without any complex setup or instrumentation, you get real-time observability and telemetry across heterogeneous API environments. You can leverage this unified telemetry plane to monitor traffic, audit system behaviors, diagnose infrastructure latencies, and more. Choreo gateways directly integrate with and route telemetry to Moesif, helping enterprise architects eliminate the overhead associated with constructing bespoke analytical pipelines.
 
 This document describes the setup processes and the available features to help you get started with Moesif in Choreo API Management. 
 

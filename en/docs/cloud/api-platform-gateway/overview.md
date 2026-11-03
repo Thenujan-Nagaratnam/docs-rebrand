@@ -1,17 +1,17 @@
 # Choreo API Gateway Overview
 
-API Management provides two types of API Management gateways powered by WSO2, giving you flexibility to choose the deployment model that best fits your requirements. Both gateway types are managed through API Management's unified control plane, ensuring consistent API management, policy enforcement, and monitoring across all your environments.
+API Management provides two types of API Management gateways powered by Choreo, giving you flexibility to choose the deployment model that best fits your requirements. Both gateway types are managed through API Management's unified control plane, ensuring consistent API management, policy enforcement, and monitoring across all your environments.
 
 ## Gateway Types
 
 ### API Management Cloud Gateway (SaaS)
 
-The API Management Cloud Gateway is a fully managed, WSO2-hosted gateway that requires zero infrastructure management on your part.
+The API Management Cloud Gateway is a fully managed, Choreo-hosted gateway that requires zero infrastructure management on your part.
 
 | Aspect | Description |
 |--------|-------------|
-| **Deployment** | WSO2-managed cloud infrastructure |
-| **Management** | Fully managed by WSO2 |
+| **Deployment** | Choreo-managed cloud infrastructure |
+| **Management** | Fully managed by Choreo |
 | **Availability** | High availability with automatic failover |
 | **Scaling** | Automatic scaling based on traffic |
 | **Maintenance** | Zero maintenance required |
@@ -46,8 +46,8 @@ The Self-Hosted Gateway is a containerized instance of the Choreo API Gateway th
 
 | Feature | API Management Cloud Gateway | Self-Hosted Gateway |
 |---------|---------------------|---------------------|
-| Infrastructure management | WSO2 | You |
-| Data residency control | WSO2 cloud regions | Your choice |
+| Infrastructure management | Choreo | You |
+| Data residency control | Choreo cloud regions | Your choice |
 | Backend connectivity | Public endpoints | Public and private |
 | Setup time | Instant | Requires deployment |
 | Scaling | Automatic | Manual or auto (your infra) |

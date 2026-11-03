@@ -38,8 +38,8 @@ API Designer includes the following reports:
 
 | Report focus | What it emphasizes |
 |---------------|-------------------|
-| **WSO2 REST API AI Readiness Guidelines** | Readiness for AI agents and automated clients |
-| **WSO2 REST API Design Guidelines** | REST design quality and consistency |
+| **Choreo REST API AI Readiness Guidelines** | Readiness for AI agents and automated clients |
+| **Choreo REST API Design Guidelines** | REST design quality and consistency |
 | **OWASP API Security Top 10** | API security best-practice checks |
 
 ## AI readiness first
@@ -100,15 +100,15 @@ By default, API Designer runs the three bundled Spectral rulesets listed above. 
 
 Use the Workspace option (`.vscode/settings.json`) when different projects need different ruleset folders. Otherwise, a single User-level setting applies to every workspace you open.
 
-**Start from the bundled rulesets.** The simplest way to build a custom ruleset is to copy WSO2's bundled ones and customize them: [WSO2 bundled Spectral rulesets](https://github.com/wso2/vscode-extensions/tree/main/workspaces/api-designer/api-designer-extension/spectral-rulesets).
+**Start from the bundled rulesets.** The simplest way to build a custom ruleset is to copy Choreo's bundled ones and customize them: [Choreo bundled Spectral rulesets](https://github.com/wso2/vscode-extensions/tree/main/workspaces/api-designer/api-designer-extension/spectral-rulesets).
 
 **Name your file to match the report you're overriding:**
 
 | Report | Required filename |
 |---|---|
-| WSO2 REST API AI Readiness Guidelines | `ai-readiness.yaml` |
+| Choreo REST API AI Readiness Guidelines | `ai-readiness.yaml` |
 | OWASP API Security Top 10 | `owasp_top_10.yaml` |
-| WSO2 REST API Design Guidelines | `wso2_rest_api_design_guidelines.yaml` |
+| Choreo REST API Design Guidelines | `wso2_rest_api_design_guidelines.yaml` |
 
 **Overriding an existing rule vs. adding a new one:** editing an existing rule works correctly across all three reports. If you want to add new rules to OWASP, use the same format as the bundled rules—`owasp:apiN:2023-<description>` (for example `owasp:api1:2023-custom-check`)—so they're categorized correctly. For REST API Design Guidelines, new rules are grouped under a general **Others** category instead of a specific theme. We recommend against adding new rules to AI Readiness, since that report doesn't support them.
 

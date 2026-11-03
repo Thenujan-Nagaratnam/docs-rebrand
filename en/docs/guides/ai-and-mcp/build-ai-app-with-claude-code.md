@@ -16,7 +16,7 @@ content_type: "tutorial"
 
 ## Overview
 
-This guide shows you how to put a governed API perimeter in front of Claude Code so every API call the agent makes is authenticated, rate-limited, and visible in analytics. By the end, you'll have a Claude Code project that calls the WSO2 Reading List API through Choreo API Management, with each request attributed to a dedicated Claude Code Dev application identity.
+This guide shows you how to put a governed API perimeter in front of Claude Code so every API call the agent makes is authenticated, rate-limited, and visible in analytics. By the end, you'll have a Claude Code project that calls the Choreo Reading List API through Choreo API Management, with each request attributed to a dedicated Claude Code Dev application identity.
 
 ---
 
@@ -111,7 +111,7 @@ Once you're on the organization home page, create a project:
 
 ## Step 2: Create and Publish the Reading List API Proxy
 
-The WSO2 Reading List API is a sample REST API that manages a list of books. You'll expose it as a managed API proxy so Choreo API Management can enforce authentication and rate limits on every request.
+The Choreo Reading List API is a sample REST API that manages a list of books. You'll expose it as a managed API proxy so Choreo API Management can enforce authentication and rate limits on every request.
 
 1. On the project home page, click **Import API Contract** under **My APIs (Ingress)**.
 2. Click **URL for API Contract**, paste the following URL, and click **Next**:
@@ -332,7 +332,7 @@ after one second. Don't loop without delays.
 ![Animation showing CLAUDE.md briefing file created with API access rules and usage instructions](../../assets/img/guides/ai-and-mcp/s2/claude-project-completion.gif){.cInlineImage-full}
 
 !!! note
-    `CLAUDE.md` is not required for Claude Code to run, but without it Claude Code doesn't know to use `api_client.py`. It may call the API directly and bypass the WSO2 gateway entirely.
+    `CLAUDE.md` is not required for Claude Code to run, but without it Claude Code doesn't know to use `api_client.py`. It may call the API directly and bypass the Choreo gateway entirely.
 
 Your project structure at this point:
 
@@ -396,7 +396,7 @@ Claude Code asks for your approval before executing any code. Review what it pla
 
 ## Verify
 
-1. Confirm Claude Code calls the API through the WSO2 gateway. In your terminal, run a direct authenticated request and confirm you receive `HTTP 200`:
+1. Confirm Claude Code calls the API through the Choreo gateway. In your terminal, run a direct authenticated request and confirm you receive `HTTP 200`:
 
     ```bash
     curl -v -X GET <API-BASE-URL>/books \
