@@ -31,8 +31,8 @@ curl -X POST https://localhost:9243/api/v0.9/secrets \
   -H 'Content-Type: multipart/form-data' \
   -H 'Accept: application/json' \
   -F 'id=wso2-openai-key' \
-  -F 'displayName=WSO2 OpenAI API Key' \
-  -F 'description=Primary API key for WSO2 OpenAI integration' \
+  -F 'displayName=Choreo OpenAI API Key' \
+  -F 'description=Primary API key for Choreo OpenAI integration' \
   -F 'value=sk-xxx' \
   -F 'type=GENERIC'
 
@@ -62,7 +62,7 @@ Required scopes (the token must carry at least one of): `ap:secret:create`, `ap:
 ```json
 {
   "id": "wso2-openai-key",
-  "displayName": "WSO2 OpenAI API Key",
+  "displayName": "Choreo OpenAI API Key",
   "createdBy": "john.doe",
   "updatedBy": "john.doe",
   "createdAt": "2019-08-24T14:15:22Z",
@@ -202,7 +202,7 @@ Required scopes (the token must carry at least one of): `ap:secret:read`, `ap:se
   "list": [
     {
       "id": "wso2-openai-key",
-      "displayName": "WSO2 OpenAI API Key",
+      "displayName": "Choreo OpenAI API Key",
       "description": "string",
       "type": "GENERIC",
       "provider": "IN_BUILT",
@@ -319,7 +319,7 @@ Required scopes (the token must carry at least one of): `ap:secret:read`, `ap:se
 ```json
 {
   "id": "wso2-openai-key",
-  "displayName": "WSO2 OpenAI API Key",
+  "displayName": "Choreo OpenAI API Key",
   "description": "string",
   "type": "GENERIC",
   "provider": "IN_BUILT",
@@ -431,7 +431,7 @@ Required scopes (the token must carry at least one of): `ap:secret:update`, `ap:
 ```json
 {
   "id": "wso2-openai-key",
-  "displayName": "WSO2 OpenAI API Key",
+  "displayName": "Choreo OpenAI API Key",
   "createdBy": "john.doe",
   "updatedBy": "john.doe",
   "createdAt": "2019-08-24T14:15:22Z",
@@ -597,7 +597,7 @@ Required scopes (the token must carry at least one of): `ap:secret:delete`, `ap:
       {
         "type": "llm_provider",
         "handle": "wso2-openai-provider",
-        "name": "WSO2 OpenAI Provider"
+        "name": "Choreo OpenAI Provider"
       }
     ]
   }

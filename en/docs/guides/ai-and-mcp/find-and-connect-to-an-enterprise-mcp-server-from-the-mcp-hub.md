@@ -47,7 +47,7 @@ In this guide, you will walk through a scenario where an AI engineer is building
     |  browses MCP catalog (by server name)
     v
 +--------------------------------------+
-|  WSO2 MCP Hub                        |
+|  Choreo MCP Hub                      |
 |  catalog · tool schemas              |
 |  MCP Server URLs                     |
 |  OAuth2 app creation + token gen     |

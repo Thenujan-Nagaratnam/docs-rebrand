@@ -136,7 +136,7 @@ With a WSO2 subscription, images come from `registry.wso2.com` instead of the pu
 Create an image pull Secret in the namespace you install into. Replace `<namespace>` and `<wso2-email>` with your values, then enter your password or token at the prompt:
 
 ```bash
-read -rsp "WSO2 password or token: " WSO2_TOKEN && echo
+read -rsp "Choreo password or token: " WSO2_TOKEN && echo
 WSO2_USER='<wso2-email>'
 
 json_escape() { printf '%s' "$1" | sed -e 's/\\/\\\\/g' -e 's/"/\\"/g'; }

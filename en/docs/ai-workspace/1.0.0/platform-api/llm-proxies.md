@@ -40,7 +40,7 @@ Deploy a new LLM proxy configuration.
 ```json
 {
   "id": "wso2-con-assistant",
-  "displayName": "WSO2 Con Assistant",
+  "displayName": "Choreo Con Assistant",
   "description": "Customer support assistant",
   "version": "v1.0",
   "projectId": "default-project",
@@ -150,7 +150,7 @@ Required scopes (the token must carry at least one of): `ap:llm_proxy:create`, `
 ```json
 {
   "id": "wso2-con-assistant",
-  "displayName": "WSO2 Con Assistant",
+  "displayName": "Choreo Con Assistant",
   "description": "Customer support assistant",
   "createdBy": "john.doe",
   "readOnly": false,
@@ -376,7 +376,7 @@ Required scopes (the token must carry at least one of): `ap:llm_proxy:read`, `ap
   "list": [
     {
       "id": "wso2-con-assistant",
-      "displayName": "WSO2 Con Assistant",
+      "displayName": "Choreo Con Assistant",
       "description": "Customer support assistant",
       "createdBy": "john.doe",
       "context": "/wso2-con-assistant",
@@ -466,7 +466,7 @@ Required scopes (the token must carry at least one of): `ap:llm_proxy:read`, `ap
 ```json
 {
   "id": "wso2-con-assistant",
-  "displayName": "WSO2 Con Assistant",
+  "displayName": "Choreo Con Assistant",
   "description": "Customer support assistant",
   "createdBy": "john.doe",
   "readOnly": false,
@@ -623,7 +623,7 @@ Update the configuration of an existing LLM proxy.
 ```json
 {
   "id": "wso2-con-assistant",
-  "displayName": "WSO2 Con Assistant",
+  "displayName": "Choreo Con Assistant",
   "description": "Customer support assistant",
   "version": "v1.0",
   "projectId": "default-project",
@@ -734,7 +734,7 @@ Required scopes (the token must carry at least one of): `ap:llm_proxy:update`, `
 ```json
 {
   "id": "wso2-con-assistant",
-  "displayName": "WSO2 Con Assistant",
+  "displayName": "Choreo Con Assistant",
   "description": "Customer support assistant",
   "createdBy": "john.doe",
   "readOnly": false,

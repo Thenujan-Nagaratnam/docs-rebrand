@@ -71,7 +71,7 @@ Both gateway types connect to API Management's unified control plane:
             ▼                                   ▼
 ┌───────────────────────────────┐    ┌───────────────────────────┐
 │  API Management Cloud Gateway │    │    Your Environment       │
-│  (WSO2-Managed)               │    │  ┌─────────────────────┐  │
+│  (Choreo-Managed)             │    │  ┌─────────────────────┐  │
 │  ┌─────────────────┐          │    │  │  Self-Hosted Gateway│  │
 │  │  Gateway Cluster│          │    │  │  ┌─────┐ ┌─────┐    │  │
 │  └─────────────────┘          │    │  │  │ GW1 │ │ GW2 │    │  │

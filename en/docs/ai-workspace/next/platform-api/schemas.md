@@ -1420,7 +1420,7 @@ A custom policy stored in the platform's custom policy registry.
 {
   "name": "set-wso2-headers",
   "version": "v0.8.0",
-  "description": "Sets WSO2-specific headers in the request and response.",
+  "description": "Sets Choreo-specific headers in the request and response.",
   "isCustomPolicy": true,
   "policyDefinition": {}
 }
@@ -1452,7 +1452,7 @@ A policy installed on a gateway controller.
     {
       "name": "set-wso2-headers",
       "version": "v0.8.0",
-      "description": "Sets WSO2-specific headers in the request and response.",
+      "description": "Sets Choreo-specific headers in the request and response.",
       "isCustomPolicy": true,
       "policyDefinition": {}
     }
@@ -4052,7 +4052,7 @@ Limit definition with independent request/token/cost dimensions. If all dimensio
 ```json
 {
   "id": "wso2-openai-provider",
-  "displayName": "WSO2 OpenAI Provider",
+  "displayName": "Choreo OpenAI Provider",
   "description": "Primary OpenAI provider",
   "createdBy": "john.doe",
   "readOnly": false,
@@ -4324,7 +4324,7 @@ Limit definition with independent request/token/cost dimensions. If all dimensio
 ```json
 {
   "id": "wso2-openai-provider",
-  "displayName": "WSO2 OpenAI Provider",
+  "displayName": "Choreo OpenAI Provider",
   "description": "Primary OpenAI provider",
   "createdBy": "john.doe",
   "readOnly": false,
@@ -4427,7 +4427,7 @@ Limit definition with independent request/token/cost dimensions. If all dimensio
   "list": [
     {
       "id": "wso2-openai-provider",
-      "displayName": "WSO2 OpenAI Provider",
+      "displayName": "Choreo OpenAI Provider",
       "description": "Primary OpenAI provider",
       "createdBy": "john.doe",
       "readOnly": false,
@@ -4465,7 +4465,7 @@ Limit definition with independent request/token/cost dimensions. If all dimensio
 ```json
 {
   "id": "wso2-con-assistant",
-  "displayName": "WSO2 Con Assistant",
+  "displayName": "Choreo Con Assistant",
   "description": "Customer support assistant",
   "createdBy": "john.doe",
   "readOnly": false,
@@ -4594,7 +4594,7 @@ Limit definition with independent request/token/cost dimensions. If all dimensio
 ```json
 {
   "id": "wso2-con-assistant",
-  "displayName": "WSO2 Con Assistant",
+  "displayName": "Choreo Con Assistant",
   "description": "Customer support assistant",
   "createdBy": "john.doe",
   "context": "/wso2-con-assistant",
@@ -4647,7 +4647,7 @@ Limit definition with independent request/token/cost dimensions. If all dimensio
   "list": [
     {
       "id": "wso2-con-assistant",
-      "displayName": "WSO2 Con Assistant",
+      "displayName": "Choreo Con Assistant",
       "description": "Customer support assistant",
       "createdBy": "john.doe",
       "context": "/wso2-con-assistant",
@@ -5196,8 +5196,8 @@ not
 ```json
 {
   "id": "wso2-openai-key",
-  "displayName": "WSO2 OpenAI API Key",
-  "description": "Primary API key for WSO2 OpenAI integration",
+  "displayName": "Choreo OpenAI API Key",
+  "description": "Primary API key for Choreo OpenAI integration",
   "value": "sk-xxx",
   "type": "GENERIC"
 }
@@ -5257,7 +5257,7 @@ not
 ```json
 {
   "id": "wso2-openai-key",
-  "displayName": "WSO2 OpenAI API Key",
+  "displayName": "Choreo OpenAI API Key",
   "createdBy": "john.doe",
   "updatedBy": "john.doe",
   "createdAt": "2019-08-24T14:15:22Z",
@@ -5289,7 +5289,7 @@ Returned on create (201) and rotate (200). The plaintext value is never included
 ```json
 {
   "id": "wso2-openai-key",
-  "displayName": "WSO2 OpenAI API Key",
+  "displayName": "Choreo OpenAI API Key",
   "description": "string",
   "type": "GENERIC",
   "provider": "IN_BUILT",
@@ -5342,7 +5342,7 @@ Secret metadata — never includes the plaintext value.
   "list": [
     {
       "id": "wso2-openai-key",
-      "displayName": "WSO2 OpenAI API Key",
+      "displayName": "Choreo OpenAI API Key",
       "description": "string",
       "type": "GENERIC",
       "provider": "IN_BUILT",

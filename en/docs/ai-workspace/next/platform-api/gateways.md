@@ -773,7 +773,7 @@ Required scopes (the token must carry at least one of): `ap:gateway:manifest:rea
     {
       "name": "set-wso2-headers",
       "version": "v0.8.0",
-      "description": "Sets WSO2-specific headers in the request and response.",
+      "description": "Sets Choreo-specific headers in the request and response.",
       "isCustomPolicy": true,
       "policyDefinition": {}
     }

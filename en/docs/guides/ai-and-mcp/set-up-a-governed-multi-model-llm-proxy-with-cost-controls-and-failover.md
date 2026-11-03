@@ -63,7 +63,7 @@ Your applications (engineering / product / sales teams)
     |  HTTPS + API key (per team)
     v
 +---------------------------------------------+
-|           WSO2 LLM Proxy                    |
+|           Choreo LLM Proxy                  |
 |  token budget · PII mask · semantic cache   |
 +---------------------------------------------+
     |  round-robin across models

@@ -70,7 +70,7 @@ Claude Desktop
     v
 
 +---------------------------+
-|     WSO2 MCP Gateway      |
+|     Choreo MCP Gateway    |
 |  auth · rate limit · audit|
 +---------------------------+
 

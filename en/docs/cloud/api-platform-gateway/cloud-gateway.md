@@ -29,7 +29,7 @@ The API Management Cloud Gateway is the default gateway available in your organi
                             │
                             ▼
 ┌─────────────────────────────────────────────────────────────────┐
-│                  API Management Cloud Gateway (WSO2-Managed)            │
+│                  API Management Cloud Gateway (Choreo-Managed)            │
 │  ┌─────────────────────────────────────────────────────────┐    │
 │  │              Managed Gateway Cluster                     │    │
 │  │  ┌─────────┐  ┌─────────┐  ┌─────────┐  ┌─────────┐     │    │

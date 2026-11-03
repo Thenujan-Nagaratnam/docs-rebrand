@@ -286,7 +286,7 @@ Create `CLAUDE.md` in the project root:
 
 ## API access rules
 
-This project calls the WSO2 Reading List API through a governed gateway.
+This project calls the Choreo Reading List API through a governed gateway.
 
 Follow these rules on every API call:
 

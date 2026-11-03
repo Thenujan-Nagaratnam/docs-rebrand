@@ -101,7 +101,7 @@ The following example uses Asgardeo. Substitute the issuer and JWKS URLs publish
 
 ```toml
 [[policy_configurations.jwtauth_v1.keymanagers]]
-name = "WSO2IDP"
+name = "ChoreoIDP"
 issuer = "https://api.asgardeo.io/t/<your-organization>/oauth2/token"
 
 [policy_configurations.jwtauth_v1.keymanagers.jwks.remote]
@@ -162,7 +162,7 @@ Two settings differ from the defaults. Change both before you deploy the provide
 
     This guide uses the **JWT Auth** policy. Under its advanced settings, provide:
 
-    - **Issuer**: the key manager name you declared in `config.toml` in step 2, for example `WSO2IDP`
+    - **Issuer**: the key manager name you declared in `config.toml` in step 2, for example `ChoreoIDP`
     - **Header name**: the custom header that carries the enterprise token, for example `AuthorizationGW`
     - **User ID claim**: optional. The claim that identifies the developer, used to attribute usage and cost.
 

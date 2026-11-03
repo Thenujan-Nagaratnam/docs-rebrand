@@ -3020,7 +3020,7 @@ and
 
 ```json
 {
-  "displayName": "WSO2 OpenAI Provider",
+  "displayName": "Choreo OpenAI Provider",
   "version": "v1.0",
   "context": "/openai",
   "vhost": "api.openai.com",

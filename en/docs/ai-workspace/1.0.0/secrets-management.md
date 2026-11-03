@@ -97,11 +97,11 @@ wso2-openai-key
 ------FormBoundary
 Content-Disposition: form-data; name="displayName"
 
-WSO2 OpenAI API Key
+Choreo OpenAI API Key
 ------FormBoundary
 Content-Disposition: form-data; name="description"
 
-API key for WSO2 OpenAI integration
+API key for Choreo OpenAI integration
 ------FormBoundary
 Content-Disposition: form-data; name="type"
 
@@ -118,7 +118,7 @@ sk-xxx
 ```json
 {
   "id": "wso2-openai-key",
-  "displayName": "WSO2 OpenAI API Key",
+  "displayName": "Choreo OpenAI API Key",
   "createdBy": "john.doe",
   "updatedBy": "john.doe",
   "createdAt": "2026-01-12T10:00:00Z",
@@ -159,8 +159,8 @@ Returns metadata for all secrets in the organization. Plaintext values are never
   "list": [
     {
       "id": "wso2-openai-key",
-      "displayName": "WSO2 OpenAI API Key",
-      "description": "API key for WSO2 OpenAI integration",
+      "displayName": "Choreo OpenAI API Key",
+      "description": "API key for Choreo OpenAI integration",
       "type": "GENERIC",
       "provider": "IN_BUILT",
       "status": "ACTIVE",
@@ -191,8 +191,8 @@ Returns metadata for a single secret. The plaintext value isn't included.
 ```json
 {
   "id": "wso2-openai-key",
-  "displayName": "WSO2 OpenAI API Key",
-  "description": "API key for WSO2 OpenAI integration",
+  "displayName": "Choreo OpenAI API Key",
+  "description": "API key for Choreo OpenAI integration",
   "type": "GENERIC",
   "provider": "IN_BUILT",
   "status": "ACTIVE",
@@ -241,7 +241,7 @@ sk-new-value
 ------FormBoundary
 Content-Disposition: form-data; name="displayName"
 
-WSO2 OpenAI API Key (rotated)
+Choreo OpenAI API Key (rotated)
 ------FormBoundary
 Content-Disposition: form-data; name="description"
 
@@ -254,7 +254,7 @@ Rotated on 2026-06-26 — old key decommissioned
 ```json
 {
   "id": "wso2-openai-key",
-  "displayName": "WSO2 OpenAI API Key (rotated)",
+  "displayName": "Choreo OpenAI API Key (rotated)",
   "createdBy": "john.doe",
   "updatedBy": "john.doe",
   "createdAt": "2026-01-12T10:00:00Z",

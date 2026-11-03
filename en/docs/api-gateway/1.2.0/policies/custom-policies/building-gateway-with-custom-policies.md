@@ -195,7 +195,7 @@ Each key is resolved independently, so you can override only the ones you need; 
     The `ap` CLI uses your local Docker installation to pull and build images, so authenticate to the private registry first:
 
     ```bash
-    docker login registry.wso2.com   # use your WSO2 email and access token
+    docker login registry.wso2.com   # use your Choreo email and access token
     ```
 
 ## Build the Gateway Image

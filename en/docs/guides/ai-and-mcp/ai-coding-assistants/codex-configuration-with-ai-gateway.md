@@ -186,7 +186,7 @@ Codex CLI can be configured to use a custom OpenAI-compatible provider by updati
     model_provider = "openaicustom"
 
     [model_providers.openaicustom]
-    name = "WSO2 OPEN AI PROXY"
+    name = "Choreo OPEN AI PROXY"
     base_url = "<INVOKE URL>"
     env_key = "OPENAI_AUTH_TOKEN"
     wire_api = "responses"

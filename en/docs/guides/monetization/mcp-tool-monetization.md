@@ -69,7 +69,7 @@ MCP client (AI agent / app)
     v
 
 +-----------------------------------+
-|      WSO2 self-hosted AI Gateway   |
+|      Choreo self-hosted AI Gateway |
 |  MCP auth · routing · analytics    |
 +-----------------------------------+
 

@@ -84,7 +84,7 @@ Select the context you're installing in, then follow the steps in that tab.
     **Step 4: Start the gateway and verify it answers**
 
     ```bash
-    # Log in to the WSO2 private registry with your WSO2 subscription credentials.
+    # Log in to the Choreo private registry with your Choreo subscription credentials.
     docker login registry.wso2.com
 
     # Start the complete stack in the background
@@ -156,7 +156,7 @@ Select the context you're installing in, then follow the steps in that tab.
     **Step 4: Start the gateway and verify it answers**
 
     ```bash
-    # Log in to the WSO2 private registry with your WSO2 subscription credentials.
+    # Log in to the Choreo private registry with your Choreo subscription credentials.
     docker login registry.wso2.com
 
     # Start the complete stack in the background
@@ -231,7 +231,7 @@ Select the context you're installing in, then follow the steps in that tab.
     **Step 4: Start the gateway and verify it answers**
 
     ```bash
-    # Log in to the WSO2 private registry with your WSO2 subscription credentials.
+    # Log in to the Choreo private registry with your Choreo subscription credentials.
     docker login registry.wso2.com
 
     # Start the complete stack in the background

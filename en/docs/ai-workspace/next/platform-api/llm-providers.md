@@ -40,7 +40,7 @@ Deploy a new LLM provider configuration.
 ```json
 {
   "id": "wso2-openai-provider",
-  "displayName": "WSO2 OpenAI Provider",
+  "displayName": "Choreo OpenAI Provider",
   "description": "Primary OpenAI provider",
   "version": "v1.0",
   "context": "/openai",
@@ -267,7 +267,7 @@ Required scopes (the token must carry at least one of): `ap:llm_provider:create`
 ```json
 {
   "id": "wso2-openai-provider",
-  "displayName": "WSO2 OpenAI Provider",
+  "displayName": "Choreo OpenAI Provider",
   "description": "Primary OpenAI provider",
   "createdBy": "john.doe",
   "readOnly": false,
@@ -595,7 +595,7 @@ Required scopes (the token must carry at least one of): `ap:llm_provider:read`, 
   "list": [
     {
       "id": "wso2-openai-provider",
-      "displayName": "WSO2 OpenAI Provider",
+      "displayName": "Choreo OpenAI Provider",
       "description": "Primary OpenAI provider",
       "createdBy": "john.doe",
       "readOnly": false,
@@ -683,7 +683,7 @@ Required scopes (the token must carry at least one of): `ap:llm_provider:read`, 
 ```json
 {
   "id": "wso2-openai-provider",
-  "displayName": "WSO2 OpenAI Provider",
+  "displayName": "Choreo OpenAI Provider",
   "description": "Primary OpenAI provider",
   "createdBy": "john.doe",
   "readOnly": false,
@@ -958,7 +958,7 @@ Update the configuration of an existing LLM provider.
 ```json
 {
   "id": "wso2-openai-provider",
-  "displayName": "WSO2 OpenAI Provider",
+  "displayName": "Choreo OpenAI Provider",
   "description": "Primary OpenAI provider",
   "version": "v1.0",
   "context": "/openai",
@@ -1186,7 +1186,7 @@ Required scopes (the token must carry at least one of): `ap:llm_provider:update`
 ```json
 {
   "id": "wso2-openai-provider",
-  "displayName": "WSO2 OpenAI Provider",
+  "displayName": "Choreo OpenAI Provider",
   "description": "Primary OpenAI provider",
   "createdBy": "john.doe",
   "readOnly": false,
@@ -1612,7 +1612,7 @@ Required scopes (the token must carry at least one of): `ap:llm_proxy:deployment
   "list": [
     {
       "id": "wso2-con-assistant",
-      "displayName": "WSO2 Con Assistant",
+      "displayName": "Choreo Con Assistant",
       "description": "Customer support assistant",
       "createdBy": "john.doe",
       "context": "/wso2-con-assistant",

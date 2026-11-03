@@ -56,7 +56,7 @@ cd wso2apip-api-gateway-stsrelease-2026.10.0/
 export ADMIN_USERNAME=admin
 export ADMIN_PASSWORD='<the password scripts/setup.sh printed>'
 
-# Log in to the WSO2 private registry with your WSO2 subscription credentials.
+# Log in to the Choreo private registry with your Choreo subscription credentials.
 docker login registry.wso2.com
 
 # Start the complete stack in the background
