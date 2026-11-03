@@ -1,6 +1,6 @@
 ---
 title: "Guardrails"
-description: "AI Gateway guardrails: LLM-aware policies for content filtering, safety, and compliance, with per-policy reference in the WSO2 API Platform Policy Hub."
+description: "AI Gateway guardrails: LLM-aware policies for content filtering, safety, and compliance, with per-policy reference in the Choreo API Management Policy Hub."
 canonical_url: https://wso2.com/api-platform/docs/ai-gateway/next/guardrails/
 md_url: https://wso2.com/api-platform/docs/ai-gateway/next/guardrails.md
 tags:
