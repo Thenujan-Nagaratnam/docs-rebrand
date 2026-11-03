@@ -13,7 +13,7 @@ content_type: "overview"
 
 # Gateway Controller Management API v1.0.0
 
-REST API for managing API configurations in the WSO2 API Platform Gateway.
+REST API for managing API configurations in the Choreo API Gateway.
 
 The API exposes the following endpoints:
 

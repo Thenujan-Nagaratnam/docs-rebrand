@@ -1,6 +1,6 @@
 ---
 title: "Secure Gateway-to-Backend Communication with OAuth2"
-description: "Configure the Outbound OAuth2 policy so the WSO2 API Platform Gateway obtains and forwards access tokens to your backend."
+description: "Configure the Outbound OAuth2 policy so the Choreo API Gateway obtains and forwards access tokens to your backend."
 canonical_url: https://wso2.com/api-platform/docs/cloud/develop-api-proxy/authentication-and-authorization/secure-communication-between-bijira-gateway-and-backend-with-oauth2/
 md_url: https://wso2.com/api-platform/docs/cloud/develop-api-proxy/authentication-and-authorization/secure-communication-between-bijira-gateway-and-backend-with-oauth2.md
 tags:

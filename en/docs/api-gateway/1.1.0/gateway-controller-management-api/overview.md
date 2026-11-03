@@ -13,7 +13,7 @@ content_type: "overview"
 
 # Gateway Controller Management API v0.9.0
 
-The Gateway Controller Management API is a RESTful API for managing configurations in the WSO2 API Platform Gateway.
+The Gateway Controller Management API is a RESTful API for managing configurations in the Choreo API Gateway.
 
 The API exposes the following endpoints:
 

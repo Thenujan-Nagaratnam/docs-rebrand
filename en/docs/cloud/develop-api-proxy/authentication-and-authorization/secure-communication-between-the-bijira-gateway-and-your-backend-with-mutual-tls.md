@@ -1,6 +1,6 @@
 ---
 title: "Secure Gateway-to-Backend Communication with Mutual TLS"
-description: "Configure mutual TLS between the WSO2 API Platform Gateway and your backend by exchanging client and server certificates."
+description: "Configure mutual TLS between the Choreo API Gateway and your backend by exchanging client and server certificates."
 canonical_url: https://wso2.com/api-platform/docs/cloud/develop-api-proxy/authentication-and-authorization/secure-communication-between-the-bijira-gateway-and-your-backend-with-mutual-tls/
 md_url: https://wso2.com/api-platform/docs/cloud/develop-api-proxy/authentication-and-authorization/secure-communication-between-the-bijira-gateway-and-your-backend-with-mutual-tls.md
 tags:

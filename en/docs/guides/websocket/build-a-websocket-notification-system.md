@@ -47,7 +47,7 @@ Client A (browser tab)          Client B (browser tab)
         |  wss://.../stock-notifications-api
         v                                v
 +--------------------------------------------------+
-|            WSO2 API Platform Gateway              |
+|            Choreo API Gateway                     |
 |  WebSocket API proxy: connection tracking,        |
 |  OAuth2 enforcement, broadcast relay              |
 +--------------------------------------------------+
