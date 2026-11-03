@@ -68,7 +68,7 @@ Claude Code (agent)
     v
 
 +---------------------------+
-|     WSO2 API Gateway      |
+|     Choreo API Gateway    |
 |  auth · rate limit · audit|
 +---------------------------+
 
@@ -78,7 +78,7 @@ Claude Code (agent)
 Reading List API backend
 ```
 
-Claude Code generates Python code that calls `api_client.py` for every API request. The helper fetches and caches an OAuth2 bearer token using the Claude Code Dev application credentials, attaches it to every request, and refreshes it automatically before expiration. The WSO2 API Gateway validates the token, enforces rate limits, and logs every call with the Claude Code Dev application identity before forwarding the request to your backend.
+Claude Code generates Python code that calls `api_client.py` for every API request. The helper fetches and caches an OAuth2 bearer token using the Claude Code Dev application credentials, attaches it to every request, and refreshes it automatically before expiration. The Choreo API Gateway validates the token, enforces rate limits, and logs every call with the Claude Code Dev application identity before forwarding the request to your backend.
 
 ---
 
@@ -225,7 +225,7 @@ In the left navigation menu, click **APIs**, open the Reading List API, and copy
 
 ## Step 6: Write api_client.py
 
-`api_client.py` fetches OAuth2 bearer tokens from the WSO2 API Gateway and attaches them to every request. It caches the token and refreshes it automatically before it expires, so Claude Code never has to manage tokens manually.
+`api_client.py` fetches OAuth2 bearer tokens from the Choreo API Gateway and attaches them to every request. It caches the token and refreshes it automatically before it expires, so Claude Code never has to manage tokens manually.
 
 Create `api_client.py` in the project root:
 

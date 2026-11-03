@@ -109,8 +109,8 @@ If you do not need a full management console and want a high-performance gateway
 
 There are two standalone gateways:
 
-![Standalone WSO2 API Gateway routing API consumers to APIs, and AI Gateway with MCP Proxy and LLM Proxy routing AI agents and LLM users to LLM providers and MCP servers](assets/img/overview/api-gateway-light.webp#only-light)
-![Standalone WSO2 API Gateway routing API consumers to APIs, and AI Gateway with MCP Proxy and LLM Proxy routing AI agents and LLM users to LLM providers and MCP servers](assets/img/overview/api-gateway-dark.webp#only-dark)
+![Standalone Choreo API Gateway routing API consumers to APIs, and AI Gateway with MCP Proxy and LLM Proxy routing AI agents and LLM users to LLM providers and MCP servers](assets/img/overview/api-gateway-light.webp#only-light)
+![Standalone Choreo API Gateway routing API consumers to APIs, and AI Gateway with MCP Proxy and LLM Proxy routing AI agents and LLM users to LLM providers and MCP servers](assets/img/overview/api-gateway-dark.webp#only-dark)
 
 
 * **API Gateway**

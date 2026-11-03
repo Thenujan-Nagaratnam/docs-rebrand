@@ -37,7 +37,7 @@ API consumers (developers / apps)
     v
 
 +---------------------------+
-|     WSO2 API Gateway      |
+|     Choreo API Gateway    |
 |  auth · rate limit · audit|
 +---------------------------+
 
