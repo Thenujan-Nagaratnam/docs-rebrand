@@ -20,7 +20,7 @@ When you deploy a REST API via the gateway controller's REST API endpoint, the g
 
 ### Understanding API Deployment Approaches
 
-The WSO2 API Platform gateway supports two fundamentally different deployment approaches, distinguished by the **direction of API flow**:
+The Choreo API Gateway supports two fundamentally different deployment approaches, distinguished by the **direction of API flow**:
 
 #### **Top-Down Deployment (Control Plane → Gateway)**
 

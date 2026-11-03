@@ -17,7 +17,7 @@ content_type: "how-to"
 !!! note
     This step is optional. Configure it only if the gateway needs to sync API artifacts from the [WSO2 APIM control plane](https://apim.docs.wso2.com/en/latest/api-gateway/platform-gateway/getting-started/) or [API Platform Cloud control plane](https://wso2.com/api-platform/docs/cloud/api-platform-gateway/getting-started/).
 
-The WSO2 API Platform gateway supports two fundamentally different deployment approaches, distinguished by the direction of API flow.
+The Choreo API Gateway supports two fundamentally different deployment approaches, distinguished by the direction of API flow.
 
 === "Top-Down (Control Plane → Gateway)"
 
