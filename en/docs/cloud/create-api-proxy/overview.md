@@ -1,6 +1,6 @@
 ---
 title: "Create API Proxy Overview"
-description: "Learn the ways to create an API proxy in WSO2 API Platform: front your own APIs (ingress) or third-party APIs (egress) using several methods."
+description: "Learn the ways to create an API proxy in Choreo API Management: front your own APIs (ingress) or third-party APIs (egress) using several methods."
 canonical_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/overview/
 md_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/overview.md
 tags:

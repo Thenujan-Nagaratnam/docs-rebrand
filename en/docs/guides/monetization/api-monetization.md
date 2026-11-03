@@ -1,6 +1,6 @@
 ---
 title: "Monetize a REST API with Stripe"
-description: "Charge for an existing REST API without writing billing code: publish an API with a Pay-as-you-go plan and let WSO2 API Platform sync per-request usage to Stripe for metering and payments."
+description: "Charge for an existing REST API without writing billing code: publish an API with a Pay-as-you-go plan and let Choreo API Management sync per-request usage to Stripe for metering and payments."
 canonical_url: https://wso2.com/api-platform/docs/guides/monetization/api-monetization/
 md_url: https://wso2.com/api-platform/docs/guides/monetization/api-monetization.md
 tags:
@@ -16,13 +16,13 @@ content_type: "tutorial"
 
 ## Overview
 
-This guide shows you how to charge for an existing REST API without writing any billing code. WSO2 API Platform syncs usage to Stripe, handles payment processing, enforces subscription access, and gives consumers a self-service billing portal. By the end, you'll have a published Reading List API with a Pay-as-you-go plan and per-request Stripe metering on every authenticated call.
+This guide shows you how to charge for an existing REST API without writing any billing code. Choreo API Management syncs usage to Stripe, handles payment processing, enforces subscription access, and gives consumers a self-service billing portal. By the end, you'll have a published Reading List API with a Pay-as-you-go plan and per-request Stripe metering on every authenticated call.
 
 ---
 
 ## Prerequisites
 
-- A WSO2 API Platform account. Sign up for free at [console.bijira.dev](https://console.bijira.dev).
+- A Choreo API Management account. Sign up for free at [console.bijira.dev](https://console.bijira.dev).
 - A Stripe account with your **Publishable Key** and **Secret Key**. These are available in the Stripe Dashboard under **Developers > API Keys**.
 - `curl` for testing.
 
@@ -51,7 +51,7 @@ Your backend API             +---------------------------+
                              +---------------------------+
 ```
 
-API consumers subscribe to a plan in the Developer Portal, pay via Stripe checkout, and call the API with an OAuth2 bearer token. The platform reports usage records to Stripe, which handles invoicing, payment collection, and the consumer billing portal — WSO2 API Platform never touches payment details.
+API consumers subscribe to a plan in the Developer Portal, pay via Stripe checkout, and call the API with an OAuth2 bearer token. The platform reports usage records to Stripe, which handles invoicing, payment collection, and the consumer billing portal — Choreo API Management never touches payment details.
 
 ---
 
@@ -207,7 +207,7 @@ As an API consumer, subscribe to the Pay-as-you-go plan through the Developer Po
 ![Stripe checkout confirmation after subscribing Reading List App to the Pay-as-you-go plan](../../assets/clips/monetization/api-monetization/subscribe_api.gif){.cInlineImage-full}
 
 !!! note
-    Payments are processed by Stripe, and WSO2 API Platform doesn't store your payment details. If your Stripe account is in test mode, use the test card `4242 4242 4242 4242` with any future expiry date and any CVC to complete checkout.
+    Payments are processed by Stripe, and Choreo API Management doesn't store your payment details. If your Stripe account is in test mode, use the test card `4242 4242 4242 4242` with any future expiry date and any CVC to complete checkout.
 
 ---
 
@@ -300,7 +300,7 @@ After making API calls, check your usage, upcoming charges, and invoices from th
 
 ## What you learned
 
-- Connected a Stripe account to WSO2 API Platform so the platform manages all billing infrastructure without custom code.
+- Connected a Stripe account to Choreo API Management so the platform manages all billing infrastructure without custom code.
 - Created a Unit-priced Pay-as-you-go subscription plan, then enabled and published it to the Developer Portal for consumer self-service.
 - Subscribed to a paid plan via a Stripe-powered checkout, with access granted immediately after payment.
 - Invoked a monetized API using OAuth2 credentials, with each request automatically metered and reported to Stripe.

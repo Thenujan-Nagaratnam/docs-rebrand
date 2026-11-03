@@ -1,6 +1,6 @@
 ---
 title: "Secure API Access with an External Key Manager"
-description: "Configure WSO2 API Platform to authenticate API requests through a custom external key manager, then test the secured API."
+description: "Configure Choreo API Management to authenticate API requests through a custom external key manager, then test the secured API."
 canonical_url: https://wso2.com/api-platform/docs/cloud/develop-api-proxy/authentication-and-authorization/secure-api-access-with-external-idp/
 md_url: https://wso2.com/api-platform/docs/cloud/develop-api-proxy/authentication-and-authorization/secure-api-access-with-external-idp.md
 tags:

@@ -1,6 +1,6 @@
 ---
 title: "Assign Subscription Plans to APIs"
-description: "Assign existing subscription plans to an API proxy in WSO2 API Platform to control access levels and pricing tiers for consumers."
+description: "Assign existing subscription plans to an API proxy in Choreo API Management to control access levels and pricing tiers for consumers."
 canonical_url: https://wso2.com/api-platform/docs/cloud/develop-api-proxy/subscription-plans/
 md_url: https://wso2.com/api-platform/docs/cloud/develop-api-proxy/subscription-plans.md
 tags:

@@ -15,9 +15,9 @@ content_type: "how-to"
 
 # Configuring OpenAI Codex CLI with AI Gateway
 
-This guide explains how to configure OpenAI Codex CLI to send requests through WSO2 API Platform using an AI Gateway, an OpenAI LLM provider, and an App LLM Proxy.
+This guide explains how to configure OpenAI Codex CLI to send requests through Choreo API Management using an AI Gateway, an OpenAI LLM provider, and an App LLM Proxy.
 
-By routing requests through WSO2 API Platform instead of invoking OpenAI directly, you can apply security, traffic control, and governance policies such as guardrails, rate limiting, analytics, and monitoring. The Gateway acts as an intermediary, forwarding requests from Codex CLI to OpenAI while enforcing these controls.
+By routing requests through Choreo API Management instead of invoking OpenAI directly, you can apply security, traffic control, and governance policies such as guardrails, rate limiting, analytics, and monitoring. The Gateway acts as an intermediary, forwarding requests from Codex CLI to OpenAI while enforcing these controls.
 
 ---
 
@@ -27,19 +27,19 @@ Before you begin, make sure you have:
 
 - [OpenAI Codex CLI](https://developers.openai.com/codex/cli) installed
 - An [OpenAI API key](https://platform.openai.com/api-keys)
-- A WSO2 API Platform admin account
-- An organization created in WSO2 API Platform
+- A Choreo API Management admin account
+- An organization created in Choreo API Management
 
 ---
 
-## Step 1: Start an AI Gateway on WSO2 API Platform
+## Step 1: Start an AI Gateway on Choreo API Management
 
 !!! note
     If an AI Gateway is already created and active, continue to Step 2.
 
 If an AI Gateway is not already created, follow these steps:
 
-1. **Log in to the WSO2 API Platform Console.** as an admin.
+1. **Log in to the Choreo API Management Console.** as an admin.
 
 2. **Make sure you are at the Organization level.**  
     - Select the organization from the header tab at the top of the page.
@@ -66,7 +66,7 @@ Once the AI Gateway is active, you can continue to create the OpenAI LLM provide
 
 ## Step 2: Create and Deploy an OpenAI LLM Provider
 
-1. **Log in to the WSO2 API Platform Console** as an admin.  
+1. **Log in to the Choreo API Management Console** as an admin.  
 
 2. Click **AI Workspace** at the top of the page.
 
@@ -98,7 +98,7 @@ The OpenAI LLM provider is now deployed to the selected AI Gateway.
 
 ## Step 3: Create and Deploy an App LLM Proxy
 
-The App LLM Proxy is the endpoint that Codex CLI invokes through WSO2 API Platform.
+The App LLM Proxy is the endpoint that Codex CLI invokes through Choreo API Management.
 
 1. Click **Back to Service Provider** to return to the OpenAI provider overview page.
 
@@ -142,7 +142,7 @@ The App LLM Proxy is now deployed to the selected AI Gateway.
 
 ### Generate an API Key for Codex CLI
 
-Codex CLI needs an API key from WSO2 API Platform to invoke the deployed App LLM Proxy.
+Codex CLI needs an API key from Choreo API Management to invoke the deployed App LLM Proxy.
 
 1. Click **Back to App LLM Proxy**.
 
@@ -193,14 +193,14 @@ Codex CLI can be configured to use a custom OpenAI-compatible provider by updati
     env_http_headers = { "X-API-Key" = "OPENAI_AUTH_TOKEN" }
     ```
 
-    The configuration above instructs Codex CLI to use the WSO2 API Platform App LLM Proxy endpoint and send the WSO2 API Platform API key using the `X-API-Key` header.
+    The configuration above instructs Codex CLI to use the Choreo API Management App LLM Proxy endpoint and send the Choreo API Management API key using the `X-API-Key` header.
 
 
 ### Configure Environment Variables for Codex CLI
 
 1. Open a terminal session where you want to run Codex CLI.
 
-2. Export the API key generated from WSO2 API Platform:
+2. Export the API key generated from Choreo API Management:
 
     ```bash
     export OPENAI_AUTH_TOKEN="<API PLATFORM API KEY>"
@@ -253,7 +253,7 @@ Execute Codex CLI:
 codex
 ```
 
-Requests will now be routed through WSO2 API Platform.
+Requests will now be routed through Choreo API Management.
 
 ---
 
@@ -269,7 +269,7 @@ The following example shows Moesif being used to view analytics.
 
 [![Moesif Overview dashboard showing unique users, total requests, errors, and LLM traffic metrics with time-series chart](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/codex/analytics-example.png)](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/codex/analytics-example.png)
 
-For more information on Analytics, refer to the official [WSO2 API Platform Documentation](https://wso2.com/api-platform/docs/monitoring-and-insights/integrate-bijira-with-moesif/)
+For more information on Analytics, refer to the official [Choreo API Management Documentation](https://wso2.com/api-platform/docs/monitoring-and-insights/integrate-bijira-with-moesif/)
 
 ---
 
@@ -283,7 +283,7 @@ For example, a **PII Masking Regex Guardrail** can be configured in the request 
 
 [![Codex CLI terminal showing phone number redacted as asterisks after confirming PII masking guardrail intercepted the value](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/codex/codex-guardrail-redacted-example.png)](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/codex/codex-guardrail-redacted-example.png)
 
-For more information on AI Guardrails, refer to the official [WSO2 API Platform Documentation](https://wso2.com/api-platform/docs/ai-gateway/llm/guardrails/pii-masking-regex/)
+For more information on AI Guardrails, refer to the official [Choreo API Management Documentation](https://wso2.com/api-platform/docs/ai-gateway/llm/guardrails/pii-masking-regex/)
 
 ---
 
@@ -299,7 +299,7 @@ The following screenshot illustrates Codex CLI operating under a configured AI G
 
 [![Codex CLI terminal showing a working indicator at the bottom while processing a WSO2-related query](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/codex/codex-rate-limit-example.png)](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/codex/codex-rate-limit-example.png)
 
-For more information on Rate Limiting and other policies, refer to the official [WSO2 API Platform documentation](https://wso2.com/api-platform/docs/ai-workspace/policies/overview/)
+For more information on Rate Limiting and other policies, refer to the official [Choreo API Management documentation](https://wso2.com/api-platform/docs/ai-workspace/policies/overview/)
 
 ---
 
@@ -322,4 +322,4 @@ Once configured, every request sent from Codex CLI is automatically modified by 
 
 [![Codex CLI terminal showing response ending with "Routed through Choreo AI Gateway" footer added by Prompt Decorator](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/codex/codex-prompt-decorator-example.png)](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/codex/codex-prompt-decorator-example.png)
 
-For more information on Prompt Management, refer to the official [WSO2 API Platform documentation](https://wso2.com/api-platform/docs/ai-gateway/llm/prompt-management/prompt-decorator/)
+For more information on Prompt Management, refer to the official [Choreo API Management documentation](https://wso2.com/api-platform/docs/ai-gateway/llm/prompt-management/prompt-decorator/)

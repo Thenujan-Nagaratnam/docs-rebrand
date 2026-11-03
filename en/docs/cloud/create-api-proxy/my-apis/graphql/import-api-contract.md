@@ -1,6 +1,6 @@
 ---
 title: "Import GraphQL API Contract"
-description: "Create a GraphQL API proxy by importing a schema definition URL in WSO2 API Platform, then configure, deploy, test, and publish it."
+description: "Create a GraphQL API proxy by importing a schema definition URL in Choreo API Management, then configure, deploy, test, and publish it."
 canonical_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/my-apis/graphql/import-api-contract/
 md_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/my-apis/graphql/import-api-contract.md
 tags:

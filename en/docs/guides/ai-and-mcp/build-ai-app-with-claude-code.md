@@ -16,19 +16,19 @@ content_type: "tutorial"
 
 ## Overview
 
-This guide shows you how to put a governed API perimeter in front of Claude Code so every API call the agent makes is authenticated, rate-limited, and visible in analytics. By the end, you'll have a Claude Code project that calls the WSO2 Reading List API through WSO2 API Platform, with each request attributed to a dedicated Claude Code Dev application identity.
+This guide shows you how to put a governed API perimeter in front of Claude Code so every API call the agent makes is authenticated, rate-limited, and visible in analytics. By the end, you'll have a Claude Code project that calls the WSO2 Reading List API through Choreo API Management, with each request attributed to a dedicated Claude Code Dev application identity.
 
 ---
 
 ## Key Concepts
 
-Before you start, here are the WSO2 API Platform terms this guide uses:
+Before you start, here are the Choreo API Management terms this guide uses:
 
-**WSO2 API Platform** manages backend APIs. The API Platform Console is the web interface where you create and manage API proxies, applications, and subscriptions.
+**Choreo API Management** manages backend APIs. The API Platform Console is the web interface where you create and manage API proxies, applications, and subscriptions.
 
-**API proxy** is a managed endpoint WSO2 API Platform creates in front of your backend API. It enforces authentication, rate limits, and audit logging before forwarding requests to the backend.
+**API proxy** is a managed endpoint Choreo API Management creates in front of your backend API. It enforces authentication, rate limits, and audit logging before forwarding requests to the backend.
 
-**Application** is a client identity in WSO2 API Platform. You create a Claude Code Dev application to represent your Claude Code session. Revoking its credentials immediately stops Claude Code's access to your APIs.
+**Application** is a client identity in Choreo API Management. You create a Claude Code Dev application to represent your Claude Code session. Revoking its credentials immediately stops Claude Code's access to your APIs.
 
 **Subscription** links an application to a specific API, granting permission to call that API within a defined rate limit.
 
@@ -44,7 +44,7 @@ Before you start, here are the WSO2 API Platform terms this guide uses:
 
 ## Prerequisites
 
-- A WSO2 API Platform account. Sign up for free.
+- A Choreo API Management account. Sign up for free.
 - Claude Code installed (requires a Pro subscription or Anthropic API credits; not available on the free plan). Confirm installation with `claude --version`.
 - Python 3.8 or later. Confirm with `python3 --version`.
 - curl for testing.
@@ -111,7 +111,7 @@ Once you're on the organization home page, create a project:
 
 ## Step 2: Create and Publish the Reading List API Proxy
 
-The WSO2 Reading List API is a sample REST API that manages a list of books. You'll expose it as a managed API proxy so WSO2 API Platform can enforce authentication and rate limits on every request.
+The WSO2 Reading List API is a sample REST API that manages a list of books. You'll expose it as a managed API proxy so Choreo API Management can enforce authentication and rate limits on every request.
 
 1. On the project home page, click **Import API Contract** under **My APIs (Ingress)**.
 2. Click **URL for API Contract**, paste the following URL, and click **Next**:
@@ -147,7 +147,7 @@ Promote it to production and publish it:
 
 ## Step 3: Add a Subscription in the Developer Portal
 
-An application gives Claude Code a dedicated identity in WSO2 API Platform. Keeping it separate from your other applications means you can revoke Claude Code's access instantly without affecting anything else.
+An application gives Claude Code a dedicated identity in Choreo API Management. Keeping it separate from your other applications means you can revoke Claude Code's access instantly without affecting anything else.
 
 1. From the Lifecycle screen, click **Go to Developer Portal**.
 2. In the Developer Portal left navigation menu, click **Applications**, then click **Create**.
@@ -413,7 +413,7 @@ Claude Code asks for your approval before executing any code. Review what it pla
 
     **Expected response:** `HTTP 401 Unauthorized`.
 
-3. Confirm Claude Code traffic appears under the correct identity. In WSO2 API Platform, navigate to **Insights > API Insights**. Confirm your requests appear in the traffic view with the **Claude Code Dev** application name and `HTTP 200` response code.
+3. Confirm Claude Code traffic appears under the correct identity. In Choreo API Management, navigate to **Insights > API Insights**. Confirm your requests appear in the traffic view with the **Claude Code Dev** application name and `HTTP 200` response code.
 
 !!! note
     Allow a few minutes for traffic to appear in API Insights after the first request.
@@ -438,10 +438,10 @@ Claude Code asks for your approval before executing any code. Review what it pla
 
 ## What You Learned
 
-- Put a governed API perimeter in front of Claude Code so every request is authenticated, rate-limited, and audited by WSO2 API Platform
+- Put a governed API perimeter in front of Claude Code so every request is authenticated, rate-limited, and audited by Choreo API Management
 - Gave Claude Code a dedicated application identity that you can revoke instantly without affecting any other application
 - Ensured Claude Code never calls backend APIs directly or manages credentials manually, through a combination of `api_client.py` and `CLAUDE.md`
-- Confirmed every Claude Code API call is attributable to the Claude Code Dev application identity in WSO2 API Platform analytics
+- Confirmed every Claude Code API call is attributable to the Claude Code Dev application identity in Choreo API Management analytics
 
 ---
 

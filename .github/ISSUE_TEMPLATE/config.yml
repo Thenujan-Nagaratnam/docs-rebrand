@@ -1,7 +1,7 @@
 blank_issues_enabled: false
 contact_links:
 - name: '🐛 Product Issue'
-  about: Report a bug in the WSO2 API Platform product.
+  about: Report a bug in the Choreo API Management product.
   url: https://github.com/wso2/api-platform/issues/new/choose
 - name: 'General Question'
   url: https://stackoverflow.com/questions/tagged/wso2

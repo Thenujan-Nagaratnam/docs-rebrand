@@ -1,6 +1,6 @@
 ---
 title: "Mistral guides"
-description: "Use WSO2 API Platform to govern traffic to Mistral AI models and to use Mistral embeddings for semantic caching and semantic guardrails."
+description: "Use Choreo API Management to govern traffic to Mistral AI models and to use Mistral embeddings for semantic caching and semantic guardrails."
 canonical_url: https://wso2.com/api-platform/docs/guides/service-providers/mistral/
 md_url: https://wso2.com/api-platform/docs/guides/service-providers/mistral.md
 tags:
@@ -14,7 +14,7 @@ content_type: "reference"
 
 # Govern Mistral AI models
 
-WSO2 API Platform works alongside Mistral AI. Govern traffic to Mistral models, and use Mistral embeddings for semantic caching and guardrails.
+Choreo API Management works alongside Mistral AI. Govern traffic to Mistral models, and use Mistral embeddings for semantic caching and guardrails.
 
 ## AI Gateway with Mistral models
 
@@ -118,7 +118,7 @@ Routing, token limits, cost control, and the gateway's other policies work the s
 
 ## Architecture and responsibility model
 
-WSO2 API Platform and Mistral AI split the work like this:
+Choreo API Management and Mistral AI split the work like this:
 
 | Scenario | WSO2 role | Mistral role | Runtime traffic |
 | --- | --- | --- | --- |

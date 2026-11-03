@@ -30,7 +30,7 @@ The scenario throughout this guide is a customer-facing booking assistant for th
 
 ## Prerequisites
 
-- A WSO2 API Platform account. [Sign up for free](https://console.bijira.dev).
+- A Choreo API Management account. [Sign up for free](https://console.bijira.dev).
 - An OpenAI API key
 - `curl` for testing
 

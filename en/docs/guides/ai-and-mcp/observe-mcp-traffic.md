@@ -48,7 +48,7 @@ This guide shows you where to find each of those figures and how to read them.
 
 ## Prerequisites
 
-- A WSO2 API Platform account. [Sign up for free](https://console.bijira.dev).
+- A Choreo API Management account. [Sign up for free](https://console.bijira.dev).
 - An AI gateway that shows **Active** in the AI Workspace. See [Setting up an AI Gateway](../../cloud/ai-workspace/ai-gateways/setting-up.md).
 - An [MCP proxy](../../cloud/ai-workspace/mcp-proxies/configure-proxy.md) fronting an MCP server, deployed to that gateway.
 - The invoke URL for the proxy, and an API key if the proxy has authentication enabled.
@@ -135,7 +135,7 @@ Follow the same sequence here. Skipping it still produces tool calls, but the pa
 
 ## Step 2: Open Insights and set the scope
 
-1. Sign in to [WSO2 API Platform](https://console.bijira.dev/), then click **AI Workspace** in the header.
+1. Sign in to [Choreo API Management](https://console.bijira.dev/), then click **AI Workspace** in the header.
 2. Select your organization and project from the selectors at the top of the page.
 3. In the left navigation menu, click **Insights**.
 4. Set **Environment** to the environment your proxy is deployed to, such as **Development**.

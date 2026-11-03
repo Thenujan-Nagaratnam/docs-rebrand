@@ -14,7 +14,7 @@ content_type: "overview"
 
 # Choreo API Management Policy Hub
 
-[The Policy Hub](https://wso2.com/api-platform/policy-hub) is the official, curated collection of [gateway policies](../api-gateway/next/policies/overview.md) for the WSO2 API Platform. It gives you a growing library of production-ready, versioned policy implementations that you can apply to any API or MCP server without writing custom code.
+[The Policy Hub](https://wso2.com/api-platform/policy-hub) is the official, curated collection of [gateway policies](../api-gateway/next/policies/overview.md) for the Choreo API Management. It gives you a growing library of production-ready, versioned policy implementations that you can apply to any API or MCP server without writing custom code.
 
 Policies are self-contained units of behavior that plug into the gateway's request and response pipeline. You compose them, like stacking authentication on top of rate limiting on top of a guardrail, as opposed to building each concern from scratch. If your requisites exceed what the hub provides, you can author and ship your own policies alongside hub ones.
 

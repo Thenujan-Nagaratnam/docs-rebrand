@@ -1,6 +1,6 @@
 ---
 title: "API Proxy Mediation Policies"
-description: "Reference for WSO2 API Platform inbuilt API- and resource-level mediation policies: OAuth2, rate limiting, CORS, and payload transforms."
+description: "Reference for Choreo API Management inbuilt API- and resource-level mediation policies: OAuth2, rate limiting, CORS, and payload transforms."
 canonical_url: https://wso2.com/api-platform/docs/cloud/develop-api-proxy/policy/policies/
 md_url: https://wso2.com/api-platform/docs/cloud/develop-api-proxy/policy/policies.md
 tags:

@@ -1,6 +1,6 @@
 ---
 title: "Create REST API Proxy from an Endpoint"
-description: "Create a REST API proxy by specifying a backend endpoint URL directly in WSO2 API Platform, then configure, deploy, and test it."
+description: "Create a REST API proxy by specifying a backend endpoint URL directly in Choreo API Management, then configure, deploy, and test it."
 canonical_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/my-apis/http/start-with-endpoint/
 md_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/my-apis/http/start-with-endpoint.md
 tags:

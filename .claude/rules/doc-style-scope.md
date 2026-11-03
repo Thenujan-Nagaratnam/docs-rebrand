@@ -1,6 +1,6 @@
 # Rule: documentation style scope
 
-This is the WSO2 API Platform documentation: an MkDocs site with sources under `en/docs/`.
+This is the Choreo API Management documentation: an MkDocs site with sources under `en/docs/`.
 Apply the `doc-*` rules in this folder whenever you write, edit, or review a Markdown file
 under `en/docs/`.
 

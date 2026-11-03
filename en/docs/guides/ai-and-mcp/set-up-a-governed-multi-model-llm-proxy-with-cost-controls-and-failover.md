@@ -23,7 +23,7 @@ This guide shows you how to set up a single governed LLM proxy that distributes 
 
 ## Key Concepts
 
-Before you start, here are the WSO2 API Platform terms this guide uses:
+Before you start, here are the Choreo API Management terms this guide uses:
 
 **AI Workspace** is the section of the API Platform Console where you manage AI-specific resources — LLM providers, LLM proxies, MCP proxies and policies.
 
@@ -41,13 +41,13 @@ Before you start, here are the WSO2 API Platform terms this guide uses:
 
 **Semantic cache** is a policy that returns a cached response when an incoming prompt is semantically similar enough to a previously answered one, reducing provider calls, cost and the latency.
 
-**Moesif** is an analytics platform that WSO2 API Platform integrates with to provide token consumption dashboards, cost attribution by team, and per-model spend breakdowns.
+**Moesif** is an analytics platform that Choreo API Management integrates with to provide token consumption dashboards, cost attribution by team, and per-model spend breakdowns.
 
 ---
 
 ## Prerequisites
 
-- A WSO2 API Platform account. [Sign up for free](https://console.bijira.dev)
+- A Choreo API Management account. [Sign up for free](https://console.bijira.dev)
 - An `OpenAI API` key
 - Docker compose
 - `curl` for testing

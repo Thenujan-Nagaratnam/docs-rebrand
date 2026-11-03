@@ -1,6 +1,6 @@
 ---
 title: "Secure API Access with API Platform STS"
-description: "Authenticate API invocations using WSO2 API Platform's built-in Secure Token Service (STS) for client credential-based access."
+description: "Authenticate API invocations using Choreo API Management's built-in Secure Token Service (STS) for client credential-based access."
 canonical_url: https://wso2.com/api-platform/docs/cloud/develop-api-proxy/authentication-and-authorization/secure-api-access-with-bijira-sts/
 md_url: https://wso2.com/api-platform/docs/cloud/develop-api-proxy/authentication-and-authorization/secure-api-access-with-bijira-sts.md
 tags:

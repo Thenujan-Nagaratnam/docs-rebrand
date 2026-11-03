@@ -20,7 +20,7 @@ This guide walks you through configuring Asgardeo as the identity provider for a
 
 - An Asgardeo account at [console.asgardeo.io](https://console.asgardeo.io)
 - AI Workspace and Platform API accessible at known hostnames
-- The [`register_asgardeo_scopes.sh`](https://github.com/wso2/api-platform/blob/main/portals/ai-workspace/production/scripts/register_asgardeo_scopes.sh) helper script, downloaded from the WSO2 API Platform GitHub repository
+- The [`register_asgardeo_scopes.sh`](https://github.com/wso2/api-platform/blob/main/portals/ai-workspace/production/scripts/register_asgardeo_scopes.sh) helper script, downloaded from the Choreo API Management GitHub repository
 
 ## Step 1: Set up your organization
 

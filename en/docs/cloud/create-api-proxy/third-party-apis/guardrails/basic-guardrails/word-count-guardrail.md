@@ -1,6 +1,6 @@
 ---
 title: "Word Count Guardrail for AI APIs"
-description: "Configure a word-count guardrail on AI API proxies in WSO2 API Platform to enforce minimum and maximum word limits on payload content."
+description: "Configure a word-count guardrail on AI API proxies in Choreo API Management to enforce minimum and maximum word limits on payload content."
 canonical_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/guardrails/basic-guardrails/word-count-guardrail/
 md_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/guardrails/basic-guardrails/word-count-guardrail.md
 tags:

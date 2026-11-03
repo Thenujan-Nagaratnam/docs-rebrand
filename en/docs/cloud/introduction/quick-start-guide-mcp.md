@@ -1,6 +1,6 @@
 ---
 title: "Quick Start Guide - MCP Server"
-description: "Create an MCP Server from an API contract, test it in the MCP Playground, and publish it for AI agents to discover and consume with WSO2 API Platform."
+description: "Create an MCP Server from an API contract, test it in the MCP Playground, and publish it for AI agents to discover and consume with Choreo API Management."
 canonical_url: https://wso2.com/api-platform/docs/cloud/introduction/quick-start-guide-mcp/
 md_url: https://wso2.com/api-platform/docs/cloud/introduction/quick-start-guide-mcp.md
 tags:

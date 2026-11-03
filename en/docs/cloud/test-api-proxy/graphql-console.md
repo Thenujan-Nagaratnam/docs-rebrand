@@ -1,6 +1,6 @@
 ---
 title: "Test GraphQL APIs via the GraphQL Console"
-description: "Test GraphQL API proxy operations in WSO2 API Platform using the built-in GraphQL Console with auto-generated test keys."
+description: "Test GraphQL API proxy operations in Choreo API Management using the built-in GraphQL Console with auto-generated test keys."
 canonical_url: https://wso2.com/api-platform/docs/cloud/test-api-proxy/graphql-console/
 md_url: https://wso2.com/api-platform/docs/cloud/test-api-proxy/graphql-console.md
 tags:

@@ -1,6 +1,6 @@
 ---
 title: "Test REST Endpoints via the OpenAPI Console"
-description: "Test REST API proxy endpoints in WSO2 API Platform using the built-in OpenAPI Console with auto-generated test keys."
+description: "Test REST API proxy endpoints in Choreo API Management using the built-in OpenAPI Console with auto-generated test keys."
 canonical_url: https://wso2.com/api-platform/docs/cloud/test-api-proxy/openapi-console/
 md_url: https://wso2.com/api-platform/docs/cloud/test-api-proxy/openapi-console.md
 tags:

@@ -1,6 +1,6 @@
 ---
 title: "Azure Content Safety Content Moderation for AI APIs"
-description: "Integrate Azure Content Safety with AI API proxies in WSO2 API Platform to filter hate speech, sexual content, self-harm, and violence."
+description: "Integrate Azure Content Safety with AI API proxies in Choreo API Management to filter hate speech, sexual content, self-harm, and violence."
 canonical_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/guardrails/third-party-guardrail-integrations/azure-content-safety-content-moderation/
 md_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/guardrails/third-party-guardrail-integrations/azure-content-safety-content-moderation.md
 tags:

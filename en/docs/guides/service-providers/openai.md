@@ -1,6 +1,6 @@
 ---
 title: "OpenAI guides"
-description: "Use WSO2 API Platform to route OpenAI Codex CLI through AI Gateway and govern traffic to OpenAI models with routing, token limits, and caching."
+description: "Use Choreo API Management to route OpenAI Codex CLI through AI Gateway and govern traffic to OpenAI models with routing, token limits, and caching."
 canonical_url: https://wso2.com/api-platform/docs/guides/service-providers/openai/
 md_url: https://wso2.com/api-platform/docs/guides/service-providers/openai.md
 tags:
@@ -15,7 +15,7 @@ content_type: "reference"
 
 # Govern OpenAI models and Codex CLI
 
-WSO2 API Platform works alongside the OpenAI products you already use. Govern OpenAI model traffic, route Codex CLI through AI Gateway, and use OpenAI embeddings for semantic caching and guardrails.
+Choreo API Management works alongside the OpenAI products you already use. Govern OpenAI model traffic, route Codex CLI through AI Gateway, and use OpenAI embeddings for semantic caching and guardrails.
 
 ## End-to-end guides
 
@@ -107,7 +107,7 @@ Routing, token limits, cost control, and the gateway's other policies work the s
 
 ## Architecture and responsibility model
 
-WSO2 API Platform and OpenAI split the work like this:
+Choreo API Management and OpenAI split the work like this:
 
 | Scenario | WSO2 role | OpenAI role | Runtime traffic |
 | --- | --- | --- | --- |

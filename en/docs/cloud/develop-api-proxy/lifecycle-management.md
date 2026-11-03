@@ -1,6 +1,6 @@
 ---
 title: "API Proxy Lifecycle Management"
-description: "Manage the lifecycle states of an API proxy in WSO2 API Platform: created, pre-released, published, deprecated, and retired."
+description: "Manage the lifecycle states of an API proxy in Choreo API Management: created, pre-released, published, deprecated, and retired."
 canonical_url: https://wso2.com/api-platform/docs/cloud/develop-api-proxy/lifecycle-management/
 md_url: https://wso2.com/api-platform/docs/cloud/develop-api-proxy/lifecycle-management.md
 tags:

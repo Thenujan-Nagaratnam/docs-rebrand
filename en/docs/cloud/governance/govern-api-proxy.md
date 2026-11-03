@@ -1,6 +1,6 @@
 ---
 title: "Govern API Proxies"
-description: "Create rulesets and policies, upload governance documents, and monitor API proxy compliance in WSO2 API Platform."
+description: "Create rulesets and policies, upload governance documents, and monitor API proxy compliance in Choreo API Management."
 canonical_url: https://wso2.com/api-platform/docs/cloud/governance/govern-api-proxy/
 md_url: https://wso2.com/api-platform/docs/cloud/governance/govern-api-proxy.md
 tags:

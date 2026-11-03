@@ -1,6 +1,6 @@
 ---
 title: "Platform API: Authentication"
-description: "JWT bearer authentication, required claims, and the OAuth2 scope reference for the WSO2 API Platform Platform API."
+description: "JWT bearer authentication, required claims, and the OAuth2 scope reference for the Choreo API Management Platform API."
 canonical_url: https://wso2.com/api-platform/docs/ai-workspace/1.0.0/platform-api/authentication/
 md_url: https://wso2.com/api-platform/docs/ai-workspace/1.0.0/platform-api/authentication.md
 tags:

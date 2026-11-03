@@ -15,9 +15,9 @@ content_type: "how-to"
 
 # Configuring Claude Code with AI Gateway
 
-This guide explains how to configure Claude Code to send requests through WSO2 API Platform using an AI Gateway, an Anthropic LLM provider, and an App LLM Proxy.
+This guide explains how to configure Claude Code to send requests through Choreo API Management using an AI Gateway, an Anthropic LLM provider, and an App LLM Proxy.
 
-By routing requests through WSO2 API Platform instead of invoking Anthropic directly, you can apply security, traffic control, and governance policies such as guardrails, rate limiting, analytics, and monitoring. The Gateway acts as an intermediary, forwarding requests from Claude Code to Anthropic while enforcing these controls.
+By routing requests through Choreo API Management instead of invoking Anthropic directly, you can apply security, traffic control, and governance policies such as guardrails, rate limiting, analytics, and monitoring. The Gateway acts as an intermediary, forwarding requests from Claude Code to Anthropic while enforcing these controls.
 
 !!! note "Using a Claude Team or Claude Enterprise subscription?"
     This guide covers the API key billing model, where the Gateway holds an Anthropic API key and Anthropic charges per token. If your organization pays for Claude through a subscription instead, the Gateway forwards each developer's Claude token untouched and authenticates the developer against your identity provider. For that setup, see [Configure Claude Code with AI Gateway using a Claude subscription](./claude-code-subscription-configuration-with-ai-gateway.md).
@@ -29,20 +29,20 @@ By routing requests through WSO2 API Platform instead of invoking Anthropic dire
 Before you begin, make sure you have:
 
 - An [Anthropic API key](https://platform.claude.com/settings/keys)
-- A WSO2 API Platform admin account
-- An organization created in WSO2 API Platform
+- A Choreo API Management admin account
+- An organization created in Choreo API Management
 - [Claude Code](https://code.claude.com/docs/en/overview) installed
 
 ---
 
-## Step 1: Start an AI Gateway on WSO2 API Platform
+## Step 1: Start an AI Gateway on Choreo API Management
 
 !!! note
     If an AI Gateway is already created and active, continue to Step 2.
 
 If an AI Gateway is not already created, follow these steps:
 
-1. **Log in to the WSO2 API Platform Console** as an admin.
+1. **Log in to the Choreo API Management Console** as an admin.
 
 2. **Make sure you are at the Organization level.**  
     - Select the organization from the header tab at the top of the page.
@@ -69,7 +69,7 @@ Once the AI Gateway is active, you can continue to create the Anthropic LLM prov
 
 ## Step 2: Create and Deploy an Anthropic LLM Provider
 
-1. **Log in to the WSO2 API Platform Console** as an admin.
+1. **Log in to the Choreo API Management Console** as an admin.
 
 2. Click **AI Workspace** at the top of the page.
 
@@ -101,7 +101,7 @@ The Anthropic LLM provider is now deployed to the selected AI Gateway.
 
 ## Step 3: Create and Deploy an App LLM Proxy
 
-The App LLM Proxy is the endpoint that Claude Code invokes through WSO2 API Platform.
+The App LLM Proxy is the endpoint that Claude Code invokes through Choreo API Management.
 
 1. Click **Back to Service Provider** to return to the Anthropic provider overview page.
 
@@ -145,7 +145,7 @@ The App LLM Proxy is now deployed to the selected AI Gateway.
 
 ### Generate an API Key for Claude Code
 
-Claude Code needs an API key from WSO2 API Platform to invoke the deployed App LLM Proxy.
+Claude Code needs an API key from Choreo API Management to invoke the deployed App LLM Proxy.
 
 1. Click **Back to App LLM Proxy**.
 
@@ -184,7 +184,7 @@ export ANTHROPIC_CUSTOM_HEADERS="X-API-Key: <API PLATFORM API KEY>"
 Replace:
 
 - `<INVOKE URL>` with the Invoke URL copied from the App LLM Proxy overview page
-- `<API PLATFORM API KEY>` with the API key generated from WSO2 API Platform for the App LLM Proxy
+- `<API PLATFORM API KEY>` with the API key generated from Choreo API Management for the App LLM Proxy
 
 !!! note
     These environment variables apply only to the current terminal session. If you open a new terminal session, you must export them again.
@@ -235,7 +235,7 @@ After setting the required environment variables, run Claude Code:
 claude
 ```
 
-Claude Code will now send requests through WSO2 API Platform instead of directly calling Anthropic.
+Claude Code will now send requests through Choreo API Management instead of directly calling Anthropic.
 
 ---
 
@@ -251,7 +251,7 @@ The following example shows Moesif being used to view analytics.
 
 [![Moesif Overview dashboard showing unique users, total requests, errors, and LLM traffic metrics with time-series chart](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/claude-code/analytics-example.png)](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/claude-code/analytics-example.png)
 
-For more information on Analytics, refer to the official [WSO2 API Platform Documentation](https://wso2.com/api-platform/docs/monitoring-and-insights/integrate-bijira-with-moesif/)
+For more information on Analytics, refer to the official [Choreo API Management Documentation](https://wso2.com/api-platform/docs/monitoring-and-insights/integrate-bijira-with-moesif/)
 
 ---
 
@@ -269,7 +269,7 @@ For example, a **PII Masking Regex Guardrail** can be configured in the request 
 
 [![Claude Code terminal showing phone number redacted as asterisks after PII masking guardrail intercepts prompt](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/claude-code/claude-code-guardrail-redacted-example.png)](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/claude-code/claude-code-guardrail-redacted-example.png)
 
-For more information on AI Guardrails, refer to the official [WSO2 API Platform Documentation](https://wso2.com/api-platform/docs/ai-gateway/llm/guardrails/pii-masking-regex/)
+For more information on AI Guardrails, refer to the official [Choreo API Management Documentation](https://wso2.com/api-platform/docs/ai-gateway/llm/guardrails/pii-masking-regex/)
 
 ---
 
@@ -283,7 +283,7 @@ This helps control token consumption and avoid unexpected costs.
 
 [![Claude Code terminal showing prompt retrying with message "Retrying in 2s attempt 6/10" after rate limit reached](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/claude-code/claude-code-rate-limit-example.png)](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/claude-code/claude-code-rate-limit-example.png)
 
-For more information on Rate Limiting and other policies, refer to the official [WSO2 API Platform documentation](https://wso2.com/api-platform/docs/ai-workspace/policies/overview/)
+For more information on Rate Limiting and other policies, refer to the official [Choreo API Management documentation](https://wso2.com/api-platform/docs/ai-workspace/policies/overview/)
 
 ---
 
@@ -301,4 +301,4 @@ The following screenshot shows Claude Code responding to that same prompt with a
 
 [![Claude Code terminal showing short bulleted response after brevity Prompt Decorator is applied](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/claude-code/claude-code-prompt-decorator-example-2.png)](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/claude-code/claude-code-prompt-decorator-example-2.png)
 
-For more information on Prompt Management, refer to the official [WSO2 API Platform documentation](https://wso2.com/api-platform/docs/ai-gateway/llm/prompt-management/prompt-decorator/)
+For more information on Prompt Management, refer to the official [Choreo API Management documentation](https://wso2.com/api-platform/docs/ai-gateway/llm/prompt-management/prompt-decorator/)

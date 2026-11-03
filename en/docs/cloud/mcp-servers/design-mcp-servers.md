@@ -1,6 +1,6 @@
 ---
 title: "Design and Publish MCP Servers"
-description: "Create an MCP Server from an HTTP backend or existing API proxy in WSO2 API Platform, customize tools, test, and publish it."
+description: "Create an MCP Server from an HTTP backend or existing API proxy in Choreo API Management, customize tools, test, and publish it."
 canonical_url: https://wso2.com/api-platform/docs/cloud/mcp-servers/design-mcp-servers/
 md_url: https://wso2.com/api-platform/docs/cloud/mcp-servers/design-mcp-servers.md
 tags:

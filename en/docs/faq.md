@@ -1,6 +1,6 @@
 ---
-title: "WSO2 API Platform FAQ"
-description: "Answers to common questions about WSO2 API Platform gateways, control plane, API Portal and MCP Hub, AI governance, analytics, and monetization."
+title: "Choreo API Management FAQ"
+description: "Answers to common questions about Choreo API Management gateways, control plane, API Portal and MCP Hub, AI governance, analytics, and monetization."
 canonical_url: https://wso2.com/api-platform/docs/faq/
 md_url: https://wso2.com/api-platform/docs/faq.md
 tags:
@@ -17,17 +17,17 @@ last_updated: 2026-10-16
 content_type: "faq"
 ---
 
-# WSO2 API Platform FAQ
+# Choreo API Management FAQ
 
-This page answers common questions about WSO2 API Platform. The questions cover the gateways, the control plane, API Portal and MCP Hub, analytics, and monetization. It's for developers, platform engineers, administrators, and API product managers who evaluate or use the platform. Notes titled **Upcoming** describe features that aren't released yet.
+This page answers common questions about Choreo API Management. The questions cover the gateways, the control plane, API Portal and MCP Hub, analytics, and monetization. It's for developers, platform engineers, administrators, and API product managers who evaluate or use the platform. Notes titled **Upcoming** describe features that aren't released yet.
 
 Last updated: October 16, 2026
 
-## WSO2 API Platform overview
+## Choreo API Management overview
 
-### What is the WSO2 API Platform?
+### What is the Choreo API Management?
 
-WSO2 API Platform manages, secures, governs, and monetizes APIs and AI services. It builds on an open-source foundation and governs traffic through three gateways:
+Choreo API Management manages, secures, governs, and monetizes APIs and AI services. It builds on an open-source foundation and governs traffic through three gateways:
 
 - **API Gateway:** REST, GraphQL, SOAP, and WebSocket traffic, both inbound and outbound.
 - **AI Gateway:** traffic to large language model (LLM) providers, Model Context Protocol (MCP) traffic between agents and tools, and Agent2Agent (A2A) agent traffic.
@@ -50,7 +50,7 @@ Each component is a separate product. You can start with one gateway and add the
 
 ### What deployment models are supported?
 
-WSO2 API Platform supports the following deployment models:
+Choreo API Management supports the following deployment models:
 
 - **Cloud (SaaS):** WSO2 runs the control plane and gateways for you as a software as a service (SaaS) offering.
 - **Hybrid:** WSO2 runs the control plane, and the gateways run in your infrastructure. Your traffic never leaves your infrastructure.
@@ -93,7 +93,7 @@ For more information, see [Getting started with VS Code for API design](tools/vs
 
 ### Which API styles are supported?
 
-WSO2 API Platform supports the following API styles:
+Choreo API Management supports the following API styles:
 
 - REST, with OpenAPI
 - GraphQL, with Schema Definition Language (SDL)

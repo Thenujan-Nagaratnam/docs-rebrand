@@ -22,7 +22,7 @@ For more information on AI Workspace, see the [AI Workspace overview](overview.m
 
 ## Downloads
 
-Download the AI Workspace distribution from the [WSO2 API Platform releases page](https://github.com/wso2/api-platform/releases). To run it locally with Docker Compose, follow [Get started with AI Workspace](getting-started.md).
+Download the AI Workspace distribution from the [Choreo API Management releases page](https://github.com/wso2/api-platform/releases). To run it locally with Docker Compose, follow [Get started with AI Workspace](getting-started.md).
 
 ## New features
 

@@ -1,6 +1,6 @@
 ---
 title: "Test APIs with API Chat"
-description: "Test REST API proxies in WSO2 API Platform using natural-language queries via API Chat, without writing JSON payloads or scripts."
+description: "Test REST API proxies in Choreo API Management using natural-language queries via API Chat, without writing JSON payloads or scripts."
 canonical_url: https://wso2.com/api-platform/docs/cloud/test-api-proxy/api-chat/
 md_url: https://wso2.com/api-platform/docs/cloud/test-api-proxy/api-chat.md
 tags:

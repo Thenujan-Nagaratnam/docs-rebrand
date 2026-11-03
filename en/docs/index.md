@@ -1,6 +1,6 @@
 ---
-title: "WSO2 API Platform Overview"
-description: "Overview of documentation for WSO2 API Platform, the open platform to control APIs, AI, and MCP."
+title: "Choreo API Management Overview"
+description: "Overview of documentation for Choreo API Management, the open platform to control APIs, AI, and MCP."
 canonical_url: https://wso2.com/api-platform/docs/
 md_url: https://wso2.com/api-platform/docs/index.md
 tags:
@@ -14,11 +14,11 @@ content_type: "overview"
 
 # Overview
 
-![WSO2 API Platform diagram with SaaS control plane, self-managed control plane, and third-party gateway tiles](assets/img/overview/platform-overview-light.webp#only-light)
-![WSO2 API Platform diagram with SaaS control plane, self-managed control plane, and third-party gateway tiles](assets/img/overview/platform-overview-dark.webp#only-dark)
+![Choreo API Management diagram with SaaS control plane, self-managed control plane, and third-party gateway tiles](assets/img/overview/platform-overview-light.webp#only-light)
+![Choreo API Management diagram with SaaS control plane, self-managed control plane, and third-party gateway tiles](assets/img/overview/platform-overview-dark.webp#only-dark)
 
-## What is the WSO2 API Platform?
-The WSO2 API Platform helps you manage, secure, and govern your APIs and AI services. Whether you need to proxy REST APIs, route traffic to LLM providers such as OpenAI or Anthropic, or expose your services as MCP tools for AI agents, the platform provides the tools and controls to do so.
+## What is the Choreo API Management?
+The Choreo API Management helps you manage, secure, and govern your APIs and AI services. Whether you need to proxy REST APIs, route traffic to LLM providers such as OpenAI or Anthropic, or expose your services as MCP tools for AI agents, the platform provides the tools and controls to do so.
 
 This page explains what the platform offers and helps you determine which path is right for you.
 

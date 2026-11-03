@@ -25,18 +25,18 @@ The backend in this guide is a sample WebSocket server that streams simulated st
 
 ## Key concepts
 
-Before you start, here are the WSO2 API Platform terms this guide uses:
+Before you start, here are the Choreo API Management terms this guide uses:
 
-A *WebSocket API proxy* is the API type in WSO2 API Platform for exposing a backend that communicates over the WebSocket protocol. A single connection stays open between the client and the server and carries messages in both directions.
+A *WebSocket API proxy* is the API type in Choreo API Management for exposing a backend that communicates over the WebSocket protocol. A single connection stays open between the client and the server and carries messages in both directions.
 
-*AsyncAPI* is the specification format WSO2 API Platform uses to describe a WebSocket API's channels and message payloads. It serves the same purpose for a WebSocket API that OpenAPI serves for a REST API.
+*AsyncAPI* is the specification format Choreo API Management uses to describe a WebSocket API's channels and message payloads. It serves the same purpose for a WebSocket API that OpenAPI serves for a REST API.
 
 A *broadcast* is a message that a backend sends once and that reaches every client connected to the same channel at that moment. A real-time notification system depends on this behavior.
 
 ## Prerequisites
 
 - A Choreo API Management Cloud account. Sign up for free at [console.bijira.dev](https://console.bijira.dev).
-- A place to deploy and host the sample WebSocket server so it's reachable from the public internet. WSO2 API Platform needs a `wss://` URL it can connect to as a backend, so a server running only on `localhost` doesn't work. The public URL of the deployed sample WebSocket server should be used.
+- A place to deploy and host the sample WebSocket server so it's reachable from the public internet. Choreo API Management needs a `wss://` URL it can connect to as a backend, so a server running only on `localhost` doesn't work. The public URL of the deployed sample WebSocket server should be used.
 - Node.js 18 or later, if you want to run the backend code in this guide as-is.
 
 ## Architecture
@@ -64,7 +64,7 @@ Sign in to the [API Platform Console](https://console.bijira.dev), and create an
 
 ## Step 2: Set up the sample notification backend
 
-Before you create the API proxy, you need a running WebSocket server that WSO2 API Platform can reach over the public internet. This guide uses a sample server that picks one of four sample stock symbols at random every 3 seconds, generates a simulated price for it, and sends the result to every client connected at that moment.
+Before you create the API proxy, you need a running WebSocket server that Choreo API Management can reach over the public internet. This guide uses a sample server that picks one of four sample stock symbols at random every 3 seconds, generates a simulated price for it, and sends the result to every client connected at that moment.
 
 1. Get `server.js` and `package.json` from the [companion sample](https://github.com/wso2/api-platform/tree/main/samples/websocket-notification-system) into a project folder. These are the same files the sample runs locally.
 2. In that folder, run `npm install` to install the server's one dependency, `ws`.
@@ -96,7 +96,7 @@ In this guide, you import an AsyncAPI contract that describes the notification c
 
 6. Click **Create**.
 
-**Expected result:** WSO2 API Platform creates the API proxy, with a channel generated from the AsyncAPI contract and its target pointing to your notification backend. Wait for the setup to complete before continuing.
+**Expected result:** Choreo API Management creates the API proxy, with a channel generated from the AsyncAPI contract and its target pointing to your notification backend. Wait for the setup to complete before continuing.
 
 ![WebSocket API proxy overview page showing the channel generated from the imported AsyncAPI contract](../../assets/img/guides/websocket/notification-system/create-websocket-api-proxy.png){.cInlineImage-full}
 

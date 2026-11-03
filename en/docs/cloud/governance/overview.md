@@ -1,6 +1,6 @@
 ---
 title: "API Governance Overview"
-description: "Understand WSO2 API Platform's governance concepts: rulesets, policies, and documents for enforcing API compliance at scale."
+description: "Understand Choreo API Management's governance concepts: rulesets, policies, and documents for enforcing API compliance at scale."
 canonical_url: https://wso2.com/api-platform/docs/cloud/governance/overview/
 md_url: https://wso2.com/api-platform/docs/cloud/governance/overview.md
 tags:

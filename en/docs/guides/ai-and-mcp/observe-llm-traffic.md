@@ -47,7 +47,7 @@ This guide shows you where to find each of those figures and how to read them.
 
 ## Prerequisites
 
-- A WSO2 API Platform account. [Sign up for free](https://console.bijira.dev).
+- A Choreo API Management account. [Sign up for free](https://console.bijira.dev).
 - An AI gateway that shows **Active** in the AI Workspace. See [Setting up an AI Gateway](../../cloud/ai-workspace/ai-gateways/setting-up.md).
 - An [LLM provider](../../cloud/ai-workspace/llm-providers/configure-provider.md) deployed to that gateway. Add an [App LLM proxy](../../cloud/ai-workspace/llm-proxies/configure-proxy.md) as well if you want per-application authentication or guardrails.
 - An API key and the invoke URL for the provider or proxy you want to observe.
@@ -87,7 +87,7 @@ Send a few requests, including one that fails, so both the traffic panels and th
 
 ## Step 2: Open Insights and set the scope
 
-1. Sign in to [WSO2 API Platform](https://console.bijira.dev/), then click **AI Workspace** in the header.
+1. Sign in to [Choreo API Management](https://console.bijira.dev/), then click **AI Workspace** in the header.
 2. Select your organization and project from the selectors at the top of the page.
 3. In the left navigation menu, click **Insights**.
 4. Set **Environment** to the environment your proxies are deployed to, such as **Development**.

@@ -1,6 +1,6 @@
 ---
 title: "Import REST API Contract"
-description: "Create a REST API proxy by importing an OpenAPI contract URL in WSO2 API Platform, then configure, deploy, test, and publish it."
+description: "Create a REST API proxy by importing an OpenAPI contract URL in Choreo API Management, then configure, deploy, test, and publish it."
 canonical_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/my-apis/http/import-api-contract/
 md_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/my-apis/http/import-api-contract.md
 tags:

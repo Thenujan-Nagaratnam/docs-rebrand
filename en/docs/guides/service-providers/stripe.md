@@ -1,6 +1,6 @@
 ---
 title: "Stripe guides"
-description: "Use WSO2 API Platform with Stripe to sell paid subscription plans for your APIs and bill consumers for their usage."
+description: "Use Choreo API Management with Stripe to sell paid subscription plans for your APIs and bill consumers for their usage."
 canonical_url: https://wso2.com/api-platform/docs/guides/service-providers/stripe/
 md_url: https://wso2.com/api-platform/docs/guides/service-providers/stripe.md
 tags:
@@ -15,7 +15,7 @@ content_type: "reference"
 
 # Bill for APIs with Stripe
 
-WSO2 API Platform works alongside Stripe Billing. Sell paid API subscription plans, and report usage to Stripe for metered billing.
+Choreo API Management works alongside Stripe Billing. Sell paid API subscription plans, and report usage to Stripe for metered billing.
 
 ## End-to-end guides
 
@@ -81,7 +81,7 @@ See what each subscriber used and what they were billed.
 
 ## Architecture and responsibility model
 
-WSO2 API Platform and Stripe split the work like this:
+Choreo API Management and Stripe split the work like this:
 
 | Scenario | WSO2 role | Stripe role | Runtime traffic |
 | --- | --- | --- | --- |

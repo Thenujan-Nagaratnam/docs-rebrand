@@ -1,6 +1,6 @@
 ---
-title: "WSO2 API Platform glossary"
-description: "Definitions of WSO2 API Platform terms, including AI Gateway, AI Workspace, LLM Proxy, MCP Proxy, guardrails, policies, and data planes."
+title: "Choreo API Management glossary"
+description: "Definitions of Choreo API Management terms, including AI Gateway, AI Workspace, LLM Proxy, MCP Proxy, guardrails, policies, and data planes."
 canonical_url: https://wso2.com/api-platform/docs/glossary/
 md_url: https://wso2.com/api-platform/docs/glossary.md
 tags:
@@ -18,7 +18,7 @@ content_type: "reference"
 
 # Glossary
 
-This glossary defines terms specific to WSO2 API Platform.
+This glossary defines terms specific to Choreo API Management.
 
 ## A
 
@@ -54,7 +54,7 @@ For more information, see the [API Gateway overview](api-gateway/1.2.0/overview.
 
 ### API Platform Cloud
 
-API Platform Cloud delivers WSO2 API Platform as a WSO2-managed software as a service (SaaS) offering. WSO2 runs the control plane. Your gateways run on WSO2-managed infrastructure or, in a [hybrid deployment](#hybrid-deployment), in your own infrastructure.
+API Platform Cloud delivers Choreo API Management as a WSO2-managed software as a service (SaaS) offering. WSO2 runs the control plane. Your gateways run on WSO2-managed infrastructure or, in a [hybrid deployment](#hybrid-deployment), in your own infrastructure.
 
 For more information, see the [API Platform Cloud overview](cloud/introduction/what-is-bijira.md) and the [deployment options comparison](index.md#how-do-the-three-options-compare).
 
@@ -258,7 +258,7 @@ For more information, see the [Policy Hub overview](policy-hub/overview.md).
 
 ### Policy Hub
 
-The Policy Hub collects the curated gateway policies and guardrails for WSO2 API Platform. Each policy has open source code and its own version track.
+The Policy Hub collects the curated gateway policies and guardrails for Choreo API Management. Each policy has open source code and its own version track.
 
 For more information, see the [Policy Hub overview](policy-hub/overview.md).
 

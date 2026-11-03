@@ -1,6 +1,6 @@
 ---
 title: "Import Third-Party API Contract"
-description: "Create an API proxy for a third-party API not in the WSO2 API Platform Marketplace by importing its API contract."
+description: "Create an API proxy for a third-party API not in the Choreo API Management Marketplace by importing its API contract."
 canonical_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/import-api-contract/
 md_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/import-api-contract.md
 tags:

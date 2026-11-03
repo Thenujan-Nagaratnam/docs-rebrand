@@ -29,7 +29,7 @@ In this guide, you will walk through a scenario where a developer new to a team 
 
 ## Prerequisites
 
-- A WSO2 API Platform account. [Sign up for free](https://wso2.com/api-platform/).
+- A Choreo API Management account. [Sign up for free](https://wso2.com/api-platform/).
 - `curl` or Postman for testing.
 
 ## Architecture

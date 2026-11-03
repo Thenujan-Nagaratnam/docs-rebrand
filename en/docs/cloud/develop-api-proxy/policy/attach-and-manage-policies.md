@@ -1,6 +1,6 @@
 ---
 title: "Attach and Manage Policies"
-description: "Attach, rearrange, and refresh mediation policies on API proxies in WSO2 API Platform, and implement custom policies as Ballerina projects."
+description: "Attach, rearrange, and refresh mediation policies on API proxies in Choreo API Management, and implement custom policies as Ballerina projects."
 canonical_url: https://wso2.com/api-platform/docs/cloud/develop-api-proxy/policy/attach-and-manage-policies/
 md_url: https://wso2.com/api-platform/docs/cloud/develop-api-proxy/policy/attach-and-manage-policies.md
 tags:

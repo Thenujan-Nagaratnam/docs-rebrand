@@ -1,6 +1,6 @@
 ---
 title: "Azure guides"
-description: "Use WSO2 API Platform to govern Azure OpenAI and Azure AI Foundry traffic, moderate content with Azure AI Content Safety, and secure APIs with Entra ID."
+description: "Use Choreo API Management to govern Azure OpenAI and Azure AI Foundry traffic, moderate content with Azure AI Content Safety, and secure APIs with Entra ID."
 canonical_url: https://wso2.com/api-platform/docs/guides/service-providers/azure/
 md_url: https://wso2.com/api-platform/docs/guides/service-providers/azure.md
 tags:
@@ -16,7 +16,7 @@ content_type: "reference"
 
 # Govern Azure AI services and secure APIs with Entra ID
 
-WSO2 API Platform works alongside the Microsoft Azure services you already use. Govern Azure OpenAI and Azure AI Foundry traffic, moderate content with Azure AI Content Safety, secure APIs with Microsoft Entra ID, and send gateway telemetry to Azure Monitor.
+Choreo API Management works alongside the Microsoft Azure services you already use. Govern Azure OpenAI and Azure AI Foundry traffic, moderate content with Azure AI Content Safety, secure APIs with Microsoft Entra ID, and send gateway telemetry to Azure Monitor.
 
 ## AI Gateway with Azure OpenAI and Azure AI Foundry
 
@@ -209,7 +209,7 @@ Point the collector at Azure Monitor.
 
 ## Architecture and responsibility model
 
-WSO2 API Platform and Azure split the work like this:
+Choreo API Management and Azure split the work like this:
 
 | Scenario | WSO2 role | Azure role | Runtime traffic |
 | --- | --- | --- | --- |

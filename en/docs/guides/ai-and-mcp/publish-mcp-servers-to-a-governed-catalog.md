@@ -30,7 +30,7 @@ This guide shows you how to publish existing MCP servers into a governed, discov
 
 ## Prerequisites
 
-- A WSO2 API Platform account with access to AI Workspace and API Portal and MCP Hub
+- A Choreo API Management account with access to AI Workspace and API Portal and MCP Hub
 - Docker with the Compose plugin, `curl`, and `unzip`, to run the gateway runtime
 
 ## Architecture

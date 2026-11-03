@@ -1,6 +1,6 @@
 ---
 title: "Regex Guardrail for AI APIs"
-description: "Configure a regex-based guardrail on AI API proxies in WSO2 API Platform to validate or block payload content using configurable patterns."
+description: "Configure a regex-based guardrail on AI API proxies in Choreo API Management to validate or block payload content using configurable patterns."
 canonical_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/guardrails/basic-guardrails/regex-guardrail/
 md_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/guardrails/basic-guardrails/regex-guardrail.md
 tags:

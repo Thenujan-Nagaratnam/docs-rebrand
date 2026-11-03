@@ -1,6 +1,6 @@
 ---
 title: "WebSocket API Proxy Limitations and Quotas"
-description: "Reference for WebSocket API proxy limits in WSO2 API Platform: maximum connections, maximum connection duration, and idle timeout."
+description: "Reference for WebSocket API proxy limits in Choreo API Management: maximum connections, maximum connection duration, and idle timeout."
 canonical_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/my-apis/websocket/quotas-and-limitations/
 md_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/my-apis/websocket/quotas-and-limitations.md
 tags:

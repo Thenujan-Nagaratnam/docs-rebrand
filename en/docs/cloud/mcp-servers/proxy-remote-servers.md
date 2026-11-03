@@ -1,6 +1,6 @@
 ---
 title: "Proxy Remote MCP Servers"
-description: "Secure and manage an existing remote MCP server by proxying it through WSO2 API Platform with rate limiting and tool management."
+description: "Secure and manage an existing remote MCP server by proxying it through Choreo API Management with rate limiting and tool management."
 canonical_url: https://wso2.com/api-platform/docs/cloud/mcp-servers/proxy-remote-servers/
 md_url: https://wso2.com/api-platform/docs/cloud/mcp-servers/proxy-remote-servers.md
 tags:

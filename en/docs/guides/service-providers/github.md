@@ -1,6 +1,6 @@
 ---
 title: "GitHub guides"
-description: "Use WSO2 API Platform to route GitHub Copilot through AI Gateway, create API proxies from GitHub repositories, and design APIs with Copilot in VS Code."
+description: "Use Choreo API Management to route GitHub Copilot through AI Gateway, create API proxies from GitHub repositories, and design APIs with Copilot in VS Code."
 canonical_url: https://wso2.com/api-platform/docs/guides/service-providers/github/
 md_url: https://wso2.com/api-platform/docs/guides/service-providers/github.md
 tags:
@@ -16,7 +16,7 @@ content_type: "reference"
 
 # Govern GitHub Copilot and build APIs from GitHub
 
-WSO2 API Platform works alongside the GitHub tools you already use. Route GitHub Copilot through AI Gateway, build API proxies from GitHub repositories, and design governed APIs with Copilot in VS Code.
+Choreo API Management works alongside the GitHub tools you already use. Route GitHub Copilot through AI Gateway, build API proxies from GitHub repositories, and design governed APIs with Copilot in VS Code.
 
 ## End-to-end guides
 
@@ -105,7 +105,7 @@ Draft a specification with Copilot, then review and fix governance findings.
 
 ## Architecture and responsibility model
 
-WSO2 API Platform and GitHub split the work like this:
+Choreo API Management and GitHub split the work like this:
 
 | Scenario | WSO2 role | GitHub role | Runtime traffic |
 | --- | --- | --- | --- |

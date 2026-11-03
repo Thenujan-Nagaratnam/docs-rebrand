@@ -1,6 +1,6 @@
 ---
 title: "AI Guardrails Overview"
-description: "Overview of basic, advanced, and third-party AI guardrails available in WSO2 API Platform to secure and govern AI API proxies."
+description: "Overview of basic, advanced, and third-party AI guardrails available in Choreo API Management to secure and govern AI API proxies."
 canonical_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/guardrails/
 md_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/guardrails.md
 tags:

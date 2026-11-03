@@ -1,6 +1,6 @@
 ---
 title: "Sentence Count Guardrail for AI APIs"
-description: "Configure a sentence-count guardrail on AI API proxies in WSO2 API Platform to enforce minimum and maximum sentence limits on content."
+description: "Configure a sentence-count guardrail on AI API proxies in Choreo API Management to enforce minimum and maximum sentence limits on content."
 canonical_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/guardrails/basic-guardrails/sentence-count-guardrail/
 md_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/guardrails/basic-guardrails/sentence-count-guardrail.md
 tags:

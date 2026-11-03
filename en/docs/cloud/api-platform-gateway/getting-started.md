@@ -132,7 +132,7 @@ In this guide, you will specify a URL to an OpenAPI definition of a sample API t
 1. Navigate to **projects**.
 
 
-    ![WSO2 API Platform header showing Organization dropdown with jamesdoe selected and Select Project button](../../assets/img/api-platform-gateway/gateway/navigate-project.png)
+    ![Choreo API Management header showing Organization dropdown with jamesdoe selected and Select Project button](../../assets/img/api-platform-gateway/gateway/navigate-project.png)
 
 
 2. To create a new project for your APIs, click **+ Create Project** and follow the setup steps. Otherwise, select **Default** to continue with the default project.

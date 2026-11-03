@@ -1,6 +1,6 @@
 ---
 title: "Create REST API Proxy with GenAI"
-description: "Create a REST API proxy using GenAI prompts in WSO2 API Platform, then configure, deploy, test, and publish it to the Developer Portal."
+description: "Create a REST API proxy using GenAI prompts in Choreo API Management, then configure, deploy, test, and publish it to the Developer Portal."
 canonical_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/my-apis/http/create-with-genai/
 md_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/my-apis/http/create-with-genai.md
 tags:

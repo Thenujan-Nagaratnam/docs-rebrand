@@ -1,5 +1,5 @@
 ---
-title: "Get Started with WSO2 API Platform"
+title: "Get Started with Choreo API Management"
 description: "Find the quick start guide for your goal: manage APIs, run a standalone gateway, govern AI services, publish a portal, analyze traffic, or monetize APIs."
 canonical_url: https://wso2.com/api-platform/docs/get-started/
 md_url: https://wso2.com/api-platform/docs/get-started.md

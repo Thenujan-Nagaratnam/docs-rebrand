@@ -1,6 +1,6 @@
 ---
 title: "URL Guardrail for AI APIs"
-description: "Configure a URL guardrail on AI API proxies in WSO2 API Platform to validate embedded URLs via DNS lookup or connection checks."
+description: "Configure a URL guardrail on AI API proxies in Choreo API Management to validate embedded URLs via DNS lookup or connection checks."
 canonical_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/guardrails/basic-guardrails/url-guardrail/
 md_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/guardrails/basic-guardrails/url-guardrail.md
 tags:

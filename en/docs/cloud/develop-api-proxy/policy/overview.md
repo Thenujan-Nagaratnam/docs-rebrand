@@ -1,6 +1,6 @@
 ---
 title: "Design and Customize API Proxies"
-description: "Customize an API proxy in WSO2 API Platform's interactive UI: add or remove resources, map resources, and manage policies."
+description: "Customize an API proxy in Choreo API Management's interactive UI: add or remove resources, map resources, and manage policies."
 canonical_url: https://wso2.com/api-platform/docs/cloud/develop-api-proxy/policy/overview/
 md_url: https://wso2.com/api-platform/docs/cloud/develop-api-proxy/policy/overview.md
 tags:

@@ -20,7 +20,7 @@ content_type: "how-to"
 
 GitHub Copilot uses GitHub-hosted models by default. Its bring your own key (BYOK) option lets you point GitHub Copilot at a model provider of your choice instead.
 
-This guide shows you how to use BYOK to route GitHub Copilot requests through the Choreo AI Gateway to OpenAI. When developers connect GitHub Copilot to OpenAI directly, each developer needs the OpenAI API key, and there is no central place to control or track how GitHub Copilot is used. By the end, you'll have GitHub Copilot sending requests to an App LLM Proxy on the Choreo AI Gateway, where each request is authenticated with a WSO2 API Platform API key, governed by the policies you attach, and recorded in Insights.
+This guide shows you how to use BYOK to route GitHub Copilot requests through the Choreo AI Gateway to OpenAI. When developers connect GitHub Copilot to OpenAI directly, each developer needs the OpenAI API key, and there is no central place to control or track how GitHub Copilot is used. By the end, you'll have GitHub Copilot sending requests to an App LLM Proxy on the Choreo AI Gateway, where each request is authenticated with a Choreo API Management API key, governed by the policies you attach, and recorded in Insights.
 
 The guide covers two GitHub Copilot clients.
 
@@ -29,7 +29,7 @@ The guide covers two GitHub Copilot clients.
 
 ## Learning objectives
 
-- Route GitHub Copilot requests to OpenAI through an App LLM Proxy, so developers use a WSO2 API Platform API key and never handle the OpenAI API key
+- Route GitHub Copilot requests to OpenAI through an App LLM Proxy, so developers use a Choreo API Management API key and never handle the OpenAI API key
 - Configure GitHub Copilot CLI and GitHub Copilot in VS Code to send requests to a custom endpoint using BYOK
 - Set up SSL certificate trust so GitHub Copilot can connect to an AI Gateway that uses a self-signed certificate
 - Control GitHub Copilot usage by attaching guardrail, rate limit, and prompt decorator policies to the App LLM Proxy
@@ -56,7 +56,7 @@ The following diagram shows how a GitHub Copilot request travels through the Cho
 
 [![GitHub Copilot CLI and VS Code sending requests through the App LLM Proxy and OpenAI LLM provider on the Choreo AI Gateway to OpenAI](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/github-copilot/request-flow.svg)](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/github-copilot/request-flow.svg)
 
-1. **GitHub Copilot to the App LLM Proxy.** GitHub Copilot CLI or GitHub Copilot in VS Code sends the request to the App LLM Proxy, with the WSO2 API Platform API key in the `X-API-Key` header.
+1. **GitHub Copilot to the App LLM Proxy.** GitHub Copilot CLI or GitHub Copilot in VS Code sends the request to the App LLM Proxy, with the Choreo API Management API key in the `X-API-Key` header.
 2. **Policy enforcement.** The App LLM Proxy checks the API key, applies the policies attached to the proxy, such as guardrails, rate limits, and prompt decorators, and publishes analytics.
 3. **Forwarding to OpenAI.** The OpenAI LLM provider adds the OpenAI API key and forwards the request to OpenAI.
 4. **Response.** OpenAI streams the response back through the Choreo AI Gateway to GitHub Copilot.
@@ -64,7 +64,7 @@ The following diagram shows how a GitHub Copilot request travels through the Cho
 This setup provides the following benefits.
 
 - Developers never hold the OpenAI API key. The key is stored only in the OpenAI LLM provider.
-- Each developer or team can use a separate WSO2 API Platform API key, which you can revoke without affecting others.
+- Each developer or team can use a separate Choreo API Management API key, which you can revoke without affecting others.
 - You can add or change policies at the Choreo AI Gateway without changing GitHub Copilot settings.
 
 ---
@@ -73,7 +73,7 @@ This setup provides the following benefits.
 
 Before you begin, make sure you have the following.
 
-- A WSO2 API Platform account. [Sign up for free](https://console.bijira.dev/).
+- A Choreo API Management account. [Sign up for free](https://console.bijira.dev/).
 - AI Workspace access with an Admin role.
 - An [OpenAI API key](https://platform.openai.com/api-keys)
 - One of the following GitHub Copilot clients:
@@ -90,7 +90,7 @@ Before you begin, make sure you have the following.
 !!! note
     If an AI Gateway is already created and active, continue to Step 2.
 
-1. Log in to the **WSO2 API Platform Console**.
+1. Log in to the **Choreo API Management Console**.
 
 2. Create an organization, or select an existing organization from the header at the top of the page.
 
@@ -142,7 +142,7 @@ The OpenAI LLM provider is now deployed to the selected AI Gateway, as shown in 
 
 ## Step 3: Create and deploy an App LLM Proxy
 
-The App LLM Proxy is the endpoint that GitHub Copilot invokes through WSO2 API Platform.
+The App LLM Proxy is the endpoint that GitHub Copilot invokes through Choreo API Management.
 
 1. Click **Back to Service Provider** to return to the OpenAI provider overview page.
 
@@ -174,7 +174,7 @@ The App LLM Proxy is now deployed to the selected AI Gateway.
 
 ### Generate an API key for GitHub Copilot
 
-GitHub Copilot needs an API key from WSO2 API Platform to invoke the deployed App LLM Proxy.
+GitHub Copilot needs an API key from Choreo API Management to invoke the deployed App LLM Proxy.
 
 1. Click **Back to App LLM Proxy**.
 
@@ -264,7 +264,7 @@ export COPILOT_MODEL="gpt-4.1"
 Replace the placeholders as follows.
 
 - `<INVOKE URL>` with the Invoke URL copied from the App LLM Proxy overview page
-- `<API PLATFORM API KEY>` with the API key generated from WSO2 API Platform for the App LLM Proxy
+- `<API PLATFORM API KEY>` with the API key generated from Choreo API Management for the App LLM Proxy
 
 !!! note
     `COPILOT_MODEL` must be a model that the LLM provider behind the App LLM Proxy supports, such as `gpt-4.1` for OpenAI. GitHub Copilot CLI also requires the model to support tool calling and streaming. For more information, see [GitHub Copilot CLI's official documentation](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/use-byok-models).
@@ -280,7 +280,7 @@ After setting the required environment variables, run GitHub Copilot CLI.
 copilot
 ```
 
-GitHub Copilot CLI sends requests through WSO2 API Platform instead of directly calling OpenAI.
+GitHub Copilot CLI sends requests through Choreo API Management instead of directly calling OpenAI.
 
 ### Option 2: GitHub Copilot in VS Code
 
@@ -298,7 +298,7 @@ Copilot Chat in VS Code connects to the App LLM Proxy as a custom endpoint model
 
 4. Provide a group name for the models. For example, `Choreo AI Gateway`.
 
-5. Provide a display name, and enter the API key generated from WSO2 API Platform for the App LLM Proxy.
+5. Provide a display name, and enter the API key generated from Choreo API Management for the App LLM Proxy.
 
 6. Select **Chat Completions** as the API type.
 
@@ -321,7 +321,7 @@ Copilot Chat in VS Code connects to the App LLM Proxy as a custom endpoint model
     }
     ```
 
-    Replace `<INVOKE URL>` with the Invoke URL copied from the App LLM Proxy overview page. The `requestHeaders` field sends the WSO2 API Platform API key using the `X-API-Key` custom header.
+    Replace `<INVOKE URL>` with the Invoke URL copied from the App LLM Proxy overview page. The `requestHeaders` field sends the Choreo API Management API key using the `X-API-Key` custom header.
 
 8. Save the file.
 
@@ -333,7 +333,7 @@ Copilot Chat in VS Code connects to the App LLM Proxy as a custom endpoint model
 
 3. Send a prompt.
 
-Copilot Chat sends requests through WSO2 API Platform instead of directly calling OpenAI.
+Copilot Chat sends requests through Choreo API Management instead of directly calling OpenAI.
 
 !!! note
     The Choreo AI Gateway governs the GitHub Copilot requests that use the model you configure in this guide. Other GitHub Copilot features continue to use GitHub's services. The bring your own key (BYOK) options in GitHub Copilot are controlled by GitHub and might change. For the latest information, see the [GitHub Copilot CLI documentation](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/use-byok-models) and the [VS Code language models documentation](https://code.visualstudio.com/docs/agent-customization/language-models).

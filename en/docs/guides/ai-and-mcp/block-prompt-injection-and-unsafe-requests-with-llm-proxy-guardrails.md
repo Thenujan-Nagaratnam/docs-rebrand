@@ -47,7 +47,7 @@ The gateway runs the guardrails attached to a proxy in the order you add them. A
 
 ## Prerequisites
 
-- A WSO2 API Platform account. [Sign up for free](https://console.bijira.dev).
+- A Choreo API Management account. [Sign up for free](https://console.bijira.dev).
 - Docker and Docker Compose, to run the self-hosted AI gateway.
 - A Mistral API key. You use it both to register Mistral as the LLM provider and to configure the embedding provider the semantic prompt guard depends on. Any provider AI Workspace supports (OpenAI, Azure OpenAI, and others) works the same way; this guide uses Mistral throughout.
 - `curl` for testing.
@@ -80,7 +80,7 @@ Mistral API
 
 ## Step 1: Create an organization and project
 
-Go to the [WSO2 API Platform console](https://console.bijira.dev) and sign in. If this is your first time, you're prompted to create an organization first. Full walkthrough: [Quick start guide](../../cloud/introduction/quick-start-guide.md).
+Go to the [Choreo API Management console](https://console.bijira.dev) and sign in. If this is your first time, you're prompted to create an organization first. Full walkthrough: [Quick start guide](../../cloud/introduction/quick-start-guide.md).
 
 Then create a project with these details:
 

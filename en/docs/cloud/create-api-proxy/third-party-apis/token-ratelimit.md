@@ -1,6 +1,6 @@
 ---
 title: "Token-Based Rate Limiting for AI APIs"
-description: "Configure token-based rate limiting on AI API proxies in WSO2 API Platform to control usage and cost per prompt, completion, and total tokens."
+description: "Configure token-based rate limiting on AI API proxies in Choreo API Management to control usage and cost per prompt, completion, and total tokens."
 canonical_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/token-ratelimit/
 md_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/token-ratelimit.md
 tags:

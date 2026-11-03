@@ -1,6 +1,6 @@
 ---
 title: "Create API Proxy for Azure OpenAI"
-description: "Create and deploy an API proxy for the Azure OpenAI provider in WSO2 API Platform, configure backend authentication, and publish it."
+description: "Create and deploy an API proxy for the Azure OpenAI provider in Choreo API Management, configure backend authentication, and publish it."
 canonical_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/azure-ai/
 md_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/azure-ai.md
 tags:

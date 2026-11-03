@@ -16,7 +16,7 @@ content_type: "how-to"
 
 # Configuring Claude Code with AI Gateway using a Claude subscription
 
-This guide explains how to route Claude Code requests through WSO2 API Platform when your organization pays for Claude through a Claude Team or Claude Enterprise subscription rather than through Anthropic API keys.
+This guide explains how to route Claude Code requests through Choreo API Management when your organization pays for Claude through a Claude Team or Claude Enterprise subscription rather than through Anthropic API keys.
 
 In this setup, Claude Code keeps its standard subscription login. The AI Gateway adds an independent layer of enterprise authentication on a custom header, and then applies governance policies before the request reaches Anthropic. Every request therefore carries two credentials:
 
@@ -27,7 +27,7 @@ An LLM Provider defines the upstream large language model (LLM) service, which i
 
 ## Choose the setup that matches your billing model
 
-WSO2 API Platform supports two deployment patterns for Claude Code. Pick the one that matches how your organization pays for Claude.
+Choreo API Management supports two deployment patterns for Claude Code. Pick the one that matches how your organization pays for Claude.
 
 The following table compares the two patterns:
 
@@ -59,8 +59,8 @@ By default, the [JWT Auth](https://wso2.com/api-platform/policy-hub/policies/jwt
 Before you begin, make sure you have:
 
 - A Claude Team or Claude Enterprise subscription that your developers can sign in to
-- A WSO2 API Platform admin account
-- An organization created in WSO2 API Platform
+- A Choreo API Management admin account
+- An organization created in Choreo API Management
 - An OAuth 2.0 identity provider that publishes a JSON Web Key Set (JWKS) endpoint, such as Asgardeo, Microsoft Entra ID, Okta, Keycloak, or Auth0. You need this only for JWT authentication.
 - [Claude Code](https://code.claude.com/docs/en/overview) installed
 
@@ -281,7 +281,7 @@ After setting the required environment variables, run Claude Code:
 claude
 ```
 
-Claude Code sends requests through WSO2 API Platform instead of directly calling Anthropic, and the request draws on the organization's Claude subscription.
+Claude Code sends requests through Choreo API Management instead of directly calling Anthropic, and the request draws on the organization's Claude subscription.
 
 ## Use case examples
 

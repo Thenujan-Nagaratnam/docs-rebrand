@@ -1,6 +1,6 @@
 ---
 title: "Test WebSocket Endpoints via the WebSocket Console"
-description: "Test WebSocket API proxy endpoints in WSO2 API Platform using the built-in WebSocket Console with auto-generated test keys."
+description: "Test WebSocket API proxy endpoints in Choreo API Management using the built-in WebSocket Console with auto-generated test keys."
 canonical_url: https://wso2.com/api-platform/docs/cloud/test-api-proxy/ws-test-console/
 md_url: https://wso2.com/api-platform/docs/cloud/test-api-proxy/ws-test-console.md
 tags:

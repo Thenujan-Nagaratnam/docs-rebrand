@@ -22,7 +22,7 @@ For more information on the API Portal & MCP Hub, see the [overview](overview.md
 
 ## Downloads
 
-Download the standalone distribution from the WSO2 API Platform release page:
+Download the standalone distribution from the Choreo API Management release page:
 
 ```bash
 curl -sLO https://github.com/wso2/api-platform/releases/download/api-portal%2Fv1.0.0/wso2apip-api-portal-1.0.0.zip && \

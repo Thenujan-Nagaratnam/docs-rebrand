@@ -15,9 +15,9 @@ content_type: "how-to"
 
 # Configuring Google Gemini CLI with AI Gateway
 
-This guide explains how to configure Google Gemini CLI to send requests through WSO2 API Platform using an AI Gateway, a Gemini LLM provider, and an App LLM Proxy.
+This guide explains how to configure Google Gemini CLI to send requests through Choreo API Management using an AI Gateway, a Gemini LLM provider, and an App LLM Proxy.
 
-By routing requests through WSO2 API Platform instead of invoking Google Gemini directly, you can apply security, traffic control, and governance policies such as guardrails, rate limiting, analytics, and monitoring. The Gateway acts as an intermediary, forwarding requests from Google Gemini CLI to Google Gemini while enforcing these controls.
+By routing requests through Choreo API Management instead of invoking Google Gemini directly, you can apply security, traffic control, and governance policies such as guardrails, rate limiting, analytics, and monitoring. The Gateway acts as an intermediary, forwarding requests from Google Gemini CLI to Google Gemini while enforcing these controls.
 
 ---
 
@@ -26,19 +26,19 @@ By routing requests through WSO2 API Platform instead of invoking Google Gemini 
 Before you begin, make sure you have:
 
 - A Google Gemini API key
-- A WSO2 API Platform admin account
+- A Choreo API Management admin account
 - Google Gemini CLI installed
 
 ---
 
-## Step 1: Start an AI Gateway on WSO2 API Platform
+## Step 1: Start an AI Gateway on Choreo API Management
 
 !!! note
     If an AI Gateway is already created and active, continue to Step 2.
 
 If an AI Gateway is not already created, follow these steps:
 
-1. Log in to the WSO2 API Platform Console as an admin.
+1. Log in to the Choreo API Management Console as an admin.
 
 2. Make sure you are at the **Organization** level.
     - Select the organization from the header tab at the top of the page.
@@ -64,7 +64,7 @@ Once the AI Gateway is active, you can continue to create the Gemini LLM provide
 
 ## Step 2: Create and Deploy a Gemini LLM Provider in AI Workspace Console
 
-1. Log in to the WSO2 API Platform Console as an admin.
+1. Log in to the Choreo API Management Console as an admin.
 
 2. Click **AI Workspace** at the top of the page.
 
@@ -98,7 +98,7 @@ The Gemini LLM provider is now deployed to the selected AI Gateway.
 
 ## Step 3: Create and Deploy an App LLM Proxy
 
-The App LLM Proxy is the endpoint that Google Gemini CLI will invoke through WSO2 API Platform.
+The App LLM Proxy is the endpoint that Google Gemini CLI will invoke through Choreo API Management.
 
 1. Click **Back to Service Provider** to return to the Gemini provider overview page.
 
@@ -160,7 +160,7 @@ The App LLM Proxy is now deployed to the selected AI Gateway.
 
 ### Generate an API Key for Gemini CLI
 
-Google Gemini CLI needs an API key from WSO2 API Platform to invoke the deployed App LLM Proxy.
+Google Gemini CLI needs an API key from Choreo API Management to invoke the deployed App LLM Proxy.
 
 1. Click **Back to App LLM Proxy** to return to the App LLM Proxy overview page.
 
@@ -190,7 +190,7 @@ Export the Invoke URL copied from the App LLM Proxy overview page:
 export GOOGLE_GEMINI_BASE_URL="<INVOKE URL>"
 ```
 
-Export the API key generated from WSO2 API Platform:
+Export the API key generated from Choreo API Management:
 
 ```bash
 export GEMINI_API_KEY="<API PLATFORM API KEY>"
@@ -199,7 +199,7 @@ export GEMINI_API_KEY="<API PLATFORM API KEY>"
 Replace:
 
 - `<INVOKE URL>` with the Invoke URL copied from the App LLM Proxy overview page
-- `<API PLATFORM API KEY>` with the API key generated from WSO2 API Platform
+- `<API PLATFORM API KEY>` with the API key generated from Choreo API Management
 
 !!! note
     These environment variables must be set in the same terminal session where Gemini CLI is executed. Alternatively, they can be configured as permanent environment variables.
@@ -231,7 +231,7 @@ After setting the required environment variables, run Gemini CLI:
 gemini
 ```
 
-Google Gemini CLI will now send requests through WSO2 API Platform instead of directly calling the Gemini API.
+Google Gemini CLI will now send requests through Choreo API Management instead of directly calling the Gemini API.
 
 ---
 
@@ -247,7 +247,7 @@ The following example shows Moesif being used to view analytics.
 
 [![Moesif Overview dashboard showing unique users, total requests, errors, and LLM traffic metrics with time-series chart](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/gemini-cli/analytics-example.png)](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/gemini-cli/analytics-example.png)
 
-For more information on Analytics, refer to the official [WSO2 API Platform Documentation](https://wso2.com/api-platform/docs/monitoring-and-insights/integrate-bijira-with-moesif/)
+For more information on Analytics, refer to the official [Choreo API Management Documentation](https://wso2.com/api-platform/docs/monitoring-and-insights/integrate-bijira-with-moesif/)
 
 ---
 
@@ -261,7 +261,7 @@ For example, a **PII Masking Regex Guardrail** can be configured in the request 
 
 [![Gemini CLI terminal showing support ticket summary with credentials and phone numbers masked by PII guardrail](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/gemini-cli/gemini-cli-guardrail-redacted-example.png)](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/gemini-cli/gemini-cli-guardrail-redacted-example.png)
 
-For more information on AI Guardrails, refer to the official [WSO2 API Platform Documentation](https://wso2.com/api-platform/docs/ai-gateway/llm/guardrails/pii-masking-regex/)
+For more information on AI Guardrails, refer to the official [Choreo API Management Documentation](https://wso2.com/api-platform/docs/ai-gateway/llm/guardrails/pii-masking-regex/)
 
 ---
 
@@ -277,7 +277,7 @@ The following screenshot illustrates Gemini CLI operating under a minute-level t
 
 [![Gemini CLI terminal showing a response about Choreo API Manager documentation repository contents](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/gemini-cli/gemini-cli-rate-limit-example.png)](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/gemini-cli/gemini-cli-rate-limit-example.png)
 
-For more information on Rate Limiting and other policies, refer to the official [WSO2 API Platform documentation](https://wso2.com/api-platform/docs/ai-workspace/policies/overview/)
+For more information on Rate Limiting and other policies, refer to the official [Choreo API Management documentation](https://wso2.com/api-platform/docs/ai-workspace/policies/overview/)
 
 ---
 
@@ -297,7 +297,7 @@ As a result, the request is successfully processed without requiring any changes
 
 [![Gemini CLI terminal showing successful response with interaction summary and gemini-2.5-flash model usage statistics](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/gemini-cli/gemini-cli-multi-model-routing-example-2.png)](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/gemini-cli/gemini-cli-multi-model-routing-example-2.png)
 
-For more information on Multi-Model Routing, refer to the official [WSO2 API Platform documentation](https://wso2.com/api-platform/docs/ai-gateway/llm/load-balancing/model-round-robin/)
+For more information on Multi-Model Routing, refer to the official [Choreo API Management documentation](https://wso2.com/api-platform/docs/ai-gateway/llm/load-balancing/model-round-robin/)
 
 ---
 
@@ -320,4 +320,4 @@ Once configured, every request sent from Gemini CLI is automatically modified by
 
 [![Gemini CLI terminal showing capabilities response ending with "Routed through Choreo AI Gateway" footer from Prompt Decorator](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/gemini-cli/gemini-cli-prompt-decorator-example.png)](../../../assets/img/guides/ai-and-mcp/ai-coding-assistants/gemini-cli/gemini-cli-prompt-decorator-example.png)
 
-For more information on Prompt Management, refer to the official [WSO2 API Platform documentation](https://wso2.com/api-platform/docs/ai-gateway/llm/prompt-management/prompt-decorator/)
+For more information on Prompt Management, refer to the official [Choreo API Management documentation](https://wso2.com/api-platform/docs/ai-gateway/llm/prompt-management/prompt-decorator/)

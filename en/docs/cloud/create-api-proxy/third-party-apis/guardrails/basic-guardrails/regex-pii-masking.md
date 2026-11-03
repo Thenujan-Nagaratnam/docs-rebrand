@@ -1,6 +1,6 @@
 ---
 title: "Regex PII Masking for AI APIs"
-description: "Configure a regex-based PII masking guardrail on AI API proxies in WSO2 API Platform to detect and mask sensitive data using custom patterns."
+description: "Configure a regex-based PII masking guardrail on AI API proxies in Choreo API Management to detect and mask sensitive data using custom patterns."
 canonical_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/guardrails/basic-guardrails/regex-pii-masking/
 md_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/guardrails/basic-guardrails/regex-pii-masking.md
 tags:

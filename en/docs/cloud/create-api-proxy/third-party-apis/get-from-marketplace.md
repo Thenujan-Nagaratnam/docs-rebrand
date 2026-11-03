@@ -1,6 +1,6 @@
 ---
 title: "Create API Proxy from Marketplace"
-description: "Create and publish an API proxy for a third-party API available in the WSO2 API Platform Marketplace."
+description: "Create and publish an API proxy for a third-party API available in the Choreo API Management Marketplace."
 canonical_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/get-from-marketplace/
 md_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/get-from-marketplace.md
 tags:

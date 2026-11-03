@@ -12,9 +12,9 @@ last_updated: 2026-06-23
 content_type: "reference"
 ---
 
-# WSO2 API Platform CLI (AP)
+# Choreo API Management CLI (AP)
 
-`ap` is a command-line tool for managing and interacting with the WSO2 API Platform.
+`ap` is a command-line tool for managing and interacting with the Choreo API Management.
 
 ## Supported Short Flags
 

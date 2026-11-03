@@ -1,6 +1,6 @@
 ---
 title: "Create GraphQL API Proxy from an Endpoint"
-description: "Create a GraphQL API proxy from an endpoint URL in WSO2 API Platform using schema introspection, then configure, deploy, and test it."
+description: "Create a GraphQL API proxy from an endpoint URL in Choreo API Management using schema introspection, then configure, deploy, and test it."
 canonical_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/my-apis/graphql/start-with-endpoint/
 md_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/my-apis/graphql/start-with-endpoint.md
 tags:

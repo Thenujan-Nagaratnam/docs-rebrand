@@ -1,6 +1,6 @@
 ---
 title: "Create REST API Proxy from GitHub"
-description: "Create and auto-build a REST API proxy from a GitHub repository using a component.yaml file in WSO2 API Platform."
+description: "Create and auto-build a REST API proxy from a GitHub repository using a component.yaml file in Choreo API Management."
 canonical_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/my-apis/http/import-api-from-github/
 md_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/my-apis/http/import-api-from-github.md
 tags:

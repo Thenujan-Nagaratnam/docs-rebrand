@@ -13,7 +13,7 @@ This guide shows you how to put a token quota on an LLM proxy so no single appli
 
 ## Prerequisites
 
-- A WSO2 API Platform account. [Sign up for free](https://console.bijira.dev).
+- A Choreo API Management account. [Sign up for free](https://console.bijira.dev).
 - An OpenAI API key
 - `curl` for testing
 

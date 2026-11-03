@@ -35,7 +35,7 @@ In this guide, you will walk through a scenario where an AI engineer is building
 
 ## Prerequisites
 
-- A WSO2 API Platform account with access to the MCP Hub.
+- A Choreo API Management account with access to the MCP Hub.
 - Claude Desktop installed. Download from [claude.ai/download](https://claude.ai/download).
 
 ---

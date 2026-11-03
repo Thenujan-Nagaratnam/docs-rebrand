@@ -22,7 +22,7 @@ This guide explains how to run the Gateway Operator on Red Hat OpenShift to crea
 The Gateway Operator manages gateways and APIs through Kubernetes resources, and supports two resource models:
 
 - **Kubernetes Gateway API resources:** `GatewayClass`, `Gateway`, and `HTTPRoute`. The operator reconciles the `Gateway` resources whose `gatewayClassName` it manages.
-- **WSO2 API Platform custom resources:** `APIGateway` for gateways, and resources such as `RestApi`, `Mcp`, and `LlmProvider` for the APIs that run on them.
+- **Choreo API Management custom resources:** `APIGateway` for gateways, and resources such as `RestApi`, `Mcp`, and `LlmProvider` for the APIs that run on them.
 
 For either model, the operator installs the gateway Helm chart for each gateway and deploys the APIs to the matching gateways.
 

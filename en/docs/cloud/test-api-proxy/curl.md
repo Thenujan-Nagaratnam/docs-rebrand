@@ -1,6 +1,6 @@
 ---
 title: "Test APIs with cURL"
-description: "Generate a ready-to-use cURL command for an API proxy method in WSO2 API Platform to test it from any cURL client."
+description: "Generate a ready-to-use cURL command for an API proxy method in Choreo API Management to test it from any cURL client."
 canonical_url: https://wso2.com/api-platform/docs/cloud/test-api-proxy/curl/
 md_url: https://wso2.com/api-platform/docs/cloud/test-api-proxy/curl.md
 tags:

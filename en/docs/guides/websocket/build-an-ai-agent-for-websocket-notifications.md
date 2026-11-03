@@ -36,9 +36,9 @@ By the end, you'll have a running agent that autonomously chooses between loggin
 
 ## Key concepts
 
-Before you start, here are the WSO2 API Platform terms this guide adds to the ones from the previous guide.
+Before you start, here are the Choreo API Management terms this guide adds to the ones from the previous guide.
 
-*AI Workspace* is where you create and manage the MCP Proxy and LLM Provider an AI agent calls. You open it from WSO2 API Platform by clicking **AI Workspace** in the header.
+*AI Workspace* is where you create and manage the MCP Proxy and LLM Provider an AI agent calls. You open it from Choreo API Management by clicking **AI Workspace** in the header.
 
 An *AI gateway* is the runtime that executes AI Workspace's MCP Proxies and LLM Providers. You install and start it yourself (Docker, a VM, or Kubernetes), then connect it to AI Workspace with a registration token. Nothing you create in AI Workspace is callable until it's deployed to an active AI gateway.
 
@@ -87,7 +87,7 @@ Before you create the MCP proxy, you need a running server that speaks the Model
 
 ## Step 2: Create the MCP proxy
 
-1. Sign in to [WSO2 API Platform](https://console.bijira.dev/), and click **AI Workspace** in the header. Choose an existing project, or create one.
+1. Sign in to [Choreo API Management](https://console.bijira.dev/), and click **AI Workspace** in the header. Choose an existing project, or create one.
 2. From the project home page, go to **MCP Proxies** from the left navigation bar, click **+ Create MCP Proxy**.
 3. Under **MCP Proxy Endpoint URL**, provide your tool server's URL, ending in `/mcp`:
 

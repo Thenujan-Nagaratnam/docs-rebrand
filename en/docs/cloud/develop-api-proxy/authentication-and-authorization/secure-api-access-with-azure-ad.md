@@ -1,6 +1,6 @@
 ---
 title: "Secure API Access with Azure AD"
-description: "Configure WSO2 API Platform to authenticate API requests through Microsoft Azure AD as an external key manager with scoped access."
+description: "Configure Choreo API Management to authenticate API requests through Microsoft Azure AD as an external key manager with scoped access."
 canonical_url: https://wso2.com/api-platform/docs/cloud/develop-api-proxy/authentication-and-authorization/secure-api-access-with-azure-ad/
 md_url: https://wso2.com/api-platform/docs/cloud/develop-api-proxy/authentication-and-authorization/secure-api-access-with-azure-ad.md
 tags:

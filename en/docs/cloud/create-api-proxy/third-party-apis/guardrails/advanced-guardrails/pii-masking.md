@@ -1,6 +1,6 @@
 ---
 title: "Advanced PII Masking for AI APIs"
-description: "Configure PII masking on AI API proxies in WSO2 API Platform using a Guardrails AI fine-tuned model to detect and mask sensitive data."
+description: "Configure PII masking on AI API proxies in Choreo API Management using a Guardrails AI fine-tuned model to detect and mask sensitive data."
 canonical_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/guardrails/advanced-guardrails/pii-masking/
 md_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/guardrails/advanced-guardrails/pii-masking.md
 tags:

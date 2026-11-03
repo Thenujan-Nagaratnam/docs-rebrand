@@ -1,6 +1,6 @@
 ---
 title: "Secure API Access with Asgardeo"
-description: "Configure WSO2 API Platform to authenticate API requests through Asgardeo as an external key manager, then test the secured API."
+description: "Configure Choreo API Management to authenticate API requests through Asgardeo as an external key manager, then test the secured API."
 canonical_url: https://wso2.com/api-platform/docs/cloud/develop-api-proxy/authentication-and-authorization/secure-api-access-with-asgardeo/
 md_url: https://wso2.com/api-platform/docs/cloud/develop-api-proxy/authentication-and-authorization/secure-api-access-with-asgardeo.md
 tags:

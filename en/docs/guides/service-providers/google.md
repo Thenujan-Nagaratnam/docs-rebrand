@@ -1,6 +1,6 @@
 ---
 title: "Google guides"
-description: "Use WSO2 API Platform to route Google Gemini CLI through AI Gateway, govern Gemini model traffic, and send gateway telemetry to Google Cloud."
+description: "Use Choreo API Management to route Google Gemini CLI through AI Gateway, govern Gemini model traffic, and send gateway telemetry to Google Cloud."
 canonical_url: https://wso2.com/api-platform/docs/guides/service-providers/google/
 md_url: https://wso2.com/api-platform/docs/guides/service-providers/google.md
 tags:
@@ -16,7 +16,7 @@ content_type: "reference"
 
 # Govern Gemini models and Gemini CLI
 
-WSO2 API Platform works alongside the Google products and services you already use. Govern Gemini model traffic, route Gemini CLI through AI Gateway, and send gateway telemetry to Google Cloud.
+Choreo API Management works alongside the Google products and services you already use. Govern Gemini model traffic, route Gemini CLI through AI Gateway, and send gateway telemetry to Google Cloud.
 
 ## End-to-end guides
 
@@ -113,7 +113,7 @@ Point the collector at Cloud Monitoring for metrics and at Cloud Trace for trace
 
 ## Architecture and responsibility model
 
-WSO2 API Platform and Google split the work like this:
+Choreo API Management and Google split the work like this:
 
 | Scenario | WSO2 role | Google role | Runtime traffic |
 | --- | --- | --- | --- |

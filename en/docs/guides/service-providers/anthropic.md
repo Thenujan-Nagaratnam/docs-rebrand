@@ -1,6 +1,6 @@
 ---
 title: "Anthropic guides"
-description: "Use WSO2 API Platform to govern Claude model traffic, route Claude Code through AI Gateway, and connect Claude to governed APIs and MCP servers."
+description: "Use Choreo API Management to govern Claude model traffic, route Claude Code through AI Gateway, and connect Claude to governed APIs and MCP servers."
 canonical_url: https://wso2.com/api-platform/docs/guides/service-providers/anthropic/
 md_url: https://wso2.com/api-platform/docs/guides/service-providers/anthropic.md
 tags:
@@ -17,11 +17,11 @@ content_type: "reference"
 
 # Govern Claude models, Claude Code, and Claude Desktop
 
-WSO2 API Platform works alongside the Anthropic products you already use. Govern traffic to Claude models, route Claude Code through AI Gateway, and give Claude Desktop and Claude Code controlled access to APIs and MCP servers.
+Choreo API Management works alongside the Anthropic products you already use. Govern traffic to Claude models, route Claude Code through AI Gateway, and give Claude Desktop and Claude Code controlled access to APIs and MCP servers.
 
 ## End-to-end guides and tutorials
 
-Step-by-step guides for Claude Code and Claude Desktop. Guides are part of this documentation. Tutorials are published on the WSO2 API Platform Learn Hub and written for the product version they name.
+Step-by-step guides for Claude Code and Claude Desktop. Guides are part of this documentation. Tutorials are published on the Choreo API Management Learn Hub and written for the product version they name.
 
 <div class="vendor-guide-list" markdown="1">
 
@@ -153,7 +153,7 @@ Put an MCP proxy in front of an MCP server, and control which tools Claude can c
 
 ## Architecture and responsibility model
 
-WSO2 API Platform and Anthropic split the work like this:
+Choreo API Management and Anthropic split the work like this:
 
 | Scenario | WSO2 role | Anthropic role | Runtime traffic |
 | --- | --- | --- | --- |

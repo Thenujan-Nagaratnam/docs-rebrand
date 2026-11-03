@@ -1,6 +1,6 @@
 ---
 title: "AWS guides"
-description: "Use WSO2 API Platform to govern AI traffic to Amazon Bedrock, govern APIs on Amazon API Gateway, and integrate with AWS identity and observability."
+description: "Use Choreo API Management to govern AI traffic to Amazon Bedrock, govern APIs on Amazon API Gateway, and integrate with AWS identity and observability."
 canonical_url: https://wso2.com/api-platform/docs/guides/service-providers/aws/
 md_url: https://wso2.com/api-platform/docs/guides/service-providers/aws.md
 tags:
@@ -16,11 +16,11 @@ content_type: "reference"
 
 # Build and govern AI workloads and APIs on AWS
 
-WSO2 API Platform works alongside the AWS services you already use. Govern AI traffic to Amazon Bedrock, bring APIs running on Amazon API Gateway under one control plane, and run gateways on Amazon EKS with AWS identity and observability.
+Choreo API Management works alongside the AWS services you already use. Govern AI traffic to Amazon Bedrock, bring APIs running on Amazon API Gateway under one control plane, and run gateways on Amazon EKS with AWS identity and observability.
 
 ## End-to-end guides and tutorials
 
-Step-by-step guides for AWS. Guides are part of this documentation. Tutorials are published on the WSO2 API Platform Learn Hub and written for the product version they name.
+Step-by-step guides for AWS. Guides are part of this documentation. Tutorials are published on the Choreo API Management Learn Hub and written for the product version they name.
 
 <div class="vendor-guide-list" markdown="1">
 
@@ -142,7 +142,7 @@ Routing, token limits, cost control, and the gateway's other policies work the s
 
 ## Federate with Amazon API Gateway
 
-Manage the APIs you run on Amazon API Gateway from the WSO2 control plane. WSO2 API Platform governs only the API metadata. Consumers continue to call Amazon API Gateway directly.
+Manage the APIs you run on Amazon API Gateway from the WSO2 control plane. Choreo API Management governs only the API metadata. Consumers continue to call Amazon API Gateway directly.
 
 <div class="vendor-cap" markdown="1">
 
@@ -249,7 +249,7 @@ Export gateway logs, metrics, and traces through Fluent Bit, an OpenTelemetry Co
 
 ## Architecture and responsibility model
 
-WSO2 API Platform and AWS split the work like this:
+Choreo API Management and AWS split the work like this:
 
 | Scenario | WSO2 role | AWS role | Runtime traffic |
 | --- | --- | --- | --- |
