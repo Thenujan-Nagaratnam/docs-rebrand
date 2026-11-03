@@ -1,6 +1,6 @@
 ---
 title: "AI APIs Overview"
-description: "Connect AI service providers like OpenAI, Azure OpenAI, Anthropic, Mistral, and AWS Bedrock as API proxies in WSO2 API Platform AI Gateway."
+description: "Connect AI service providers like OpenAI, Azure OpenAI, Anthropic, Mistral, and AWS Bedrock as API proxies in Choreo AI Gateway."
 canonical_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/ai-apis/
 md_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/ai-apis.md
 tags:

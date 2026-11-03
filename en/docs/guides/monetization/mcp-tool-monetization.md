@@ -30,7 +30,7 @@ By the end, you'll have a self-hosted AI gateway fronting an MCP server, MCP too
 
 Before you start, here are the terms this guide uses:
 
-**Self-hosted AI gateway** is the WSO2 API Platform AI Gateway distribution you run in your own environment with Docker Compose. It hosts MCP proxies and enforces authentication, rate limiting, and analytics.
+**Self-hosted AI gateway** is the Choreo AI Gateway distribution you run in your own environment with Docker Compose. It hosts MCP proxies and enforces authentication, rate limiting, and analytics.
 
 **MCP proxy** is the gateway resource that fronts a backend MCP server. It exposes the backend's tools, resources, and prompts to MCP clients under a single governed endpoint.
 

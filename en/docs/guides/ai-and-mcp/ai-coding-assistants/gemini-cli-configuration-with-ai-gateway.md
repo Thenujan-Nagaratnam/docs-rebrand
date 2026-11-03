@@ -206,7 +206,7 @@ Replace:
 
 ### Configure SSL Certificate Trust
 
-When using a local WSO2 API Platform AI Gateway over HTTPS, Gemini CLI must be able to trust the certificate presented by the Gateway.
+When using a local Choreo AI Gateway over HTTPS, Gemini CLI must be able to trust the certificate presented by the Gateway.
 
 !!! note
     If the AI Gateway uses a valid CA-signed certificate, no additional certificate configuration is required.

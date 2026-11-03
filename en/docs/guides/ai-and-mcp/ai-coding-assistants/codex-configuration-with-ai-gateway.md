@@ -215,7 +215,7 @@ Codex CLI can be configured to use a custom OpenAI-compatible provider by updati
 
 ## Step 5: Configure the Gateway Certificate for Codex CLI
 
-When using a local WSO2 API Platform AI Gateway over HTTPS, Codex CLI must be able to trust the certificate presented by the Gateway.
+When using a local Choreo AI Gateway over HTTPS, Codex CLI must be able to trust the certificate presented by the Gateway.
 
 !!! note
     If the AI Gateway uses a valid CA-signed certificate, no additional certificate configuration is required.
