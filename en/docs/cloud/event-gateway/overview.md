@@ -14,14 +14,14 @@ content_type: "overview"
 
 # Event Gateway Overview
 
-The Event Gateway is a self-hosted runtime that performs **Protocol Mediation** — acting as the bridge between web-friendly protocols (WebSocket, WebHook, SSE) and message brokers (Kafka, MQTT, Solace). It enables you to expose event brokers as subscribable APIs while enforcing policies such as authentication, authorization, and rate limiting through the centralized API Platform’s Policy Hub.
+The Event Gateway is a self-hosted runtime that performs **Protocol Mediation** — acting as the bridge between web-friendly protocols (WebSocket, WebHook, SSE) and message brokers (Kafka, MQTT, Solace). It enables you to expose event brokers as subscribable APIs while enforcing policies such as authentication, authorization, and rate limiting through the centralized API Management’s Policy Hub.
 
-!!! note "A self-hosted gateway in API Platform Cloud"
-    You run the Event Gateway in your infrastructure, and it connects to the API Platform Cloud control plane. API Platform Cloud also supports a self-hosted [API Gateway](../api-platform-gateway/architecture.md) and [AI Gateway](../ai-gateway/overview.md).
+!!! note "A self-hosted gateway in API Management Cloud"
+    You run the Event Gateway in your infrastructure, and it connects to the API Management Cloud control plane. API Management Cloud also supports a self-hosted [API Gateway](../api-platform-gateway/architecture.md) and [AI Gateway](../ai-gateway/overview.md).
 
 ## Quick start guide
 
-- [Quick start guide](getting-started.md) - Create an event gateway in the API Platform Console, download and start the gateway, and deploy a WEBSUB API proxy
+- [Quick start guide](getting-started.md) - Create an event gateway in the API Management Console, download and start the gateway, and deploy a WEBSUB API proxy
 
 ## What is Protocol Mediation?
 

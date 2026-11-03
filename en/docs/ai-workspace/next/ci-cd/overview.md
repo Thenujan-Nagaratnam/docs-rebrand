@@ -30,7 +30,7 @@ The high-level flow is:
 
 1. Start the AI Gateway with control-plane deployment synchronization disabled.
 2. Configure the gateway and AI Workspace connections in the `ap` CLI.
-3. Create or update an API Platform project.
+3. Create or update an API Management project.
 4. Commit `metadata.yaml`, `runtime.yaml`, and `definition.yaml` to source control.
 5. Validate the AI Workspace artifact with `ap ai-workspace build`.
 6. Apply the artifact to AI Workspace with `ap ai-workspace apply`.
@@ -47,7 +47,7 @@ deployment_sync_enabled = false
 
 ## Project files
 
-An AI Workspace CI/CD project uses the same project file model as other API Platform CLI workflows.
+An AI Workspace CI/CD project uses the same project file model as other API Management CLI workflows.
 
 | File | Purpose |
 |------|---------|
@@ -95,7 +95,7 @@ AI Workspace validates gateway associations within the organization context of t
 - **Git-based lifecycle**—Review, version, and promote AI Workspace artifacts through pull requests.
 - **Repeatable deployments**—Apply the same project files across environments using pipeline variables.
 - **Reduced drift**—Keep UI-managed artifacts aligned with the project files used by CI/CD.
-- **One model across artifact types**—Use the same build and apply model for every supported API Platform artifact type.
+- **One model across artifact types**—Use the same build and apply model for every supported API Management artifact type.
 
 ## Next steps
 

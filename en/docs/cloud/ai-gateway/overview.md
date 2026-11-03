@@ -16,8 +16,8 @@ content_type: "overview"
 
 The AI Gateway is the standalone runtime plane for routing, securing, and observing AI traffic. It handles Large Language Model (LLM) APIs and Model Context Protocol (MCP) servers, and can run independently or connect to the AI Workspace control plane for centralized management.
 
-!!! note "A self-hosted gateway in API Platform Cloud"
-    In API Platform Cloud, the AI Gateway is a self-hosted gateway. You run it in your infrastructure, and it connects to AI Workspace in the cloud, which manages it as its control plane. It's the same runtime as the standalone [AI Gateway](../../ai-gateway/1.2.0/overview.md). API Platform Cloud also supports a self-hosted [API Gateway](../api-platform-gateway/architecture.md) and [Event Gateway](../event-gateway/overview.md).
+!!! note "A self-hosted gateway in API Management Cloud"
+    In API Management Cloud, the AI Gateway is a self-hosted gateway. You run it in your infrastructure, and it connects to AI Workspace in the cloud, which manages it as its control plane. It's the same runtime as the standalone [AI Gateway](../../ai-gateway/1.2.0/overview.md). API Management Cloud also supports a self-hosted [API Gateway](../api-platform-gateway/architecture.md) and [Event Gateway](../event-gateway/overview.md).
 
 ## Quick start guides
 

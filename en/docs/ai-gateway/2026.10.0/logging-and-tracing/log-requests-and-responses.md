@@ -38,7 +38,7 @@ Prompts and completions carry whatever your users typed, so a log of them is as 
 
 ## Traffic logging policies
 
-This policy is documented in the [Policy Hub](https://wso2.com/api-platform/policy-hub), the versioned reference for every API Platform policy. For policy categories and how policies chain, see the [Policy Hub overview](../../../policy-hub/overview.md).
+This policy is documented in the [Policy Hub](https://wso2.com/api-platform/policy-hub), the versioned reference for every API Management policy. For policy categories and how policies chain, see the [Policy Hub overview](../../../policy-hub/overview.md).
 
 | Policy | What it does |
 |--------|--------------|

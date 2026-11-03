@@ -18,7 +18,7 @@
 
 ## Cloud Platform
 
-- [What is API Platform Cloud?](https://wso2.com/api-platform/docs/cloud/introduction/what-is-bijira.md): Overview of the managed SaaS offering and its core capabilities
+- [What is API Management Cloud?](https://wso2.com/api-platform/docs/cloud/introduction/what-is-bijira.md): Overview of the managed SaaS offering and its core capabilities
 - [API Proxy Quick Start Guide](https://wso2.com/api-platform/docs/cloud/introduction/quick-start-guide.md): Create and invoke your first REST API Proxy on the cloud platform in under 10 minutes
 - [MCP Server Quick Start Guide](https://wso2.com/api-platform/docs/cloud/introduction/quick-start-guide-mcp.md): Create and publish your first MCP server from the cloud console
 - [Organizations](https://wso2.com/api-platform/docs/cloud/bijira-concepts/organization.md): The top-level resource boundary: users, roles, groups, and organization identifiers
@@ -46,7 +46,7 @@
 - [Mistral Provider Setup](https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/mistral.md): Configure a Mistral egress API Proxy
 - [AWS Bedrock Provider Setup](https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/awsbedrock.md): Configure an AWS Bedrock egress API Proxy
 - [Anthropic Provider Setup](https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/claude.md): Configure an Anthropic (Claude) egress API Proxy
-- [Get API from Marketplace](https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/get-from-marketplace.md): Import pre-built third-party API integrations from the API Platform Marketplace
+- [Get API from Marketplace](https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/get-from-marketplace.md): Import pre-built third-party API integrations from the API Management Marketplace
 - [Import Third-Party API Contract](https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/import-api-contract.md): Create a third-party egress proxy from an OpenAPI specification
 - [Guardrails Overview (AI APIs)](https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/guardrails.md): Overview of guardrails for AI API proxies: content filtering, PII masking, and prompt injection protection
 - [Token-Based Rate Limit (AI APIs)](https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/token-ratelimit.md): Limit LLM API usage by token count rather than request count
@@ -71,7 +71,7 @@
 - [API Lifecycle Management](https://wso2.com/api-platform/docs/cloud/develop-api-proxy/lifecycle-management.md): Manage API Proxy lifecycle states: Created, Pre-Released, Published, Deprecated, Retired
 - [Subscription Plans](https://wso2.com/api-platform/docs/cloud/develop-api-proxy/subscription-plans.md): Assign subscription plans to APIs to control access and enforce quotas
 - [Secure API Access with Asgardeo](https://wso2.com/api-platform/docs/cloud/develop-api-proxy/authentication-and-authorization/secure-api-access-with-asgardeo.md): Configure OAuth2/OIDC using Asgardeo as the identity provider
-- [Secure API Access with API Platform STS](https://wso2.com/api-platform/docs/cloud/develop-api-proxy/authentication-and-authorization/secure-api-access-with-bijira-sts.md): Use the built-in API Platform security token service for API authentication
+- [Secure API Access with API Management STS](https://wso2.com/api-platform/docs/cloud/develop-api-proxy/authentication-and-authorization/secure-api-access-with-bijira-sts.md): Use the built-in API Management security token service for API authentication
 - [Secure API Access with Azure AD](https://wso2.com/api-platform/docs/cloud/develop-api-proxy/authentication-and-authorization/secure-api-access-with-azure-ad.md): Configure Azure Active Directory as the identity provider
 - [Secure API Access with External Key Manager](https://wso2.com/api-platform/docs/cloud/develop-api-proxy/authentication-and-authorization/secure-api-access-with-external-idp.md): Integrate any external OAuth2-compatible key manager
 - [Secure Gateway-to-Backend with OAuth2](https://wso2.com/api-platform/docs/cloud/develop-api-proxy/authentication-and-authorization/secure-communication-between-bijira-gateway-and-backend-with-oauth2.md): Configure OAuth2 for outbound communication from the gateway to your backend
@@ -263,7 +263,7 @@
 - [Subscription Based APIs (Self-Hosted)](https://wso2.com/api-platform/docs/cloud/api-platform-gateway/publish-apis/subscription-based-apis.md): Publish subscription-gated APIs on a self-hosted gateway
 - [Subscription Less APIs (Self-Hosted)](https://wso2.com/api-platform/docs/cloud/api-platform-gateway/publish-apis/subscription-less-apis.md): Publish open-access APIs on a self-hosted gateway
 - [Lifecycle Management (Self-Hosted)](https://wso2.com/api-platform/docs/cloud/api-platform-gateway/publish-apis/lifecycle-management.md): Manage API lifecycle states on a self-hosted gateway
-- [Third-Party Gateway Federation Overview](https://wso2.com/api-platform/docs/cloud/federation/overview.md): Federate external third-party gateways into the API Platform control plane for centralized governance, discovery, and developer access
+- [Third-Party Gateway Federation Overview](https://wso2.com/api-platform/docs/cloud/federation/overview.md): Federate external third-party gateways into the API Management control plane for centralized governance, discovery, and developer access
 - [Discover APIs from AWS API Gateway](https://wso2.com/api-platform/docs/cloud/federation/api-discovery-aws.md): Import and catalog APIs from AWS API Gateway into the Developer Portal
 
 ## Event Gateway
@@ -284,8 +284,8 @@
 - [Audit Logs](https://wso2.com/api-platform/docs/cloud/monitoring-and-insights/logs/audit-logs.md): Review audit trails for configuration and administrative changes
 - [Insights](https://wso2.com/api-platform/docs/cloud/monitoring-and-insights/insights.md): API traffic analytics: latency, error rates, LLM usage, and MCP activity
 - [Compliance Dashboard](https://wso2.com/api-platform/docs/cloud/monitoring-and-insights/compliance.md): Monitor API governance compliance across your organization
-- [Integrate with Moesif](https://wso2.com/api-platform/docs/cloud/monitoring-and-insights/integrate-bijira-with-moesif.md): Manually connect an existing Moesif organization to API Platform and view API usage insights on the Moesif dashboard
-- [API Platform Status Page](https://wso2.com/api-platform/docs/cloud/monitoring-and-insights/status-page.md): Check real-time service availability, active incidents, and scheduled maintenance for Choreo API Management Cloud
+- [Integrate with Moesif](https://wso2.com/api-platform/docs/cloud/monitoring-and-insights/integrate-bijira-with-moesif.md): Manually connect an existing Moesif organization to API Management and view API usage insights on the Moesif dashboard
+- [API Management Status Page](https://wso2.com/api-platform/docs/cloud/monitoring-and-insights/status-page.md): Check real-time service availability, active incidents, and scheduled maintenance for Choreo API Management Cloud
 
 ## Analytics
 
@@ -294,7 +294,7 @@
 ## Monetization
 
 - [API Monetization Overview](https://wso2.com/api-platform/docs/monetization/overview.md): Generate revenue from APIs with Stripe-powered paid subscription plans and flexible pricing models
-- [Connect Stripe](https://wso2.com/api-platform/docs/monetization/getting-started.md): Connect a Stripe account to API Platform, including the permissions for restricted keys
+- [Connect Stripe](https://wso2.com/api-platform/docs/monetization/getting-started.md): Connect a Stripe account to API Management, including the permissions for restricted keys
 - [Manage Paid Subscription Plans](https://wso2.com/api-platform/docs/monetization/manage-paid-subscription-plans.md): Create and configure paid subscription tiers
 - [Subscribe to a Paid Plan](https://wso2.com/api-platform/docs/monetization/subscribe-to-paid-plan.md): How consumers subscribe to a paid API subscription plan via Stripe checkout
 - [View Billing and Usage](https://wso2.com/api-platform/docs/monetization/view-billing-and-usage.md): View consumption metrics and billing statements for paid subscriptions
@@ -302,7 +302,7 @@
 ## Administer
 
 - [Create API Subscription Plans](https://wso2.com/api-platform/docs/cloud/administer/settings/create-api-subscription-plans.md): Create and manage API subscription plans that control access and quotas
-- [Configure Custom Domain](https://wso2.com/api-platform/docs/cloud/administer/settings/configure-a-custom-domain-for-your-organization.md): Configure a custom domain for your API Platform organization
+- [Configure Custom Domain](https://wso2.com/api-platform/docs/cloud/administer/settings/configure-a-custom-domain-for-your-organization.md): Configure a custom domain for your API Management organization
 - [Manage Environments](https://wso2.com/api-platform/docs/cloud/administer/manage-environments/manage-environments.md): Create and manage deployment environments (development, staging, production)
 - [Manage CD Pipelines](https://wso2.com/api-platform/docs/cloud/administer/manage-cd-pipelines/manage-cd-pipelines.md): Configure continuous delivery pipelines for automated API deployment
 - [Configure Asgardeo as External Key Manager](https://wso2.com/api-platform/docs/cloud/administer/configure-an-external-idp/configure-asgardeo-as-an-external-idp.md): Use Asgardeo as an external OAuth2 key manager
@@ -321,7 +321,7 @@
 
 - [Expose a Service as a Managed API](https://wso2.com/api-platform/docs/cloud/tutorials/expose-a-service-as-a-managed-api.md): End-to-end tutorial: expose a backend service as a managed REST API
 - [Secure an API with RBAC](https://wso2.com/api-platform/docs/cloud/tutorials/secure-an-api-with-role-based-access-control.md): End-to-end tutorial: implement role-based access control on a REST API
-- [API Platform Samples Overview](https://wso2.com/api-platform/docs/cloud/samples/samples-overview.md): Index of runnable code samples for common platform use cases
+- [API Management Samples Overview](https://wso2.com/api-platform/docs/cloud/samples/samples-overview.md): Index of runnable code samples for common platform use cases
 
 ## API Manager
 
@@ -340,7 +340,7 @@
 - [Policy execution order](https://wso2.com/api-platform/docs/api-gateway/1.2.0/policies/policy-execution-order.md): How multiple gateway policies execute in sequence across the four request and response phases: forward ordering on request, reverse ordering on response, streaming mode, and short-circuit behavior.
 - [Add or Update Policies in a Gateway](https://wso2.com/api-platform/docs/api-gateway/1.2.0/policies/add-or-update-policies.md): Add a Policy Hub or local policy to a Choreo API Gateway, or update a policy to a different version, by editing build.yaml and rebuilding the image.
 - [Writing a Custom Policy](https://wso2.com/api-platform/docs/api-gateway/1.2.0/policies/custom-policies/writing-a-custom-policy.md): Write a custom policy for Choreo API Gateway using the Go SDK: implement request and response hooks in the policy chain
-- [Building Gateway with Custom Policies](https://wso2.com/api-platform/docs/api-gateway/1.2.0/policies/custom-policies/building-gateway-with-custom-policies.md): Use API Platform CLI to bundle custom policies into a Choreo API Gateway Docker image for deployment
+- [Building Gateway with Custom Policies](https://wso2.com/api-platform/docs/api-gateway/1.2.0/policies/custom-policies/building-gateway-with-custom-policies.md): Use API Management CLI to bundle custom policies into a Choreo API Gateway Docker image for deployment
 - [Immutable Gateway Deployment](https://wso2.com/api-platform/docs/api-gateway/1.2.0/deployment/deployment-modes/immutable-gateway.md): Run the gateway in immutable mode, loading all configuration from files at startup
 - [Kubernetes Deployment Overview](https://wso2.com/api-platform/docs/api-gateway/1.2.0/deployment/deployment-modes/kubernetes/overview.md): Overview of Kubernetes deployment options for the standalone gateway
 - [Kubernetes Standalone Mode](https://wso2.com/api-platform/docs/api-gateway/1.2.0/deployment/deployment-modes/kubernetes/kubernetes-standalone.md): Install and manage Choreo API Gateway on Kubernetes using the standalone Helm chart, without the Gateway Operator
@@ -353,7 +353,7 @@
 - [Database Configuration](https://wso2.com/api-platform/docs/api-gateway/1.2.0/deployment/production-deployment/database-configuration.md): Configure the database backend for a production standalone gateway deployment
 - [Resources and Scaling](https://wso2.com/api-platform/docs/api-gateway/1.2.0/deployment/production-deployment/resources-and-scaling.md): Set CPU and memory resource limits, pod anti-affinity rules, Horizontal Pod Autoscaler, and Pod Disruption Budget for Choreo API Gateway
 - [Deploy and Verify](https://wso2.com/api-platform/docs/api-gateway/1.2.0/deployment/production-deployment/deploy-and-verify.md): Install Choreo API Gateway using Helm, verify that pods and services are healthy, and perform upgrade and rollback procedures
-- [Control Plane Connection](https://wso2.com/api-platform/docs/api-gateway/1.2.0/deployment/production-deployment/control-plane-connection.md): Connect the standalone gateway to the API Platform control plane
+- [Control Plane Connection](https://wso2.com/api-platform/docs/api-gateway/1.2.0/deployment/production-deployment/control-plane-connection.md): Connect the standalone gateway to the API Management control plane
 - [Bottom-Up API Deployment](https://wso2.com/api-platform/docs/api-gateway/1.2.0/deployment/deploying-apis/bottom-up-api-deployment.md): Deploy REST APIs directly to Choreo API Gateway and automatically sync them to on-prem Choreo API Manager
 - [API Gateway Logging](https://wso2.com/api-platform/docs/api-gateway/1.2.0/observability/logging.md): Set up the logging stack for the standalone gateway using Fluent Bit for collection, OpenSearch for storage, and OpenSearch Dashboards for visualization
 - [API Gateway Traffic Logging](https://wso2.com/api-platform/docs/api-gateway/1.2.0/observability/traffic-logging.md): Emit a structured JSON log line for every request through Choreo API Gateway to stdout, a rotating file, or a batched HTTP receiver, with configurable header/body capture, redaction, and CEL-derived custom properties
@@ -587,9 +587,9 @@
 
 ## Tools
 
-- [API Platform CLI Quick Start Guide](https://wso2.com/api-platform/docs/tools/cli/quick-start-guide.md): Get started with the `ap` command-line interface
+- [API Management CLI Quick Start Guide](https://wso2.com/api-platform/docs/tools/cli/quick-start-guide.md): Get started with the `ap` command-line interface
 - [Customizing Gateway Policies with CLI](https://wso2.com/api-platform/docs/tools/cli/customizing-gateway-policies.md): Use the CLI to add and remove policies from a gateway image
-- [API Platform CLI Reference](https://wso2.com/api-platform/docs/tools/cli/reference.md): Full command reference for the `ap` CLI
+- [API Management CLI Reference](https://wso2.com/api-platform/docs/tools/cli/reference.md): Full command reference for the `ap` CLI
 - [VS Code API Designer Quick Start Guide](https://wso2.com/api-platform/docs/tools/vscode-api-design/getting-started.md): Install and configure the WSO2 VS Code extension for API design
 - [VS Code: Design APIs](https://wso2.com/api-platform/docs/tools/vscode-api-design/design-apis.md): Design and edit OpenAPI specifications with AI assistance in VS Code
 - [VS Code: Govern APIs](https://wso2.com/api-platform/docs/tools/vscode-api-design/govern-apis.md): Apply governance rules to API designs directly from VS Code

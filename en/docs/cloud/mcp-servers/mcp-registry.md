@@ -1,6 +1,6 @@
 ---
 title: "What is an MCP registry?"
-description: "Understand how the API Platform MCP registry catalogs published MCP proxies and surfaces them through the MCP Hub and MCP Registry API."
+description: "Understand how the API Management MCP registry catalogs published MCP proxies and surfaces them through the MCP Hub and MCP Registry API."
 canonical_url: https://wso2.com/api-platform/docs/cloud/mcp-servers/mcp-registry/
 md_url: https://wso2.com/api-platform/docs/cloud/mcp-servers/mcp-registry.md
 tags:
@@ -18,9 +18,9 @@ An [MCP registry](https://modelcontextprotocol.io/registry/about) is a discovery
 
 A registry stores metadata about each server: its name, version, description, capabilities, and the endpoint URL. Consumers query the registry to discover what servers are available and how to connect to them.
 
-## The API Platform MCP Registry
+## The API Management MCP Registry
 
-API Platform includes a built-in MCP registry scoped to each organization. When you publish an MCP proxy from the **AI Workspace**, it is registered in your organization's registry.
+API Management includes a built-in MCP registry scoped to each organization. When you publish an MCP proxy from the **AI Workspace**, it is registered in your organization's registry.
 
 The MCP registry is surfaced in two ways:
 

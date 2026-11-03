@@ -145,7 +145,7 @@ The classes it introduces are styled by a small block appended to `main.css`, al
 
 ### Starting from it
 
-A working copy of this theme sits at [`samples/layouts/green-theme/`](https://github.com/wso2/api-platform/tree/main/portals/api-portal/samples/layouts/green-theme) in the API Platform repository, and at the same path in the portal distribution. Copy it, change the seeds, and delete any override you don't want:
+A working copy of this theme sits at [`samples/layouts/green-theme/`](https://github.com/wso2/api-platform/tree/main/portals/api-portal/samples/layouts/green-theme) in the API Management repository, and at the same path in the portal distribution. Copy it, change the seeds, and delete any override you don't want:
 
 ```bash
 cp -r samples/layouts/green-theme/ my-theme/

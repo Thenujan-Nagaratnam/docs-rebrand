@@ -1,8 +1,8 @@
-# API Platform Documentation
+# API Management Documentation
 
 This is the Choreo API Management documentation repository. This repository is open and we welcome your contributions!
 
-To see the API Platform documentation site, go to [https://wso2.com/api-platform/docs/](https://wso2.com/api-platform/docs/)
+To see the API Management documentation site, go to [https://wso2.com/api-platform/docs/](https://wso2.com/api-platform/docs/)
 
 ## Local Development Setup
 

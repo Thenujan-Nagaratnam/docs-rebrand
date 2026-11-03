@@ -14,7 +14,7 @@ content_type: "how-to"
 
 # Search APIs
 
-You can search for APIs in the Developer Portal that have already been published from API Platform.
+You can search for APIs in the Developer Portal that have already been published from API Management.
 
 1. Click **APIs** from the sidebar.APIs list can be seen
 

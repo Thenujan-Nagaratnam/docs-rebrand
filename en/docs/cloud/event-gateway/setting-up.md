@@ -126,7 +126,7 @@ This guide provides detailed instructions for deploying the Choreo Event Gateway
     ```
 
     !!! warning "Important"
-        Replace `<your-gateway-token>` with the Gateway Registration Token from the API Platform Console. This token is shown only once, so ensure you copy it before leaving the page.
+        Replace `<your-gateway-token>` with the Gateway Registration Token from the API Management Console. This token is shown only once, so ensure you copy it before leaving the page.
 
     ### Step 3: Start the Gateway
 
@@ -202,7 +202,7 @@ This guide provides detailed instructions for deploying the Choreo Event Gateway
     ```
 
     !!! warning "Important"
-        Replace `your-gateway-token` with the Gateway Registration Token from the API Platform Console. This token is shown only once, so ensure you copy it before leaving the page.
+        Replace `your-gateway-token` with the Gateway Registration Token from the API Management Console. This token is shown only once, so ensure you copy it before leaving the page.
 
     ### Verifying the Installation
 

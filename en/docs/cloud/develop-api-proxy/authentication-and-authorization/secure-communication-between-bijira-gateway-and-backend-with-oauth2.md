@@ -33,7 +33,7 @@ When you need the Choreo API Gateway to call your backend over OAuth2, use the O
 
 To configure the OAuth2 policy, follow the steps given below:
 
-1. Sign in to the [API Platform Console](https://console.bijira.dev/).
+1. Sign in to the [API Management Console](https://console.bijira.dev/).
 2. In the **Proxies** pane, click on the API proxy for which you want to configure OAuth2. For instructions on how to create an API proxy component, see [Develop an API Proxy: Step 1](../../create-api-proxy/my-apis/http/import-api-contract.md).
 3. In the left navigation menu, click **Develop** and then click **Policies**.
 4. Choose the resource you want to secure, then click **Attach Mediation Policy**.

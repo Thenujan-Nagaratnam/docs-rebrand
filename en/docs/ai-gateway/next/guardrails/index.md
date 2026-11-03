@@ -38,7 +38,7 @@ This section contains the following pages:
 | [Guardrails catalogue](guardrails-catalogue.md) | Every guardrail policy the AI Gateway ships, what each one checks, and how to extend the gateway with a guardrail of your own. |
 | [Guardrail execution order](execution-order.md) | How guardrails execute in the dual-hop model: the LLM Proxy chain runs before the LLM Provider chain on request, and in reverse on response. |
 
-Guardrail policies are documented in the [Policy Hub](https://wso2.com/api-platform/policy-hub), the versioned reference for every API Platform policy. For policy categories and how policies chain, see the [Policy Hub overview](../../../policy-hub/overview.md).
+Guardrail policies are documented in the [Policy Hub](https://wso2.com/api-platform/policy-hub), the versioned reference for every API Management policy. For policy categories and how policies chain, see the [Policy Hub overview](../../../policy-hub/overview.md).
 
 ## Prompt management
 

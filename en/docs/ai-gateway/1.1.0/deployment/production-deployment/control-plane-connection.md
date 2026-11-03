@@ -1,6 +1,6 @@
 ---
 title: "Connect to a Control Plane"
-description: "Connect an AI Gateway 1.1.0 deployment to a Choreo APIM or API Platform Cloud control plane, and what to know about AI Workspace version requirements."
+description: "Connect an AI Gateway 1.1.0 deployment to a Choreo APIM or API Management Cloud control plane, and what to know about AI Workspace version requirements."
 canonical_url: https://wso2.com/api-platform/docs/ai-gateway/1.1.0/deployment/production-deployment/control-plane-connection/
 md_url: https://wso2.com/api-platform/docs/ai-gateway/1.1.0/deployment/production-deployment/control-plane-connection.md
 tags:
@@ -17,7 +17,7 @@ content_type: "how-to"
 !!! note
     This step is optional. The gateway routes large language model (LLM) and Model Context Protocol (MCP) traffic without a control plane.
 
-A control plane connection gives the gateway a central place to receive artifacts from and report state to. AI Gateway 1.1.0 connects over a persistent WebSocket connection. It supports a [Choreo API Manager (APIM) control plane](https://apim.docs.wso2.com/en/latest/api-gateway/platform-gateway/getting-started/) and an [API Platform Cloud control plane](https://wso2.com/api-platform/docs/cloud/api-platform-gateway/getting-started/).
+A control plane connection gives the gateway a central place to receive artifacts from and report state to. AI Gateway 1.1.0 connects over a persistent WebSocket connection. It supports a [Choreo API Manager (APIM) control plane](https://apim.docs.wso2.com/en/latest/api-gateway/platform-gateway/getting-started/) and an [API Management Cloud control plane](https://wso2.com/api-platform/docs/cloud/api-platform-gateway/getting-started/).
 
 !!! important "AI Workspace needs AI Gateway 1.2.0"
     [AI Workspace](../../../../ai-workspace/1.0.0/overview.md) is the control plane for governing LLM providers, App LLM proxies, MCP proxies, and AI policies across an organization. It works with gateway version 1.2 and above. A 1.1.0 gateway can't register with it. To govern this gateway from AI Workspace, upgrade to [AI Gateway 1.2.0](../../../1.2.0/setup-and-deployment/production-deployment/control-plane-connection.md) first.

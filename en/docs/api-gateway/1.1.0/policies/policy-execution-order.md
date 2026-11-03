@@ -89,5 +89,5 @@ The following diagram shows how each body chunk flows through the policy chain w
 
 ## Related topics
 
-- [API Platform Policies Overview](overview.md)
+- [API Management Policies Overview](overview.md)
 - [Write a Custom Policy](custom-policies/writing-a-custom-policy.md)

@@ -57,7 +57,7 @@ API consumers subscribe to a plan in the Developer Portal, pay via Stripe checko
 
 ## Step 1: Create an organization and project
 
-Go to the [API Platform Console](https://console.bijira.dev) and sign in with your Google, GitHub, or Microsoft account.
+Go to the [API Management Console](https://console.bijira.dev) and sign in with your Google, GitHub, or Microsoft account.
 
 If this is your first time signing in, you'll be prompted to create an organization. Enter `sampleorganization` as the name, accept the privacy policy and terms of use, and click **Create**.
 
@@ -114,7 +114,7 @@ Then deploy the proxy to make it reachable:
 
 Connect your Stripe account at the organization level. The platform uses these credentials to create Stripe products, prices, and usage records on your behalf — you don't write any billing code.
 
-1. In the API Platform Console header, go to the **Organization** list and select your organization.
+1. In the API Management Console header, go to the **Organization** list and select your organization.
 2. In the left navigation menu, click **Admin**, then click **Settings**.
 3. Click the **Credentials** tab, then the **Stripe Credentials** sub-tab.
 4. Click **Add Stripe Credentials**.
@@ -312,4 +312,4 @@ After making API calls, check your usage, upcoming charges, and invoices from th
 
 - [Attach and manage policies](../../cloud/develop-api-proxy/policy/attach-and-manage-policies.md) — pair your subscription plans with rate limiting and other policies to protect your backend from overuse.
 - [Manage paid subscription plans](../../cloud/api-monetization/manage-paid-subscription-plans.md) — edit, version, or deactivate your plans as your pricing evolves.
-- [Insights](../../cloud/monitoring-and-insights/insights.md) — track request volume, error rates, and latency per plan in the API Platform Console.
+- [Insights](../../cloud/monitoring-and-insights/insights.md) — track request volume, error rates, and latency per plan in the API Management Console.

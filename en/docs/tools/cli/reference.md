@@ -1,5 +1,5 @@
 ---
-title: "API Platform CLI reference"
+title: "API Management CLI reference"
 description: "Command reference for the ap CLI: gateway management, API and MCP operations, and custom gateway image builds."
 canonical_url: https://wso2.com/api-platform/docs/tools/cli/reference/
 md_url: https://wso2.com/api-platform/docs/tools/cli/reference.md

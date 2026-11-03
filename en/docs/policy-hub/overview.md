@@ -24,7 +24,7 @@ The Policy Hub is powered by an [open source repository on GitHub](https://githu
 
 A policy attaches to an API, covering all operations, or to a specific operation, and runs on the request phase, the response phase, or both. Multiple policies chain together on the same API, each one processing the message in sequence before it reaches the next. The gateway evaluates the chain at runtime. 
 
-For more information, see [API Platform Policies overview](../api-gateway/next/policies/overview.md).
+For more information, see [API Management Policies overview](../api-gateway/next/policies/overview.md).
 
 ## Policy categories
 
@@ -135,4 +135,4 @@ Every policy in the hub is versioned on its own track. When a new version ships,
 
 ## Extending the Hub
 
-The [API Platform CLI can build a custom gateway image](../api-gateway/1.1.0/policies/custom-policies/building-gateway-with-custom-policies.md) that bundles any combination of hub policies and policies you write yourself. So you can fill your requirement gaps, if any, with local implementations, and contribute them to Policy Hub.
+The [API Management CLI can build a custom gateway image](../api-gateway/1.1.0/policies/custom-policies/building-gateway-with-custom-policies.md) that bundles any combination of hub policies and policies you write yourself. So you can fill your requirement gaps, if any, with local implementations, and contribute them to Policy Hub.

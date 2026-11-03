@@ -21,7 +21,7 @@ Use this mode when you need:
 
 - Operator-driven reconciliation and drift correction.
 - GitOps-friendly CRD workflows.
-- A unified control surface for both API Platform CRDs and Kubernetes Gateway API resources.
+- A unified control surface for both API Management CRDs and Kubernetes Gateway API resources.
 
 For mode comparison and overall context, see [Choreo Kubernetes Gateway overview](./overview.md).
 

@@ -16,14 +16,14 @@ content_type: "how-to"
 
 API security refers to the measures and practices used to protect Application Programming Interfaces (APIs) from potential threats and vulnerabilities. APIs are essential for enabling communication and data exchange between different software applications and services, making them a critical component in modern software development. However, their openness and accessibility can also make them targets for various security risks. Authentication and authorization are key aspects of API security. Authentication is ensuring that only authorized users or applications can access the API. This can involve using API keys, tokens, or more advanced authentication methods like OAuth 2.0. Authorization is controlling what authenticated users or applications are allowed to do within the API. Authorization mechanisms restrict access to specific resources and actions based on user roles or permissions. 
 
-Organizations using Asgardeo for identity and access management (IAM) can seamlessly integrate it with API Platform as an external key manager. This guide will walk you through setting up API Platform to authenticate API invocations through Asgardeo which is configured as an external key manager.
+Organizations using Asgardeo for identity and access management (IAM) can seamlessly integrate it with API Management as an external key manager. This guide will walk you through setting up API Management to authenticate API invocations through Asgardeo which is configured as an external key manager.
 
 This guide walks you through the following steps:
 
-<!-- - Assign scopes to an API in API Platform.  -->
+<!-- - Assign scopes to an API in API Management.  -->
 - Create an API in Asgardeo.
 - Create an application in Asgardeo and consume the Asgardeo API.
-- Create an application in API Platform and enable external key manager authentication.
+- Create an application in API Management and enable external key manager authentication.
 - Invoke the API.
 
 ## Prerequisites
@@ -31,10 +31,10 @@ This guide walks you through the following steps:
 To follow this guide, you need to satisfy the following prerequisites:
 
 - [Configured Asgardeo as an external key manager](../../administer/configure-an-external-idp/configure-asgardeo-as-an-external-idp.md) 
-- If you don't already have an API Proxy in API Platform, [create API Proxy](../../create-api-proxy/overview.md).
+- If you don't already have an API Proxy in API Management, [create API Proxy](../../create-api-proxy/overview.md).
 - Deploy and publish your API. 
 
-<!-- ## Step 1: Assign scopes to an API in API Platform
+<!-- ## Step 1: Assign scopes to an API in API Management
 
 You can provide fine-grained access control to your API resources with scopes. Follow the steps below to assign a scope to the resources in the API:
 
@@ -60,11 +60,11 @@ Follow the [Asgardeo API Authorization guide](https://wso2.com/asgardeo/docs/gui
         - Select the appropriate grant types.
         - Copy the client ID and client secret of the application for future reference.
 
-## Step 2: Create an application in API Platform and enable external key manager authentication
+## Step 2: Create an application in API Management and enable external key manager authentication
 
-Follow the steps below to consume the API Platform API and use an external key manager for authentication:
+Follow the steps below to consume the API Management API and use an external key manager for authentication:
 
-1. Sign in to your organization in the API Platform Developer Portal at [https://devportal.bijira.dev](https://devportal.bijira.dev).
+1. Sign in to your organization in the API Management Developer Portal at [https://devportal.bijira.dev](https://devportal.bijira.dev).
 2. Click **Applications**, and then click **+Create**.
 3. Enter a name for the application. 
 4. Click **Create**.
@@ -81,9 +81,9 @@ Follow the steps below to consume the API Platform API and use an external key m
 10. You can click on the **Instructions** to view instructions to generate an access token.
 11. Click **Subscribe to more APIs** button to explore the APIs and subscribe them through the application.
 
-## Step 3: Invoke the API Platform API
+## Step 3: Invoke the API Management API
 
-1. On the API Platform Developer Portal, go to your application. 
+1. On the API Management Developer Portal, go to your application. 
 2. On the top of the page, under **OAuth2**, click **View** to see the **Token Endpoint** URL.
 3. Obtain an access token by invoking the token endpoint as follows:
 
@@ -113,4 +113,4 @@ Follow the steps below to consume the API Platform API and use an external key m
             -d "scope=<REQUIRED_SCOPES>"
         ```
 
-5. Once you receive the access token, you can [test invoking the resource using cURL](../../test-api-proxy/curl.md) in API Platform.
+5. Once you receive the access token, you can [test invoking the resource using cURL](../../test-api-proxy/curl.md) in API Management.

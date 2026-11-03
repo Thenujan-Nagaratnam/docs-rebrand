@@ -70,7 +70,7 @@ Yes. You configure every component in YAML and version the configuration in Git.
 - Governance checks run in continuous integration and continuous delivery (CI/CD) pipelines before an API reaches any environment.
 - Immutable Gateway mode builds the configuration into the gateway at build time, for air-gapped environments.
 
-For more information, see the [API Platform CLI quick start guide](tools/cli/quick-start-guide.md).
+For more information, see the [API Management CLI quick start guide](tools/cli/quick-start-guide.md).
 
 ### How does the platform manage third-party APIs such as OpenAI or Salesforce?
 
@@ -135,7 +135,7 @@ For more information, see the [API governance overview](cloud/governance/overvie
 
 ## API Portal and MCP Hub
 
-### Does the API Platform include a developer portal?
+### Does the API Management include a developer portal?
 
 Yes. In API Portal and MCP Hub, developers and AI agents discover APIs, MCP servers, Arazzo workflows, and documentation. They also subscribe to APIs and get credentials there. API Portal and MCP Hub provides the following features:
 

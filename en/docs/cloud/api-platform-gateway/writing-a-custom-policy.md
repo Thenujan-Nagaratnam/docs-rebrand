@@ -1,6 +1,6 @@
 ---
 title: "Write a custom policy for the Self-Hosted Gateway"
-description: "Build a custom policy for the API Platform Self-Hosted Gateway using the Go-based policy SDK, including streaming support."
+description: "Build a custom policy for the API Management Self-Hosted Gateway using the Go-based policy SDK, including streaming support."
 canonical_url: https://wso2.com/api-platform/docs/cloud/api-platform-gateway/writing-a-custom-policy/
 md_url: https://wso2.com/api-platform/docs/cloud/api-platform-gateway/writing-a-custom-policy.md
 tags:

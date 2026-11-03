@@ -24,7 +24,7 @@ This guide shows you how to put a governed API perimeter in front of Claude Code
 
 Before you start, here are the Choreo API Management terms this guide uses:
 
-**Choreo API Management** manages backend APIs. The API Platform Console is the web interface where you create and manage API proxies, applications, and subscriptions.
+**Choreo API Management** manages backend APIs. The API Management Console is the web interface where you create and manage API proxies, applications, and subscriptions.
 
 **API proxy** is a managed endpoint Choreo API Management creates in front of your backend API. It enforces authentication, rate limits, and audit logging before forwarding requests to the backend.
 
@@ -84,7 +84,7 @@ Claude Code generates Python code that calls `api_client.py` for every API reque
 
 ## Step 1: Create an Organization and Project
 
-Go to the [API Platform Console](https://console.bijira.dev) and sign in with your Google, GitHub, or Microsoft account.
+Go to the [API Management Console](https://console.bijira.dev) and sign in with your Google, GitHub, or Microsoft account.
 
 If this is your first time signing in, you'll be prompted to create an organization:
 

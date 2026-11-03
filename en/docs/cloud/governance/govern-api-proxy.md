@@ -26,8 +26,8 @@ Rulesets are Spectral YAML-based rule definitions used to validate API artifacts
 
 ### Create a Ruleset
 
-1. Sign in to the [API Platform Console](https://console.bijira.dev/).
-2. In the API Platform Console header, go to the **Organization** list and select your organization.
+1. Sign in to the [API Management Console](https://console.bijira.dev/).
+2. In the API Management Console header, go to the **Organization** list and select your organization.
 3. In the left navigation menu, click **Admin** and then click **Governance**. This opens the Governance page.
 4. Ensure the **Policies** tab is selected.
 5. Scroll to the **Rulesets** section and click **Add Ruleset**.

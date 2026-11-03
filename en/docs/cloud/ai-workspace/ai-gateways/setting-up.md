@@ -18,7 +18,7 @@ AI Gateways are the runtime components that process and route requests between y
 
 ## Prerequisites
 
-- Access to API Platform Console with **Admin** role
+- Access to API Management Console with **Admin** role
 
 ---
 

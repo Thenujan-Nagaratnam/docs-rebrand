@@ -1,6 +1,6 @@
 ---
 title: "Set up the Self-Hosted Gateway"
-description: "Deploy the API Platform Self-Hosted Gateway in production using a virtual machine, Docker, or Kubernetes."
+description: "Deploy the API Management Self-Hosted Gateway in production using a virtual machine, Docker, or Kubernetes."
 canonical_url: https://wso2.com/api-platform/docs/cloud/api-platform-gateway/setting-up/
 md_url: https://wso2.com/api-platform/docs/cloud/api-platform-gateway/setting-up.md
 tags:
@@ -15,7 +15,7 @@ content_type: "how-to"
 
 # Setting Up
 
-This guide provides detailed instructions for deploying the API Platform Self-Hosted Gateway in production environments. Choose the infrastructure option that matches your environment.
+This guide provides detailed instructions for deploying the API Management Self-Hosted Gateway in production environments. Choose the infrastructure option that matches your environment.
 
 !!! tip "Quick Start"
     If you're just getting started, see the [Getting Started](getting-started.md) guide for a quick setup.
@@ -128,7 +128,7 @@ This guide provides detailed instructions for deploying the API Platform Self-Ho
     ```
 
     !!! warning "Important"
-        Replace `<your-gateway-token>` with the Gateway Registration Token from the API Platform Console. This token is shown only once, so ensure you copy it before leaving the page.
+        Replace `<your-gateway-token>` with the Gateway Registration Token from the API Management Console. This token is shown only once, so ensure you copy it before leaving the page.
 
     ### Step 3: Start the Gateway
 
@@ -203,7 +203,7 @@ This guide provides detailed instructions for deploying the API Platform Self-Ho
     ```
 
     !!! warning "Important"
-        Replace `your-gateway-token` with the Gateway Registration Token from the API Platform Console. This token is shown only once, so ensure you copy it before leaving the page.
+        Replace `your-gateway-token` with the Gateway Registration Token from the API Management Console. This token is shown only once, so ensure you copy it before leaving the page.
 
     ### Verifying the Installation
 

@@ -14,9 +14,9 @@ content_type: "quickstart"
 
 # Quick Start Guide - MCP Server
 
-API Platform provides a complete solution for transforming existing APIs into intelligent, AI-ready tools using the Model Context Protocol (MCP). With a centralized control plane, API Platform simplifies the entire lifecycle of MCP server management from creation to discovery delivering a seamless experience for both API developers and AI agent builders.
+API Management provides a complete solution for transforming existing APIs into intelligent, AI-ready tools using the Model Context Protocol (MCP). With a centralized control plane, API Management simplifies the entire lifecycle of MCP server management from creation to discovery delivering a seamless experience for both API developers and AI agent builders.
 
-In this tutorial, you will use API Platform to create an MCP Server from an HTTP backend, test it using the MCP Playground, publish it, and connect it with an MCP client.
+In this tutorial, you will use API Management to create an MCP Server from an HTTP backend, test it using the MCP Playground, publish it, and connect it with an MCP client.
 
 !!! info "Watch the video walkthrough"
     [Check out this quick start guide on YouTube](https://youtu.be/xwa-7ZUfxRc?rel=0) or watch below.
@@ -34,8 +34,8 @@ In this tutorial, you will use API Platform to create an MCP Server from an HTTP
 
 ## Prerequisites
 
-1. If you're signing in to the API Platform Console for the first time, create an organization:
-    1. Go to [API Platform Console](https://console.bijira.dev/) and sign in using your Google, GitHub, or Microsoft account.
+1. If you're signing in to the API Management Console for the first time, create an organization:
+    1. Go to [API Management Console](https://console.bijira.dev/) and sign in using your Google, GitHub, or Microsoft account.
     2. Enter a unique organization name.
     3. Read and accept the privacy policy and terms of use.
     4. Click **Create**.
@@ -44,7 +44,7 @@ In this tutorial, you will use API Platform to create an MCP Server from an HTTP
 
 ## Step 1: Create a Project
 
-1. Go to [API Platform Console](https://console.bijira.dev/) and sign in. This opens the organization home page.
+1. Go to [API Management Console](https://console.bijira.dev/) and sign in. This opens the organization home page.
 2. On the organization home page, click **+ Create Project**.
 3. Enter the following details:
 
@@ -72,7 +72,7 @@ In this tutorial, you will use API Platform to create an MCP Server from an HTTP
 
 ## Step 3: Test the MCP Server
 
-API Platform automatically generates tool schemas based on the information available in your API contract.
+API Management automatically generates tool schemas based on the information available in your API contract.
 
 You can test the MCP Server in the development environment using the **MCP Playground** before promoting it to production.
 
@@ -118,13 +118,13 @@ Now that your MCP Server is deployed in both development and production environm
     !!! Info
         If you want to configure the Developer Portal as an MCP Hub, follow the [Developer Portal Mode](../devportal/developer-portal-mode.md) documentation.
 
-The MCP Server is now available for consumers to discover and subscribe to via the API Platform Developer Portal.
+The MCP Server is now available for consumers to discover and subscribe to via the API Management Developer Portal.
 
 ## Step 6: Connect with an MCP Client
 
-MCP Servers in API Platform are secured by OAuth2 by default. To access an MCP Server, you must subscribe through an application, obtain a valid token, and configure it in your MCP client.
+MCP Servers in API Management are secured by OAuth2 by default. To access an MCP Server, you must subscribe through an application, obtain a valid token, and configure it in your MCP client.
 
-1. In the **Lifecycle Management** pane, click **Go to DevPortal**. This takes you to the MCP Server published in the API Platform Developer Portal.
+1. In the **Lifecycle Management** pane, click **Go to DevPortal**. This takes you to the MCP Server published in the API Management Developer Portal.
 
     ![Lifecycle page showing MCP Server in Published state with lifecycle flow diagram and Go to Devportal button highlighted in the top right corner](../../assets/img/introduction/mcp-go-to-developer-portal.png)
 
@@ -139,7 +139,7 @@ MCP Servers in API Platform are secured by OAuth2 by default. To access an MCP S
         !!!info
             Sandbox keys can only be used in the sandbox environment.
 
-    7. Click **Generate Key** and wait for the keys to be generated. If you want to configure Advanced Configurations, click on the **Modify** button once the keys are generated and configure the values. API Platform generates new tokens and populates the **Consumer Key** and **Consumer Secret** fields.
+    7. Click **Generate Key** and wait for the keys to be generated. If you want to configure Advanced Configurations, click on the **Modify** button once the keys are generated and configure the values. API Management generates new tokens and populates the **Consumer Key** and **Consumer Secret** fields.
     8. Close the dialog.
     9. Click **Generate** to generate an access token. Copy the generated access token.
 
@@ -157,4 +157,4 @@ MCP Servers in API Platform are secured by OAuth2 by default. To access an MCP S
         
         ![Developer Portal MCP Playground showing Connected status, five tools listed including listBooks selected, and successful JSON tool result with book records](../../assets/img/introduction/mcp-inspector-devportal.png)
 
-Now you have successfully created, deployed, tested, and published an MCP Server using API Platform.
+Now you have successfully created, deployed, tested, and published an MCP Server using API Management.

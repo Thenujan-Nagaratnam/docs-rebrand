@@ -21,7 +21,7 @@ The Developer Portal provides a consolidated **Billing & Usage** view where API 
 
 ## Access the Billing Page
 
-1. Go to the [API Platform Developer Portal](https://devportal.bijira.dev/) and sign in to your organization.
+1. Go to the [API Management Developer Portal](https://devportal.bijira.dev/) and sign in to your organization.
 2. Click your profile icon in the top right corner.
 3. Click **Billing** from the profile menu.
 

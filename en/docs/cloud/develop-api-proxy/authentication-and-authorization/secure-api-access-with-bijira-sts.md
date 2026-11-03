@@ -1,5 +1,5 @@
 ---
-title: "Secure API Access with API Platform STS"
+title: "Secure API Access with API Management STS"
 description: "Authenticate API invocations using Choreo API Management's built-in Secure Token Service (STS) for client credential-based access."
 canonical_url: https://wso2.com/api-platform/docs/cloud/develop-api-proxy/authentication-and-authorization/secure-api-access-with-bijira-sts/
 md_url: https://wso2.com/api-platform/docs/cloud/develop-api-proxy/authentication-and-authorization/secure-api-access-with-bijira-sts.md
@@ -12,29 +12,29 @@ last_updated: 2026-06-18
 content_type: "how-to"
 ---
 
-# Secure API Access with API Platform STS
+# Secure API Access with API Management STS
 
 API security refers to the measures and practices used to protect Application Programming Interfaces (APIs) from potential threats and vulnerabilities. APIs are essential for enabling communication and data exchange between different software applications and services, making them a critical component in modern software development. However, their openness and accessibility can also make them targets for various security risks. Authentication and authorization are key aspects of API security. Authentication is ensuring that only authorized users or applications can access the API. This can involve using API keys, tokens, or more advanced authentication methods like OAuth 2.0. Authorization is controlling what authenticated users or applications are allowed to do within the API. Authorization mechanisms restrict access to specific resources and actions based on user roles or permissions. 
 
-API Platform's built-in Secure Token Service (STS) can seamlessly integrate with API Platform APIs to provide authentication and authorization. This guide will walk you through setting up API Platform STS to authenticate API invocations.
+API Management's built-in Secure Token Service (STS) can seamlessly integrate with API Management APIs to provide authentication and authorization. This guide will walk you through setting up API Management STS to authenticate API invocations.
 
 This guide walks you through the following steps:
 
-<!-- - Assign scopes to an API in API Platform.  -->
-- Create an application in API Platform and generate access token.
+<!-- - Assign scopes to an API in API Management.  -->
+- Create an application in API Management and generate access token.
 - Invoke the API.
 
 ## Prerequisites
 
 To follow this guide, you need to satisfy the following prerequisites:
 
-- If you don't already have an API Proxy in API Platform, [create API Proxy](../../create-api-proxy/overview.md).
+- If you don't already have an API Proxy in API Management, [create API Proxy](../../create-api-proxy/overview.md).
 - Deploy and publish your API. 
 
 !!! note
-    It is important to note that API Platform STS token can be only be used for client authentication. If you have a requirement for end user authentication, it is necessary to use external key manager such as Asgardeo. For more information about secure API access with Asgardeo, refer [Secure API Access with Asgardeo](secure-api-access-with-asgardeo.md).
+    It is important to note that API Management STS token can be only be used for client authentication. If you have a requirement for end user authentication, it is necessary to use external key manager such as Asgardeo. For more information about secure API access with Asgardeo, refer [Secure API Access with Asgardeo](secure-api-access-with-asgardeo.md).
 
-<!-- ## Step 1: Assign scopes to an API in API Platform
+<!-- ## Step 1: Assign scopes to an API in API Management
 
 You can provide fine-grained access control to your API resources with scopes. Follow the steps below to assign a scope to the resources in the API:
 
@@ -68,11 +68,11 @@ You can provide fine-grained access control to your API resources with scopes. F
         - Select the appropriate grant types.
         - Copy the client ID and client secret of the application for future reference. -->
 
-## Step 1: Create an application and enable API Platform STS authentication
+## Step 1: Create an application and enable API Management STS authentication
 
-Follow the steps below to consume the API Platform API using API Platform STS.
+Follow the steps below to consume the API Management API using API Management STS.
 
-1. Sign in to your organization in the API Platform Developer Portal at [https://devportal.bijira.dev](https://devportal.bijira.dev).
+1. Sign in to your organization in the API Management Developer Portal at [https://devportal.bijira.dev](https://devportal.bijira.dev).
 2. Click **Applications**, and then click **+Create**.
 3. Enter a name for the application. 
 4. Click **Create**.
@@ -82,6 +82,6 @@ Follow the steps below to consume the API Platform API using API Platform STS.
 8. Click on the **Generate Token** button to generate an access token. Please make sure to copy the access token to use in step 2.
 9. Click **Subscribe to more APIs** button to explore the APIs and subscribe them through the application.
 
-## Step 2: Invoke the API Platform API
+## Step 2: Invoke the API Management API
 
-1. Once you receive the access token, you can [test invoking the resource using the OpenAPI console](../../test-api-proxy/openapi-console.md) in API Platform.
+1. Once you receive the access token, you can [test invoking the resource using the OpenAPI console](../../test-api-proxy/openapi-console.md) in API Management.

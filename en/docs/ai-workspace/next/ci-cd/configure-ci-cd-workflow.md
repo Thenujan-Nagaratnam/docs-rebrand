@@ -23,7 +23,7 @@ This guide shows how to validate and apply AI Workspace artifacts from project f
     - Configure access to the target AI Workspace.
     - Configure access to the target gateway.
     - Start the target AI Gateway with deployment synchronization disabled.
-    - For App LLM proxy and MCP proxy artifacts, get the API Platform project ID that the artifact belongs to.
+    - For App LLM proxy and MCP proxy artifacts, get the API Management project ID that the artifact belongs to.
     - Keep secrets out of project files. Use platform-managed secrets or environment variables supported by the CLI.
 
 ## Configure the AI Workspace connection

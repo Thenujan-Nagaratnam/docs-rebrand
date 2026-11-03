@@ -42,7 +42,7 @@ For more information, see the [AI Workspace overview](ai-workspace/1.0.0/overvie
 
 ### API Control Plane
 
-In the API Control Plane, you design, publish, version, and govern APIs through a web UI or configuration files. The API Control Plane distributes policies to all connected gateways, and the gateways enforce those policies. API Platform Cloud and Choreo API Manager both include the API Control Plane.
+In the API Control Plane, you design, publish, version, and govern APIs through a web UI or configuration files. The API Control Plane distributes policies to all connected gateways, and the gateways enforce those policies. API Management Cloud and Choreo API Manager both include the API Control Plane.
 
 For more information, see [Platform components](index.md#platform-components).
 
@@ -52,15 +52,15 @@ The API Gateway handles REST, GraphQL, SOAP, and WebSocket traffic, both inbound
 
 For more information, see the [API Gateway overview](api-gateway/1.2.0/overview.md).
 
-### API Platform Cloud
+### API Management Cloud
 
-API Platform Cloud delivers Choreo API Management as a WSO2-managed software as a service (SaaS) offering. WSO2 runs the control plane. Your gateways run on WSO2-managed infrastructure or, in a [hybrid deployment](#hybrid-deployment), in your own infrastructure.
+API Management Cloud delivers Choreo API Management as a WSO2-managed software as a service (SaaS) offering. WSO2 runs the control plane. Your gateways run on WSO2-managed infrastructure or, in a [hybrid deployment](#hybrid-deployment), in your own infrastructure.
 
-For more information, see the [API Platform Cloud overview](cloud/introduction/what-is-bijira.md) and the [deployment options comparison](index.md#how-do-the-three-options-compare).
+For more information, see the [API Management Cloud overview](cloud/introduction/what-is-bijira.md) and the [deployment options comparison](index.md#how-do-the-three-options-compare).
 
-### API Platform Console
+### API Management Console
 
-The API Platform Console provides the web UI for API Platform Cloud. You use the console to create projects, API Proxies, and MCP Servers, and to manage your organization.
+The API Management Console provides the web UI for API Management Cloud. You use the console to create projects, API Proxies, and MCP Servers, and to manage your organization.
 
 For more information, see the [API Proxy quick start guide](cloud/introduction/quick-start-guide.md), [Design and publish MCP servers](cloud/mcp-servers/design-mcp-servers.md), and [Organizations](cloud/bijira-concepts/organization.md).
 
@@ -68,13 +68,13 @@ For more information, see the [API Proxy quick start guide](cloud/introduction/q
 
 In the API Portal and MCP Hub, developers and AI agents discover APIs, MCP servers, [API workflows](#api-workflow), and documentation. Developers subscribe under a [subscription plan](#subscription-plan) and generate credentials in the portal. AI agents use machine-readable endpoints, such as `/llms.txt`, instead of the visual portal.
 
-The portal also provides API try-out, SDK and Postman collection generation, and visibility controls by role, organization, or tenant. It runs in Cloud or self-hosted, with multi-tenancy, in API-only, MCP-only, or combined mode. The Cloud documentation also calls the portal the API Platform Developer Portal.
+The portal also provides API try-out, SDK and Postman collection generation, and visibility controls by role, organization, or tenant. It runs in Cloud or self-hosted, with multi-tenancy, in API-only, MCP-only, or combined mode. The Cloud documentation also calls the portal the API Management Developer Portal.
 
 For more information, see the [API Portal overview](api-portal/1.0.0/overview.md).
 
 ### API Proxy
 
-In API Platform Cloud, an API Proxy fronts a backend API. The API Proxy secures, protects, and manages access to that backend API. An API Proxy can front an API in your organization or a third-party API.
+In API Management Cloud, an API Proxy fronts a backend API. The API Proxy secures, protects, and manages access to that backend API. An API Proxy can front an API in your organization or a third-party API.
 
 For more information, see the [Create API Proxy overview](cloud/create-api-proxy/overview.md).
 
@@ -117,7 +117,7 @@ Your gateways run in the data plane and process API traffic there, based on conf
 - Self-hosted, in a hybrid or self-managed deployment
 - A federated third-party gateway
 
-API Platform Cloud also distinguishes cloud data planes from private data planes. Cloud data planes use shared, multi-tenant infrastructure. Private data planes use dedicated infrastructure for a single organization.
+API Management Cloud also distinguishes cloud data planes from private data planes. Cloud data planes use shared, multi-tenant infrastructure. Private data planes use dedicated infrastructure for a single organization.
 
 For more information, see [Data planes](cloud/bijira-concepts/data-planes.md).
 
@@ -125,7 +125,7 @@ For more information, see [Data planes](cloud/bijira-concepts/data-planes.md).
 
 In a developer portal, consumers discover and subscribe to APIs. The term refers to different components:
 
-- **API Platform Cloud:** the Cloud documentation uses Developer Portal for its version of the [API Portal](#api-portal).
+- **API Management Cloud:** the Cloud documentation uses Developer Portal for its version of the [API Portal](#api-portal).
 - **Choreo API Manager:** API Manager includes its own Developer Portal in its self-hosted control plane.
 
 For more information, see [API Portal](#api-portal) and the [API Manager overview](api-manager/overview.md).
@@ -134,7 +134,7 @@ For more information, see [API Portal](#api-portal) and the [API Manager overvie
 
 ### Gateway federation
 
-Gateway federation brings APIs from external gateways under one API Platform control plane. You can discover those APIs, apply governance, and publish them to the Developer Portal.
+Gateway federation brings APIs from external gateways under one API Management control plane. You can discover those APIs, apply governance, and publish them to the Developer Portal.
 
 For more information, see the [gateway federation overview](cloud/federation/overview.md).
 
@@ -224,13 +224,13 @@ For more information, see [MCP proxy](ai-gateway/1.2.0/gateway-artifacts/mcp-pro
 
 ### MCP registry
 
-The MCP registry catalogs MCP servers so that clients can discover them. Each organization has its own registry. When you publish an MCP Proxy from AI Workspace, API Platform registers the MCP Proxy in the registry. AI clients query the registry through the MCP Registry API.
+The MCP registry catalogs MCP servers so that clients can discover them. Each organization has its own registry. When you publish an MCP Proxy from AI Workspace, API Management registers the MCP Proxy in the registry. AI clients query the registry through the MCP Registry API.
 
 For more information, see the [MCP registry overview](cloud/mcp-servers/mcp-registry.md).
 
 ### MCP Server
 
-In API Platform Cloud, an MCP Server exposes an API as MCP tools for AI agents. You create one from an HTTP backend or from an API Proxy.
+In API Management Cloud, an MCP Server exposes an API as MCP tools for AI agents. You create one from an HTTP backend or from an API Proxy.
 
 For more information, see [Design and publish MCP servers](cloud/mcp-servers/design-mcp-servers.md).
 
@@ -244,7 +244,7 @@ For more information, see the [MCP proxies overview](ai-workspace/1.0.0/mcp-prox
 
 ### Organization
 
-An organization groups users and their resources in a top-level container. In API Platform Cloud, every user belongs to an organization. Users and resources in one organization can't access another organization unless someone invites those users.
+An organization groups users and their resources in a top-level container. In API Management Cloud, every user belongs to an organization. Users and resources in one organization can't access another organization unless someone invites those users.
 
 For more information, see [Organizations](cloud/bijira-concepts/organization.md).
 
@@ -264,7 +264,7 @@ For more information, see the [Policy Hub overview](policy-hub/overview.md).
 
 ### Project
 
-A project groups API Proxies and MCP Servers in API Platform Cloud. The components in a project typically deliver one business capability together. Each project runs in its own Kubernetes namespace, separate from other projects.
+A project groups API Proxies and MCP Servers in API Management Cloud. The components in a project typically deliver one business capability together. Each project runs in its own Kubernetes namespace, separate from other projects.
 
 For more information, see [Projects](cloud/bijira-concepts/project.md).
 
@@ -272,7 +272,7 @@ For more information, see [Projects](cloud/bijira-concepts/project.md).
 
 ### Self-Hosted Gateway
 
-A Self-Hosted Gateway is an API Gateway or AI Gateway that runs in your own infrastructure. The API Platform Cloud control plane still manages the gateway centrally. When you add a Self-Hosted Gateway in the API Platform Console, you choose the gateway type. Self-Hosted Gateways make up the data plane in a [hybrid deployment](#hybrid-deployment).
+A Self-Hosted Gateway is an API Gateway or AI Gateway that runs in your own infrastructure. The API Management Cloud control plane still manages the gateway centrally. When you add a Self-Hosted Gateway in the API Management Console, you choose the gateway type. Self-Hosted Gateways make up the data plane in a [hybrid deployment](#hybrid-deployment).
 
 In a self-managed deployment, gateways also run in your infrastructure, but they connect to a self-hosted control plane, such as a self-hosted [AI Workspace](#ai-workspace).
 

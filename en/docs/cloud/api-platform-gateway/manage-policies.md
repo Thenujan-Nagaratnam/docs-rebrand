@@ -1,6 +1,6 @@
 ---
 title: "Add and manage policies on the Self-Hosted Gateway"
-description: "Attach, configure, and deploy policies on API proxies running on the API Platform Self-Hosted Gateway."
+description: "Attach, configure, and deploy policies on API proxies running on the API Management Self-Hosted Gateway."
 canonical_url: https://wso2.com/api-platform/docs/cloud/api-platform-gateway/manage-policies/
 md_url: https://wso2.com/api-platform/docs/cloud/api-platform-gateway/manage-policies.md
 tags:
@@ -15,17 +15,17 @@ content_type: "how-to"
 
 # Adding and Managing Policies
 
-This guide explains how to add and manage policies for your Self-Hosted Gateway using API Platform's unified control plane.
+This guide explains how to add and manage policies for your Self-Hosted Gateway using API Management's unified control plane.
 
 ## Overview
 
-Policies allow you to enforce security, rate limiting, transformation, and other governance requirements on your APIs. With the Self-Hosted Gateway, you manage policies centrally through API Platform's Policy Hub, and they are automatically synchronized to your gateway.
+Policies allow you to enforce security, rate limiting, transformation, and other governance requirements on your APIs. With the Self-Hosted Gateway, you manage policies centrally through API Management's Policy Hub, and they are automatically synchronized to your gateway.
 
 ## Adding Policies to an API
 
 To add policies to an API deployed on your Self-Hosted Gateway:
 
-1. Sign in to the [API Platform Console](https://console.bijira.dev).
+1. Sign in to the [API Management Console](https://console.bijira.dev).
 2. Select your organization and project.
 3. Navigate to the API proxy you want to configure.
 4. Click **Develop** in the left navigation, then select **Policies**.
@@ -50,7 +50,7 @@ To add policies to an API deployed on your Self-Hosted Gateway:
 
 ## Available Policy Types
 
-Navigate to [API Platform Policy Hub](https://wso2.com/api-platform/policy-hub/) to discover available policies.
+Navigate to [API Management Policy Hub](https://wso2.com/api-platform/policy-hub/) to discover available policies.
 
 ## What's Next?
 

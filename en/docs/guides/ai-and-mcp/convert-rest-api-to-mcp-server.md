@@ -28,7 +28,7 @@ This guide shows you how to expose an existing REST API as a governed MCP server
 
 Before you start, here are the Choreo API Management terms this guide uses:
 
-**Choreo API Management** is the platform you'll use to create and manage your MCP server. The API Platform Console at [console.bijira.dev](https://console.bijira.dev) is the web interface where you do this work.
+**Choreo API Management** is the platform you'll use to create and manage your MCP server. The API Management Console at [console.bijira.dev](https://console.bijira.dev) is the web interface where you do this work.
 
 **MCP server** is the logical API resource you create in Choreo API Management. It wraps your REST API and exposes it as a set of tools that AI clients can call.
 
@@ -86,7 +86,7 @@ Claude Desktop only supports local stdio servers. mcp-remote runs locally and br
 
 ## Step 1: Create an Organization and Project
 
-Go to the [API Platform Console](https://console.bijira.dev) and sign in with your Google, GitHub, or Microsoft account.
+Go to the [API Management Console](https://console.bijira.dev) and sign in with your Google, GitHub, or Microsoft account.
 
 If this is your first time signing in, you'll be prompted to create an organization. Enter `sampleorganization` as the name, accept the privacy policy and terms of use, and click **Create**.
 

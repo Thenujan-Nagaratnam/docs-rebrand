@@ -18,8 +18,8 @@ AI-powered branding simplifies the process of customizing your organization's De
 
 ## Prerequisites
 
-- If you're signing in to the API Platform Console for the first time, create an organization:
-    1. Go to [API Platform Console](https://console.bijira.dev/) and sign in using your preferred method.
+- If you're signing in to the API Management Console for the first time, create an organization:
+    1. Go to [API Management Console](https://console.bijira.dev/) and sign in using your preferred method.
     2. Enter a unique organization name. For example, `TestingOrg`.
     3. Read and accept the privacy policy and terms of use.
     4. Click **Create**.
@@ -57,7 +57,7 @@ Go through the following steps to customize the theme of the Devportal with AI.
 
 6. Go to `Developer portal` to see the changes.
 
-    ![API Platform console header showing the Developer Portal button highlighted next to the Upgrade button](../../assets/img/devportal/view_devportal.png)
+    ![API Management console header showing the Developer Portal button highlighted next to the Upgrade button](../../assets/img/devportal/view_devportal.png)
 
     The finalized view will be as follows:
 

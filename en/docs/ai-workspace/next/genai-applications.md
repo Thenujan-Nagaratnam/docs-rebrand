@@ -55,7 +55,7 @@ The same application can have multiple API keys mapped to it. This is useful whe
 
 ## Create a GenAI application
 
-1. Navigate to **AI Workspace** in your API Platform dashboard.
+1. Navigate to **AI Workspace** in your API Management dashboard.
 2. Open **GenAI Applications** from the left navigation menu.
 3. Click **+ Create Application**.
 4. Provide the application details:

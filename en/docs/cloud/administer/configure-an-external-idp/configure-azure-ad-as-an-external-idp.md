@@ -1,6 +1,6 @@
 ---
 title: "Configure Azure AD as an external key manager"
-description: "Connect Microsoft Azure Active Directory (Azure AD) to API Platform and the Developer Portal to manage API access control with scopes."
+description: "Connect Microsoft Azure Active Directory (Azure AD) to API Management and the Developer Portal to manage API access control with scopes."
 canonical_url: https://wso2.com/api-platform/docs/cloud/administer/configure-an-external-idp/configure-azure-ad-as-an-external-idp/
 md_url: https://wso2.com/api-platform/docs/cloud/administer/configure-an-external-idp/configure-azure-ad-as-an-external-idp.md
 tags:
@@ -15,20 +15,20 @@ content_type: "how-to"
 
 # Configure Azure Active Directory (Azure AD) as an External Key Manager
 
-In organizations leveraging Microsoft Azure Active Directory (Azure AD) as a key manager, integrating it with API Platform offers powerful API access control. This control hinges on the use of API scopes. That is, it enables the restriction of access to a designated group of users. This document guide you step-by-step to configure Azure AD as your external key manager.
+In organizations leveraging Microsoft Azure Active Directory (Azure AD) as a key manager, integrating it with API Management offers powerful API access control. This control hinges on the use of API scopes. That is, it enables the restriction of access to a designated group of users. This document guide you step-by-step to configure Azure AD as your external key manager.
 
 ## Prerequisites
 
 Before you try out this guide, be sure you have the following:
 
 - An Azure Active Directory account:  If you don’t already have one,  setup an Azure Active Directory account at [https://azure.microsoft.com/en-gb/](https://azure.microsoft.com/en-gb/).
-- Administrator rights to your API Platform organization: You need this to configure the Azure AD account in your organization.
+- Administrator rights to your API Management organization: You need this to configure the Azure AD account in your organization.
 
-## Step 1: Add Azure Active Directory as an external key manager in API Platform
+## Step 1: Add Azure Active Directory as an external key manager in API Management
 
-Follow the steps below to add Azure AD as a key manager in API Platform:
+Follow the steps below to add Azure AD as a key manager in API Management:
 
-1. Sign in to the API Platform Console at [https://console.bijira.dev/](https://console.bijira.dev).
+1. Sign in to the API Management Console at [https://console.bijira.dev/](https://console.bijira.dev).
 2. In the left navigation menu, click **Settings**.
 3. In the header, click the **Organization** list. This will open the organization level settings page.
 4. On the **Key Managers** tab, click **+ Key Manager**.
@@ -58,19 +58,19 @@ Follow the steps below to add Azure AD as a key manager in API Platform:
 
 11. Click **Add**.
 
-Now you have configured Azure AD as an external key manager in API Platform.
+Now you have configured Azure AD as an external key manager in API Management.
 
 ![Key Managers list showing Bijira Built-in STS and newly added external-azure-km entries](../../../assets/img/administer/settings/external-km/add_external_km_azure_list.png)
 
-## Step 2: Add Azure AD as an external key manager in API Platform Developer Portal
+## Step 2: Add Azure AD as an external key manager in API Management Developer Portal
 
-Once the Azure AD is configured as an external key manager in API Platform, it is necessary to configure it in the API Platform Developer Portal as well. For that, follow the steps below.
+Once the Azure AD is configured as an external key manager in API Management, it is necessary to configure it in the API Management Developer Portal as well. For that, follow the steps below.
 
-1. In the left navigation menu of the API Platform Console, click **Admin** and then click **Settings**.
-2. Click the **Developer Portal** tab, then click the **Key Managers** tab. This page will list all the key managers available in API Platform.
+1. In the left navigation menu of the API Management Console, click **Admin** and then click **Settings**.
+2. Click the **Developer Portal** tab, then click the **Key Managers** tab. This page will list all the key managers available in API Management.
 3. Select the key manager you configured at [Step 1](#step-1-add-azure-active-directory-as-an-external-key-manager-in-api-platform).
 4. Click **Save**.
 
-Now you have configured Azure AD as an external key manager in API Platform Developer Portal as well.
+Now you have configured Azure AD as an external key manager in API Management Developer Portal as well.
 
 ![Developer Portal Key Managers tab with external-azure-km selected and Save button](../../../assets/img/administer/settings/external-km/add_external_km_azure_devportal.png)

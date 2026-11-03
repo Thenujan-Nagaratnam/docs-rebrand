@@ -1,6 +1,6 @@
 ---
 title: "Manage environments"
-description: "Create and delete development and production environments for your organization's data planes in API Platform."
+description: "Create and delete development and production environments for your organization's data planes in API Management."
 canonical_url: https://wso2.com/api-platform/docs/cloud/administer/manage-environments/manage-environments/
 md_url: https://wso2.com/api-platform/docs/cloud/administer/manage-environments/manage-environments.md
 tags:
@@ -22,8 +22,8 @@ The environments are listed in the order of deployment and promotion. The initia
 
 To create a new environment, follow the steps given below:
 
-1. Sign in to [API Platform](https://console.bijira.dev/).
-2. In the API Platform Console, go to the top navigation menu and click **Organization**. Then select your organization.
+1. Sign in to [API Management](https://console.bijira.dev/).
+2. In the API Management Console, go to the top navigation menu and click **Organization**. Then select your organization.
 3. In the left navigation menu, click **Admin** and then click **Environments**.
 4. On the **Environments** page, click **Create** and specify the following details to create a new environment:
 
@@ -39,7 +39,7 @@ To create a new environment, follow the steps given below:
 ![Create Environment form with Name, Data Plane, DNS Prefix fields, generated DNS URL preview, and Mark as Production checkbox](../../../assets/img/administer/settings/add-environment.png)
 
 !!!tip
-     In API Platform, you can have multiple non-production and production environments. To work in a production environment, you must have privileged permissions to access and deploy to production environments.
+     In API Management, you can have multiple non-production and production environments. To work in a production environment, you must have privileged permissions to access and deploy to production environments.
 
 ## Delete an environment
 
@@ -48,8 +48,8 @@ To delete an environment, follow the steps given below:
 !!! warning
     Environment deletion is a permanent, non-reversible operation.
 
-1. Sign in to [API Platform](https://console.bijira.dev/).
-2. In the API Platform Console, go to the top navigation menu and click **Organization**. Then select your organization.
+1. Sign in to [API Management](https://console.bijira.dev/).
+2. In the API Management Console, go to the top navigation menu and click **Organization**. Then select your organization.
 3. In the left navigation menu, click **Admin** and then click **Environments**.
 4. In the **Environments** list, click the delete icon corresponding to the environment you want to delete. This displays a confirmation dialog with details on the impact of deletion.
 5. Review the details, then type the environment name to confirm the deletion.

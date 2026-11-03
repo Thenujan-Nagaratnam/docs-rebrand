@@ -22,7 +22,7 @@ This guide covers common issues you may encounter when deploying and operating t
 
 **Symptoms:**
 
-- Gateway status shows as "Disconnected" in API Platform Console
+- Gateway status shows as "Disconnected" in API Management Console
 - Logs show connection timeout or refused errors
 
 **Solutions:**
@@ -104,7 +104,7 @@ This guide covers common issues you may encounter when deploying and operating t
 
 1. **Verify token is correct:**
 
-   Copy the token again from API Platform Console without any extra spaces or characters.
+   Copy the token again from API Management Console without any extra spaces or characters.
 
 2. **Check token hasn't expired:**
 
@@ -136,7 +136,7 @@ This guide covers common issues you may encounter when deploying and operating t
 
 **Solutions:**
 
-1. Generate a new token in API Platform Console.
+1. Generate a new token in API Management Console.
 2. Update the gateway configuration.
 3. Restart the gateway.
 
@@ -289,7 +289,7 @@ This guide covers common issues you may encounter when deploying and operating t
 
 2. **Force policy resync:**
 
-   In API Platform Console, go to **Settings** > **Event Gateways** > **Sync Policies**.
+   In API Management Console, go to **Settings** > **Event Gateways** > **Sync Policies**.
 
 3. **Review gateway logs for sync errors:**
 
@@ -313,7 +313,7 @@ This guide covers common issues you may encounter when deploying and operating t
 
 2. Check for overlapping scopes in policy definitions.
 
-3. Use the policy simulation tool in API Platform Console.
+3. Use the policy simulation tool in API Management Console.
 
 ## Performance Issues
 
@@ -406,7 +406,7 @@ This guide covers common issues you may encounter when deploying and operating t
 
 1. **Verify API deployment:**
 
-   Check if the API is deployed to this gateway in API Platform Console.
+   Check if the API is deployed to this gateway in API Management Console.
 
 2. **Check configuration sync:**
 
@@ -498,7 +498,7 @@ When opening a support request, collect:
 If you cannot resolve an issue using this guide:
 
 1. **Check the documentation:** Review the relevant deployment and configuration guides.
-2. **Search known issues:** Check the API Platform status page and release notes.
+2. **Search known issues:** Check the API Management status page and release notes.
 3. **Contact support:** Open a support ticket with diagnostic information.
 
 ## What's Next?

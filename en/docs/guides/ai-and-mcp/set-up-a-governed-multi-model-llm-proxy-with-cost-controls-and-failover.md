@@ -25,7 +25,7 @@ This guide shows you how to set up a single governed LLM proxy that distributes 
 
 Before you start, here are the Choreo API Management terms this guide uses:
 
-**AI Workspace** is the section of the API Platform Console where you manage AI-specific resources — LLM providers, LLM proxies, MCP proxies and policies.
+**AI Workspace** is the section of the API Management Console where you manage AI-specific resources — LLM providers, LLM proxies, MCP proxies and policies.
 
 **LLM provider** is a connection to an external AI service such as OpenAI, Azure OpenAI, or Anthropic. You configure credentials once, and the AI Workspace manages authentication from that point on. Providers can also enforce guardrails and AI policies at the organization level, giving administrators centralized control.
 
@@ -78,7 +78,7 @@ All three teams use the same proxy endpoint. The proxy enforces each team's toke
 ---
 ## Step 1: Create an organization and project
 
-Go to the [API Platform Console](https://console.bijira.dev) and sign in with your Google, GitHub, or Microsoft account.
+Go to the [API Management Console](https://console.bijira.dev) and sign in with your Google, GitHub, or Microsoft account.
 
 If this is your first time signing in, you'll be prompted to create an organization. Enter `sampleorganization` as the name, accept the privacy policy and terms of use, and click **Create**.
 
@@ -158,7 +158,7 @@ vector_db_provider_ttl = 3600
 
 Before creating the proxy, you must register each provider's credentials in the AI Workspace. The proxy uses these credentials to authenticate with providers — your applications should never handle provider API keys directly.
 
-On the API Platform landing page, click **AI Workspace**. 
+On the API Management landing page, click **AI Workspace**. 
 
 **Add OpenAI:**
 
@@ -381,7 +381,7 @@ curl -k -v -X POST https://<YOUR-GATEWAY-HOST>/openai/responses \
 
 **View analytics:**
 
-After your first request, navigate to **Monitor and Insights** in the **API Platform Console** to view token consumption, request volume, and per-model usage for this proxy.
+After your first request, navigate to **Monitor and Insights** in the **API Management Console** to view token consumption, request volume, and per-model usage for this proxy.
 
 
 ---

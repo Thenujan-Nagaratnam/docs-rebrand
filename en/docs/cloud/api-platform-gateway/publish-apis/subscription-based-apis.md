@@ -15,7 +15,7 @@ content_type: "how-to"
 
 # Subscription-based APIs
 
-A **subscription-based** API is a published API proxy that has one or more **subscription plans** assigned. Subscription plans define quotas, rate limits, and related controls at the organization level. When consumers use the API Platform Developer Portal, they choose an API, subscribe to the API with a plan, and generate Subscription Token according to your plan rules.
+A **subscription-based** API is a published API proxy that has one or more **subscription plans** assigned. Subscription plans define quotas, rate limits, and related controls at the organization level. When consumers use the API Management Developer Portal, they choose an API, subscribe to the API with a plan, and generate Subscription Token according to your plan rules.
 
 This model fits APIs where you need tiered access, usage limits, or clear commercial separation between consumer applications.
 
@@ -26,7 +26,7 @@ This model fits APIs where you need tiered access, usage limits, or clear commer
 
 ## Assign subscription plans to the API
 
-1. Sign in to the [API Platform Console](https://console.bijira.dev/).
+1. Sign in to the [API Management Console](https://console.bijira.dev/).
 2. Select the project and the API proxy.
 3. Go to **Manage** → **Monetize**.
 4. Enable the **Subscription Plan Status** toggle for each plan you want to offer for this API by toggling **Enabled** field.
@@ -76,7 +76,7 @@ For detailed steps and field behavior, see [Assign Subscription Plans to APIs](.
 
 1. Navigate to Developer Portal by clicking **Developer Portal**.
 
-    ![API Platform Console header showing AI Workspace and Developer Portal navigation buttons](../../../assets/img/api-platform-gateway/subscriptions/navigate-devportal.png)
+    ![API Management Console header showing AI Workspace and Developer Portal navigation buttons](../../../assets/img/api-platform-gateway/subscriptions/navigate-devportal.png)
 
 2. Consumers can find the API in the Developer Portal by going to **APIs**.
 3. Select the API and click **Subscribe**.

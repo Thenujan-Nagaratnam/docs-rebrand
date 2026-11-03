@@ -1,6 +1,6 @@
 ---
 title: "Logs overview"
-description: "View runtime and audit logs in API Platform to monitor API proxy activity and user actions while preserving data privacy."
+description: "View runtime and audit logs in API Management to monitor API proxy activity and user actions while preserving data privacy."
 canonical_url: https://wso2.com/api-platform/docs/cloud/monitoring-and-insights/logs/overview/
 md_url: https://wso2.com/api-platform/docs/cloud/monitoring-and-insights/logs/overview.md
 tags:
@@ -14,7 +14,7 @@ content_type: "overview"
 
 # Logs
 
-The unified log view in API Platform allows you to view runtime and audit logs to gain API Proxy and user insights while ensuring data privacy. API Platform provides real-time insights through live logs and allows you to view historical logs for insights into the past. 
+The unified log view in API Management allows you to view runtime and audit logs to gain API Proxy and user insights while ensuring data privacy. API Management provides real-time insights through live logs and allows you to view historical logs for insights into the past. 
 
 You also have the flexibility to define a required time range to view relevant log entries, where an intuitive scrolling capability facilitates easy viewing of appropriate logs within the selected time frame. The log view also provides advanced filtering capabilities that allow you to efficiently navigate through appropriate logs to expedite troubleshooting in distributed environments.
 

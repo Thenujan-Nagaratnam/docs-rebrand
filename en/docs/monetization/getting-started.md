@@ -1,6 +1,6 @@
 ---
 title: "Connect Stripe"
-description: "Connect your Stripe account to API Platform to enable paid subscription plans and billing for your APIs."
+description: "Connect your Stripe account to API Management to enable paid subscription plans and billing for your APIs."
 canonical_url: https://wso2.com/api-platform/docs/monetization/getting-started/
 md_url: https://wso2.com/api-platform/docs/monetization/getting-started.md
 tags:
@@ -14,7 +14,7 @@ content_type: "how-to"
 
 # Connect Stripe
 
-To enable API monetization, you need to connect your Stripe account to API Platform. Once connected, API Platform creates Stripe products, prices, customers, and subscriptions on your behalf, and reports usage to Stripe for billing.
+To enable API monetization, you need to connect your Stripe account to API Management. Once connected, API Management creates Stripe products, prices, customers, and subscriptions on your behalf, and reports usage to Stripe for billing.
 
 ---
 
@@ -23,7 +23,7 @@ To enable API monetization, you need to connect your Stripe account to API Platf
 Before you begin, ensure you have:
 
 - An active [Stripe](https://stripe.com/) account
-- Admin access to your API Platform organization
+- Admin access to your API Management organization
 - Your Stripe **Publishable Key** and a **Secret Key** (available in the Stripe Dashboard under **Developers > API Keys**. For more details, see the [Stripe API keys documentation](https://docs.stripe.com/keys)).
 
     You can use either of the following options for the secret key:
@@ -64,8 +64,8 @@ Before you begin, ensure you have:
 
 ## Add Stripe Credentials
 
-1. Sign in to the [API Platform Console](https://console.bijira.dev/).
-2. In the API Platform Console header, go to the **Organization** list and select your organization.
+1. Sign in to the [API Management Console](https://console.bijira.dev/).
+2. In the API Management Console header, go to the **Organization** list and select your organization.
 3. In the left navigation menu, click **Admin** and then click **Settings**. This opens the organization-level settings page.
 4. Click the **Credentials** tab.
 5. Click the **Stripe Credentials** sub-tab.
@@ -79,7 +79,7 @@ Before you begin, ensure you have:
 
 8. Click **Save**.
 
-Once saved, API Platform is connected to your Stripe account and you can start monetizing your APIs.
+Once saved, API Management is connected to your Stripe account and you can start monetizing your APIs.
 
 ---
 

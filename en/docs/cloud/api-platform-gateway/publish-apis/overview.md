@@ -1,6 +1,6 @@
 ---
 title: "Publish APIs on the Self-Hosted Gateway"
-description: "Compare subscription-based and subscription-less approaches for publishing APIs deployed on the API Platform Self-Hosted Gateway."
+description: "Compare subscription-based and subscription-less approaches for publishing APIs deployed on the API Management Self-Hosted Gateway."
 canonical_url: https://wso2.com/api-platform/docs/cloud/api-platform-gateway/publish-apis/overview/
 md_url: https://wso2.com/api-platform/docs/cloud/api-platform-gateway/publish-apis/overview.md
 tags:
@@ -15,7 +15,7 @@ content_type: "overview"
 
 # Publish APIs on a Self-Hosted Gateway
 
-After you create and deploy an API proxy to a **Self-Hosted Gateway**, you can make consumers aware of it by moving the API through the lifecycle and publishing it. Publishing updates the API lifecycle to **Published** so it can appear in the API Platform Developer Portal and be invoked according to how access is configured.
+After you create and deploy an API proxy to a **Self-Hosted Gateway**, you can make consumers aware of it by moving the API through the lifecycle and publishing it. Publishing updates the API lifecycle to **Published** so it can appear in the API Management Developer Portal and be invoked according to how access is configured.
 
 This section describes two ways to expose published APIs:
 
