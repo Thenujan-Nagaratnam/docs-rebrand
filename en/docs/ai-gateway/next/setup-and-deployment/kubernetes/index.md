@@ -12,13 +12,13 @@ last_updated: 2026-10-21
 content_type: "overview"
 ---
 
-# API Platform Kubernetes Gateway (V2.0.0)
+# Choreo Kubernetes Gateway (V2.0.0)
 
 API Platform Gateway is the latest evolution of the WSO2 Kubernetes gateway(APK) experience.  
 If you are coming from APK `1.3.0`, treat this as the successor track with a broader API Platform integration model and improved Kubernetes-native workflows.
 
 - Previous generation (reference): [APK 1.3.0 docs](https://apk.docs.wso2.com/en/latest/)
-- Current generation: API Platform Kubernetes Gateway V2.0.0 (this documentation set)
+- Current generation: Choreo Kubernetes Gateway V2.0.0 (this documentation set)
 
 ## What Is New in V2.0.0
 
@@ -29,7 +29,7 @@ If you are coming from APK `1.3.0`, treat this as the successor track with a bro
   - Kubernetes Gateway API (`GatewayClass`, `Gateway`, `HTTPRoute`, optional `APIPolicy`)
 - Improved extensibility for policies and secret/config-based parameter references.
 
-## Benefits of API Platform Kubernetes Gateway V2.0.0
+## Benefits of Choreo Kubernetes Gateway V2.0.0
 
 ### Unified API Platform Model
 
@@ -92,7 +92,7 @@ Use this mode when you want operator-managed lifecycle, declarative resources, a
 
 ## Policy Configuration
 
-API Platform Kubernetes Gateway V2.0.0 supports attaching policies to APIs deployed in either mode. Policies control request/response mediation, rate limiting, authentication, and other gateway behaviors.
+Choreo Kubernetes Gateway V2.0.0 supports attaching policies to APIs deployed in either mode. Policies control request/response mediation, rate limiting, authentication, and other gateway behaviors.
 
 For a full reference on available policies and how to configure them, see [Policy Configuration Overview](https://wso2.com/api-platform/docs/api-gateway/policies/overview/).
 

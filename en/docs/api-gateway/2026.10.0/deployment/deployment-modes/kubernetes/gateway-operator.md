@@ -23,7 +23,7 @@ Use this mode when you need:
 - GitOps-friendly CRD workflows.
 - A unified control surface for both API Platform CRDs and Kubernetes Gateway API resources.
 
-For mode comparison and overall context, see [API Platform Kubernetes Gateway overview](./overview.md).
+For mode comparison and overall context, see [Choreo Kubernetes Gateway overview](./overview.md).
 
 ## Overview
 
