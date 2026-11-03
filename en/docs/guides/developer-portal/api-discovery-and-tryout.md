@@ -53,7 +53,7 @@ In this guide, you will walk through a scenario where a developer new to a team 
                               [Orders API backend]
 ```
 
-The diagram shows how a new developer uses the WSO2 Developer Portal to discover APIs, obtain credentials, and subscribe to APIs, then makes authenticated and rate-limited API calls through the Choreo API Gateway to the backend services.
+The diagram shows how a new developer uses the Choreo Developer Portal to discover APIs, obtain credentials, and subscribe to APIs, then makes authenticated and rate-limited API calls through the Choreo API Gateway to the backend services.
 
 ## Step 1: Navigate to the Developer Portal and search for the Orders API
 
