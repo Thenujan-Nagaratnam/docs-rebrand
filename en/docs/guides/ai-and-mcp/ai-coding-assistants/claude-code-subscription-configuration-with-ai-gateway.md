@@ -16,7 +16,7 @@ content_type: "how-to"
 
 # Configuring Claude Code with AI Gateway using a Claude subscription
 
-This guide explains how to route Claude Code requests through Choreo API Management when your organization pays for Claude through a Claude Team or Claude Enterprise subscription rather than through Anthropic API keys.
+This guide explains how to route Claude Code requests through the Choreo AI Gateway when your organization pays for Claude through a Claude Team or Claude Enterprise subscription rather than through Anthropic API keys.
 
 In this setup, Claude Code keeps its standard subscription login. The AI Gateway adds an independent layer of enterprise authentication on a custom header, and then applies governance policies before the request reaches Anthropic. Every request therefore carries two credentials:
 
@@ -281,7 +281,7 @@ After setting the required environment variables, run Claude Code:
 claude
 ```
 
-Claude Code sends requests through Choreo API Management instead of directly calling Anthropic, and the request draws on the organization's Claude subscription.
+Claude Code sends requests through the Choreo AI Gateway instead of directly calling Anthropic, and the request draws on the organization's Claude subscription.
 
 ## Use case examples
 
@@ -289,7 +289,7 @@ Claude Code sends requests through Choreo API Management instead of directly cal
 
 By routing Claude Code requests through the Choreo AI Gateway, you automatically gain access to built-in analytics and reporting capabilities.
 
-Choreo Labs provides integrated analytics, powered by Moesif, and also supports integration with external tools such as the ELK stack (**Elasticsearch**, **Logstash**, **Kibana**) and Choreo Analytics.
+Choreo API Management provides integrated analytics, powered by Moesif, and also supports integration with external tools such as the ELK stack (**Elasticsearch**, **Logstash**, **Kibana**) and Choreo Analytics.
 
 Because the authentication policy identifies the developer behind every request, these reports break usage down per user rather than per shared credential. That shows how a single subscription is consumed across teams.
 

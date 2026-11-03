@@ -34,7 +34,7 @@ To follow this guide, you need to satisfy the following prerequisites:
 
 ## Step 1: Create an application in API Management and enable external key manager authentication
 
-Follow the steps below to consume the API Management API and use an external key manager for authentication:
+Follow the steps below to consume the API and use an external key manager for authentication:
 
 1. Sign in to your organization in the API Management Developer Portal at [https://devportal.bijira.dev](https://devportal.bijira.dev).
 2. Click **Applications**, and then click **+Create**.
@@ -53,7 +53,7 @@ Follow the steps below to consume the API Management API and use an external key
 10. You can click on the **Instructions** to view instructions to generate an access token.
 11. Click **Subscribe to more APIs** button to explore the APIs and subscribe them through the application.
 
-## Step 2: Invoke the API Management API
+## Step 2: Invoke the API
 
 1. On the API Management Developer Portal, go to your application. 
 2. On the top of the page, under **OAuth2**, click **View** to see the **Token Endpoint** URL.

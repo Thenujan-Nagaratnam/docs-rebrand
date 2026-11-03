@@ -15,9 +15,9 @@ content_type: "how-to"
 
 # Configuring Google Gemini CLI with AI Gateway
 
-This guide explains how to configure Google Gemini CLI to send requests through Choreo API Management using an AI Gateway, a Gemini LLM provider, and an App LLM Proxy.
+This guide explains how to configure Google Gemini CLI to send requests through the Choreo AI Gateway, using a Gemini LLM provider and an App LLM Proxy.
 
-By routing requests through Choreo API Management instead of invoking Google Gemini directly, you can apply security, traffic control, and governance policies such as guardrails, rate limiting, analytics, and monitoring. The Gateway acts as an intermediary, forwarding requests from Google Gemini CLI to Google Gemini while enforcing these controls.
+By routing requests through the Choreo AI Gateway instead of invoking Google Gemini directly, you can apply security, traffic control, and governance policies such as guardrails, rate limiting, analytics, and monitoring. The Gateway acts as an intermediary, forwarding requests from Google Gemini CLI to Google Gemini while enforcing these controls.
 
 ---
 
@@ -98,7 +98,7 @@ The Gemini LLM provider is now deployed to the selected AI Gateway.
 
 ## Step 3: Create and Deploy an App LLM Proxy
 
-The App LLM Proxy is the endpoint that Google Gemini CLI will invoke through Choreo API Management.
+The App LLM Proxy is the endpoint that Google Gemini CLI will invoke through the Choreo AI Gateway.
 
 1. Click **Back to Service Provider** to return to the Gemini provider overview page.
 
@@ -231,7 +231,7 @@ After setting the required environment variables, run Gemini CLI:
 gemini
 ```
 
-Google Gemini CLI will now send requests through Choreo API Management instead of directly calling the Gemini API.
+Google Gemini CLI will now send requests through the Choreo AI Gateway instead of directly calling the Gemini API.
 
 ---
 
@@ -241,7 +241,7 @@ Google Gemini CLI will now send requests through Choreo API Management instead o
 
 By routing Gemini CLI requests through the Choreo API Manager AI Gateway, you automatically gain access to built-in analytics and reporting capabilities.
 
-Choreo Labs provides integrated analytics, powered by Moesif, and also supports integration with external tools such as the ELK stack (**Elasticsearch**, **Logstash**, **Kibana**) and Choreo Analytics.
+Choreo API Management provides integrated analytics, powered by Moesif, and also supports integration with external tools such as the ELK stack (**Elasticsearch**, **Logstash**, **Kibana**) and Choreo Analytics.
 
 The following example shows Moesif being used to view analytics.  
 

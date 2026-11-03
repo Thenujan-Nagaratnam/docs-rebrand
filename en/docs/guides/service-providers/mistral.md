@@ -120,7 +120,7 @@ Routing, token limits, cost control, and the gateway's other policies work the s
 
 Choreo API Management and Mistral AI split the work like this:
 
-| Scenario | Choreo role | Mistral role | Runtime traffic |
+| Scenario | Choreo API Management role | Mistral role | Runtime traffic |
 | --- | --- | --- | --- |
 | Applications calling Mistral models | Proxies and governs LLM requests | Hosts the models | Goes through Choreo AI Gateway to Mistral |
 | Semantic caching and guardrails | Runs the cache or guardrail policy | Returns embeddings for each prompt | The gateway calls the Mistral embeddings API alongside each request |

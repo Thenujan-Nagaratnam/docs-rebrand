@@ -40,7 +40,7 @@ The header router does two things. It sets the selected provider as the upstream
 
 ## Policy reference
 
-This policy is documented in the [Policy Hub](https://wso2.com/api-platform/policy-hub), the versioned reference for every API Management policy. See [LLM Header Router](https://wso2.com/api-platform/policy-hub/policies/llm-header-router) for its complete configuration.
+This policy is documented in the [Policy Hub](https://wso2.com/api-platform/policy-hub), the versioned reference for every gateway policy. See [LLM Header Router](https://wso2.com/api-platform/policy-hub/policies/llm-header-router) for its complete configuration.
 
 ## Related topics
 

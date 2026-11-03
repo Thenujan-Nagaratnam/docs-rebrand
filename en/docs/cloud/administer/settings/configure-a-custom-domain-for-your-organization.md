@@ -45,7 +45,7 @@ To add a custom domain for your organization, follow the steps given below:
         !!! tip
             In this context:
 
-                - The **API** entity type represents API Management API Proxies exposed via an endpoint.
+                - The **API** entity type represents API proxies in API Management that are exposed through an endpoint.
 
 7.  Take a look at the generated CNAME target value displayed and create a DNS record associating the domain name to the CNAME target value with your DNS provider.
 

@@ -12,7 +12,7 @@ For each API request, a digitally signed JWT is carried to the backend service i
 
 `{token header}.{claims list}.{signature}`
 
-When a request goes through API Management, the backend JWT is appended as the `X-JWT-Assertion` header in the outgoing message. The backend service fetches the JWT and retrieves the required information about the user, application, or token.
+When a request goes through the gateway, the backend JWT is appended as the `X-JWT-Assertion` header in the outgoing message. The backend service fetches the JWT and retrieves the required information about the user, application, or token.
 
 ## Claims
 

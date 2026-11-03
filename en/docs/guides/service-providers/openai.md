@@ -109,7 +109,7 @@ Routing, token limits, cost control, and the gateway's other policies work the s
 
 Choreo API Management and OpenAI split the work like this:
 
-| Scenario | Choreo role | OpenAI role | Runtime traffic |
+| Scenario | Choreo API Management role | OpenAI role | Runtime traffic |
 | --- | --- | --- | --- |
 | Codex CLI through AI Gateway | Authenticates developers and applies guardrails, rate limits, and analytics | Hosts the models and bills the API key | Goes through Choreo AI Gateway to OpenAI |
 | Applications calling OpenAI models | Proxies and governs LLM requests | Hosts the models | Goes through Choreo AI Gateway to OpenAI |

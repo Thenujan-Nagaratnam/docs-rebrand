@@ -43,7 +43,7 @@ In this guide, you will walk through a scenario where a developer new to a team 
                |                    |
                v                    v
 +-------------------------+   +---------------------------------------------+
-|  Choreo DEVELOPER PORTAL |  |  Choreo API GATEWAY                         |
+| Choreo DEVELOPER PORTAL |   |  Choreo API GATEWAY                         |
 |     catalog · docs      |   |  API key · subscription token · rate limit  |
 |                         |   |                                             |
 +-------------------------+   +---------------------------------------------+

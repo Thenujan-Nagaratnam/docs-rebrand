@@ -332,7 +332,7 @@ after one second. Don't loop without delays.
 ![Animation showing CLAUDE.md briefing file created with API access rules and usage instructions](../../assets/img/guides/ai-and-mcp/s2/claude-project-completion.gif){.cInlineImage-full}
 
 !!! note
-    `CLAUDE.md` is not required for Claude Code to run, but without it Claude Code doesn't know to use `api_client.py`. It may call the API directly and bypass the Choreo gateway entirely.
+    `CLAUDE.md` is not required for Claude Code to run, but without it Claude Code doesn't know to use `api_client.py`. It may call the API directly and bypass the Choreo API Gateway entirely.
 
 Your project structure at this point:
 
@@ -396,7 +396,7 @@ Claude Code asks for your approval before executing any code. Review what it pla
 
 ## Verify
 
-1. Confirm Claude Code calls the API through the Choreo gateway. In your terminal, run a direct authenticated request and confirm you receive `HTTP 200`:
+1. Confirm Claude Code calls the API through the Choreo API Gateway. In your terminal, run a direct authenticated request and confirm you receive `HTTP 200`:
 
     ```bash
     curl -v -X GET <API-BASE-URL>/books \

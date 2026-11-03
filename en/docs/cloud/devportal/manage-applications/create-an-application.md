@@ -18,7 +18,7 @@ An application is a logical representation of a physical application such as a m
 
 ## Prerequisites
 
-- If you're signing in to the Developer portal for the first time, go to API Management and create an organization:
+- If you're signing in to the Developer portal for the first time, go to the API Management Console and create an organization:
     1. Go to [API Management Console](https://console.bijira.dev/) and sign in using your preferred method.
     2. Enter a unique organization name. For example, `TestingOrg`.
     3. Read and accept the privacy policy and terms of use.

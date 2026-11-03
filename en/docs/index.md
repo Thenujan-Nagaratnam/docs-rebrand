@@ -17,8 +17,8 @@ content_type: "overview"
 ![Choreo API Management diagram with SaaS control plane, self-managed control plane, and third-party gateway tiles](assets/img/overview/platform-overview-light.webp#only-light)
 ![Choreo API Management diagram with SaaS control plane, self-managed control plane, and third-party gateway tiles](assets/img/overview/platform-overview-dark.webp#only-dark)
 
-## What is the Choreo API Management?
-The Choreo API Management helps you manage, secure, and govern your APIs and AI services. Whether you need to proxy REST APIs, route traffic to LLM providers such as OpenAI or Anthropic, or expose your services as MCP tools for AI agents, the platform provides the tools and controls to do so.
+## What is Choreo API Management?
+Choreo API Management helps you manage, secure, and govern your APIs and AI services. Whether you need to proxy REST APIs, route traffic to LLM providers such as OpenAI or Anthropic, or expose your services as MCP tools for AI agents, the platform provides the tools and controls to do so.
 
 This page explains what the platform offers and helps you determine which path is right for you.
 
@@ -29,7 +29,7 @@ There are two starting points depending on what you need:
 1. [**I want a full, end-to-end platform for managing my APIs and AI services**](#i-want-a-full-end-to-end-platform-for-managing-my-apis-and-ai-services) or,
 2. [**I only want an API or AI gateway (and have no need for a UI or full platform capabilities)**](#i-only-want-an-api-or-ai-gateway-and-have-no-need-for-a-ui-or-full-platform-capabilities)
 
-With Choreo’s API Management, both of these needs can be easily served. Here is a deeper look at how users can get started with either scenario:
+With Choreo API Management, both of these needs can be easily served. Here is a deeper look at how users can get started with either scenario:
 
 ### I want a full, end-to-end platform for managing my APIs and AI services
 
@@ -154,7 +154,7 @@ The following is a complete view of all components and where to find their docum
 | :--- | :--- | :--- |
 | **API Gateway** | High-performance, Go-based gateway for API traffic. Handles authentication, rate limiting, transformations, and custom policies. | <ul><li>[Standalone docs](api-gateway/1.1.0/overview.md)</li><li>[Cloud-integrated docs](cloud/api-platform-gateway/getting-started.md)</li></ul> |
 | **AI Gateway** | Route, secure, and govern outbound LLM traffic. Includes guardrails (PII masking, prompt injection, content safety), multi-provider load balancing, failover, semantic caching, and cost governance (via LLM proxies).<br><br>Govern inbound MCP traffic from AI agents. Generate MCP tools from REST APIs, aggregate tools, and enforce access control and authorization (via MCP proxies). | <ul><li>[Standalone docs](ai-gateway/1.1.0/overview.md)</li><li>[Cloud-integrated docs](cloud/ai-gateway/overview.md)</li></ul> |
-| **Third-Party Gateways** | Federate existing gateways (AWS, Azure, Kong, and Envoy) into the Choreo platform without replacing them. Discover and catalog APIs running on these gateways alongside your Choreo managed APIs in a single developer portal. Gain unified observability across all gateway environments, and for supported gateways, publish and deploy API configurations directly from the control plane.|<ul><li>[Federation docs](cloud/federation/overview.md)</li></ul> |
+| **Third-Party Gateways** | Federate existing gateways (AWS, Azure, Kong, and Envoy) into Choreo API Management without replacing them. Discover and catalog APIs running on these gateways alongside the APIs you manage in API Management in a single developer portal. Gain unified observability across all gateway environments, and for supported gateways, publish and deploy API configurations directly from the control plane.|<ul><li>[Federation docs](cloud/federation/overview.md)</li></ul> |
 | **Policy Hub** | API policies and AI guardrails are distributed through the Policy Hub, an open source repository powered by [github.com/wso2/gateway-controllers](https://github.com/wso2/gateway-controllers). The Policy Hub is integrated into Cloud, API Manager (4.7 and above), and the standalone gateways. When a new policy or guardrail is released, it becomes instantly available to all users. |<ul><li>[Policy Hub docs](policy-hub/overview.md)</li></ul> |
 
 ## Choose your path
@@ -184,7 +184,7 @@ The following concepts apply across the entire platform:
 
 * [**Data Planes**](cloud/bijira-concepts/data-planes.md) — The gateway runtime environments where your APIs are deployed and traffic is processed. A data plane can be Choreo managed (cloud), self-hosted (hybrid or self-managed), or a federated third-party gateway.
 
-## Already using Choreo?
+## Already using Choreo API Manager or API Management Cloud?
 **API Manager users (4.6 and below):** Your documentation remains at [apim.docs.wso2.com](https://apim.docs.wso2.com/en/latest/). Starting with version 4.7 (April 2026), API Manager connects to the new Go-based platform gateway, the same runtime used by Cloud and Hybrid. You can migrate at your own pace: new projects can use the platform gateway while existing APIs continue running on the Java-based classic gateway. APIM 4.7 still ships with the classic gateway if you are not ready to switch. See the API Manager section for 4.7 and above documentation.
 
 **Cloud (Bijira) users:** You are already on the platform. The hybrid gateway is now available, and improvements ship automatically throughout 2026. Your documentation is in the Cloud section.

@@ -20,7 +20,7 @@ After [building the gateway with your custom policies](build-gateway-with-custom
 ## Step 1: View the Gateway Policies
 
 1. Sign in to [API Management Console](https://console.bijira.dev).
-2. Go to **Organization Level** in API Management.
+2. Go to **Organization Level** in the API Management Console.
 3. From the left navigation, select **Admin** → **Gateways**.
 4. Select your gateway to open the gateway detail view.
 5. Click the **Policies** tab.

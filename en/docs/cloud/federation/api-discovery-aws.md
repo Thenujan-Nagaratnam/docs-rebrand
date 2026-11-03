@@ -45,7 +45,7 @@ Before you begin, ensure you have:
 
 Now that you have your AWS credentials ready, configure the external gateway connection in API Management.
 
-1. Navigate to **Organization Level** in API Management.  
+1. Navigate to **Organization Level** in the API Management Console.  
 2. Click **Add External Gateway**.
 
       ![External Gateway empty state page with Add Gateway button and API gateway icon, shown under Admin > External Gateway menu](../../assets/img/gateway-federation/add-external-gateway.png)
@@ -68,7 +68,7 @@ The external gateway is now connected to API Management and ready for API discov
 
 Once the external gateway is configured, you can discover and federate APIs into API Management.
 
-1. Navigate to a **Project** in API Management.  
+1. Navigate to a **Project** in the API Management Console.  
 2. Click **Create** in the project overview.
 3. Click on **Discover APIs**.
 

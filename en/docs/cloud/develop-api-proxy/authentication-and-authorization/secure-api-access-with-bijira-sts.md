@@ -16,7 +16,7 @@ content_type: "how-to"
 
 API security refers to the measures and practices used to protect Application Programming Interfaces (APIs) from potential threats and vulnerabilities. APIs are essential for enabling communication and data exchange between different software applications and services, making them a critical component in modern software development. However, their openness and accessibility can also make them targets for various security risks. Authentication and authorization are key aspects of API security. Authentication is ensuring that only authorized users or applications can access the API. This can involve using API keys, tokens, or more advanced authentication methods like OAuth 2.0. Authorization is controlling what authenticated users or applications are allowed to do within the API. Authorization mechanisms restrict access to specific resources and actions based on user roles or permissions. 
 
-API Management's built-in Secure Token Service (STS) can seamlessly integrate with API Management APIs to provide authentication and authorization. This guide will walk you through setting up API Management STS to authenticate API invocations.
+API Management's built-in Secure Token Service (STS) can seamlessly integrate with your APIs to provide authentication and authorization. This guide will walk you through setting up API Management STS to authenticate API invocations.
 
 This guide walks you through the following steps:
 
@@ -70,7 +70,7 @@ You can provide fine-grained access control to your API resources with scopes. F
 
 ## Step 1: Create an application and enable API Management STS authentication
 
-Follow the steps below to consume the API Management API using API Management STS.
+Follow the steps below to consume the API using API Management STS.
 
 1. Sign in to your organization in the API Management Developer Portal at [https://devportal.bijira.dev](https://devportal.bijira.dev).
 2. Click **Applications**, and then click **+Create**.
@@ -82,6 +82,6 @@ Follow the steps below to consume the API Management API using API Management ST
 8. Click on the **Generate Token** button to generate an access token. Please make sure to copy the access token to use in step 2.
 9. Click **Subscribe to more APIs** button to explore the APIs and subscribe them through the application.
 
-## Step 2: Invoke the API Management API
+## Step 2: Invoke the API
 
 1. Once you receive the access token, you can [test invoking the resource using the OpenAPI console](../../test-api-proxy/openapi-console.md) in API Management.

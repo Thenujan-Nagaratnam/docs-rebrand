@@ -45,7 +45,7 @@ Let's take a look at the specifics of each part to understand the deployment arc
 
     Forwards inbound TCP (transmission control protocol) traffic from the Tailscale proxy container’s network interface to the SOCKS5 proxy, ensuring it reaches its destination via the secured WireGuard tunnel.
 
-- **API Proxies and API Management API gateway**
+- **API Proxies and the API Management Cloud Gateway**
 
     API proxies within the same project as the Tailscale proxy can send their traffic to the ports exposed on the Tailscale proxy. The Tailscale proxy then forwards this traffic to the correct target node and IP address in your Tailscale network that is defined in the port mapping of the endpoint configuration
 

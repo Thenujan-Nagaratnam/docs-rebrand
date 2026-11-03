@@ -14,7 +14,7 @@ content_type: "reference"
 
 # Choreo API Management CLI (AP)
 
-`ap` is a command-line tool for managing and interacting with the Choreo API Management.
+`ap` is a command-line tool for managing your gateways and the APIs and MCP proxies deployed on them, and for building custom gateway images.
 
 ## Supported Short Flags
 

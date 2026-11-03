@@ -25,7 +25,7 @@ Last updated: October 16, 2026
 
 ## Choreo API Management overview
 
-### What is the Choreo API Management?
+### What is Choreo API Management?
 
 Choreo API Management manages, secures, governs, and monetizes APIs and AI services. It builds on an open-source foundation and governs traffic through three gateways:
 
@@ -135,7 +135,7 @@ For more information, see the [API governance overview](cloud/governance/overvie
 
 ## API Portal and MCP Hub
 
-### Does the API Management include a developer portal?
+### Does API Management include a developer portal?
 
 Yes. In API Portal and MCP Hub, developers and AI agents discover APIs, MCP servers, Arazzo workflows, and documentation. They also subscribe to APIs and get credentials there. API Portal and MCP Hub provides the following features:
 
@@ -761,7 +761,7 @@ For more information, see the [gateway federation overview](cloud/federation/ove
 
 ### Are analytics unified across gateways?
 
-Yes. Moesif is gateway-neutral, so one view covers Choreo and third-party gateways. That view includes central alerts and webhooks.
+Yes. Moesif is gateway-neutral, so one view covers Choreo API Management gateways and third-party gateways. That view includes central alerts and webhooks.
 
 ## Analytics, monetization, and FinOps
 

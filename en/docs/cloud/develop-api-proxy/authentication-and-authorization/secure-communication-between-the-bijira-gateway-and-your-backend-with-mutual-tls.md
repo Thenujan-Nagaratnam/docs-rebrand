@@ -22,7 +22,7 @@ Mutual TLS authentication involves both the client and server validating each ot
 
 ## Configure mutual TLS to establish secure connectivity
 
-To establish secure connectivity between the Choreo API Gateway and your backend using mutual TLS, you must add the certificate of the backend (server certificate) to API Management and add the certificate of API Management (client certificate) as a trusted certificate in the backend.
+To establish secure connectivity between the Choreo API Gateway and your backend using mutual TLS, you must add the certificate of the backend (server certificate) to API Management and add the certificate of the Choreo API Gateway (client certificate) as a trusted certificate in the backend.
 
 ### Step 1: Configure the backend certificate 
 

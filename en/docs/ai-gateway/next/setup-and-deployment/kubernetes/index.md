@@ -14,24 +14,24 @@ content_type: "overview"
 
 # Choreo Kubernetes Gateway (V2.0.0)
 
-Choreo API Gateway is the latest evolution of the Choreo Kubernetes gateway(APK) experience.  
-If you are coming from APK `1.3.0`, treat this as the successor track with a broader API Management integration model and improved Kubernetes-native workflows.
+Choreo API Gateway is the successor to APK, the earlier Kubernetes gateway.  
+If you are coming from APK `1.3.0`, treat this as the successor track with a broader model for integrating with API Management and improved Kubernetes-native workflows.
 
 - Previous generation (reference): [APK 1.3.0 docs](https://apk.docs.wso2.com/en/latest/)
 - Current generation: Choreo Kubernetes Gateway V2.0.0 (this documentation set)
 
 ## What Is New in V2.0.0
 
-- Unified API Management gateway model for both standalone and operator-driven deployments.
+- Unified gateway model for both standalone and operator-driven deployments.
 - Native support for Kubernetes Operator workflows and GitOps-style resource management.
 - Flexible API exposure model:
-  - API Management CRDs (`APIGateway`, `RestApi`, and related CRDs)
+  - Choreo API Gateway CRDs (`APIGateway`, `RestApi`, and related CRDs)
   - Kubernetes Gateway API (`GatewayClass`, `Gateway`, `HTTPRoute`, optional `APIPolicy`)
 - Improved extensibility for policies and secret/config-based parameter references.
 
 ## Benefits of Choreo Kubernetes Gateway V2.0.0
 
-### Unified API Management Model
+### Unified Gateway Model
 
 - Single gateway model covering both standalone and operator-driven deployments, removing the fragmentation from the APK 1.3.0 era.
 
@@ -41,7 +41,7 @@ If you are coming from APK `1.3.0`, treat this as the successor track with a bro
 
 ### Flexible API Exposure Model
 
-- Supports both Choreo-native CRDs and the standard Kubernetes Gateway API, avoiding vendor lock-in.
+- Supports both the gateway's own CRDs and the standard Kubernetes Gateway API, avoiding vendor lock-in.
 
 ### Extensible Policy Engine
 
@@ -81,7 +81,7 @@ Use this mode when you want operator-managed lifecycle, declarative resources, a
 
 - Installs the Gateway Operator via Helm.
 - Supports:
-  - API Management CRD path (`APIGateway` + `RestApi`)
+  - Choreo API Gateway CRD path (`APIGateway` + `RestApi`)
   - Kubernetes Gateway API path (`Gateway` + `HTTPRoute`)
 - Guide: [`gateway-operator.md`](./gateway-operator.md)
 

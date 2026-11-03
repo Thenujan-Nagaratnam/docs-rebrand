@@ -20,13 +20,13 @@ content_type: "tutorial"
 
 This guide shows you how to connect a Python AI agent to three separately governed MCP servers; a CRM, an order management system, and a knowledge base, all through the Choreo AI Gateway. By the end, you'll have a running agent that can answer multi-step questions like "Find customer C-4821, check their latest order, and tell me if there are any relevant return policy articles" by discovering tools from all three servers at startup and routing each call through the gateway, where authentication, rate limits, and audit logs are enforced automatically.
 
-The agent also calls Claude through a Choreo LLM Gateway endpoint. Every reasoning call is token-budgeted, and customer data fetched from the CRM is PII-masked before it reaches Anthropic.
+The agent also calls Claude through a Choreo AI Gateway endpoint. Every reasoning call is token-budgeted, and customer data fetched from the CRM is PII-masked before it reaches Anthropic.
 
 ---
 
 ## Key Concepts
 
-Before you start, here are the Choreo terms this guide uses.
+Before you start, here are the Choreo API Management terms this guide uses.
 
 **Choreo Bijira** is the cloud API platform where you create and manage all resources in this guide — API proxies, MCP servers, the LLM API, and subscriptions.
 
@@ -438,7 +438,7 @@ python agent.py
 ## What You Learned
 
 - Connected a single AI agent to three separate MCP servers.
-- Governed every Claude reasoning call through the Choreo LLM Gateway with an hourly token budget and PII masking on CRM data
+- Governed every Claude reasoning call through the Choreo AI Gateway with an hourly token budget and PII masking on CRM data
 - Used the `session_map` pattern to route tool calls to the correct MCP server without any hardcoded if/else logic
 - Attributed all agent activities,tool calls and reasoning calls, to a single application identity in Bijira analytics
 

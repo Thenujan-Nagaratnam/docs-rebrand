@@ -21,7 +21,7 @@ This guide walks you through setting up an API Management Self-Hosted Gateway in
 
 ## Overview
 
-The Self-Hosted Gateway enables you to run the API Management API Gateway in your own infrastructure while maintaining centralized management through API Management's control plane. This guide covers the fastest way to get started.
+The Self-Hosted Gateway enables you to run the Choreo API Gateway in your own infrastructure while maintaining centralized management through API Management's control plane. This guide covers the fastest way to get started.
 
 
 ## Prerequisites
@@ -36,7 +36,7 @@ Before you begin, ensure you have:
 ## Create a Self-Hosted Gateway in API Management Console
 
 1. Sign in to [API Management Console](https://console.bijira.dev).
-2. Go to **Organization Level** in API Management.
+2. Go to **Organization Level** in the API Management Console.
 3. From the left navigation, select **Admin** → **Gateways**.
 
     ![Gateways page showing API Management tab with one Choreo-Managed gateway listed and Add Self-Hosted Gateway button](../../assets/img/api-platform-gateway/gateway/gateway-list-empty.png)

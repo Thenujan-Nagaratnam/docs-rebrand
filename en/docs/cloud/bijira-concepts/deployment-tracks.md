@@ -16,7 +16,7 @@ For streamlined deployments, API Management dissects two integral approaches tha
 
 ### CI/CD with Deployment Tracks
 
-A deployment track is linked to a particular branch within a GitHub repository. This connection is useful for handling deployments to various environments. On the API Management's Deploy page, you can easily visualize the deployments to specific environments associated with your selected deployment track. Moreover, the deployment track has a functionality that initiates automatic deployments for the linked branch. When activated, merging a pull request (PR) triggers a deployment to the development environment.
+A deployment track is linked to a particular branch within a GitHub repository. This connection is useful for handling deployments to various environments. On the **Deploy** page in API Management, you can easily visualize the deployments to specific environments associated with your selected deployment track. Moreover, the deployment track has a functionality that initiates automatic deployments for the linked branch. When activated, merging a pull request (PR) triggers a deployment to the development environment.
 
 ![Source repository branches mapped to development and production environment deployment tracks](../../assets/img/bijira-concepts/deployment-tracks-source-repo.png){.cInlineImage-half}
 

@@ -13,7 +13,7 @@ content_type: "overview"
 
 # Platform API v0.9.0
 
-This document specifies a **RESTful API** for Choreo **API Management** - **Platform API**.
+This document specifies the **Platform API**, a RESTful API for managing AI Workspace gateways, LLM providers, proxies, applications, and secrets.
 
 ## Authentication
 

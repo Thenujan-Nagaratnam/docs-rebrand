@@ -21,7 +21,7 @@ content_type: "overview"
 
 Gateway federation in API Management empowers organizations to seamlessly manage, govern, and expose APIs deployed on external gateways, all from a single, unified control plane. Instead of manually tracking APIs across different platforms, API Management enables you to:
 
-- **Discover External APIs:** Automatically find APIs hosted on external gateways and bring them under API Management’s management.
+- **Discover External APIs:** Automatically find APIs hosted on external gateways and bring them under API Management.
 - **Centralize Governance:** Apply consistent API governance compliance policies to all federated APIs, regardless of where they are deployed.
 - **Monitor & Enforce Compliance:** Continuously monitor API activity and ensure adherence to organizational governance policies.
 - **Enable Developer Access:** Make APIs easily discoverable and consumable for developers through the API Management Developer Portal, streamlining onboarding and integration.

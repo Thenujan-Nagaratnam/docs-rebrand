@@ -29,7 +29,7 @@ Token based limits read usage from the model's response, so they take effect in 
 
 ## Rate limiting policies
 
-This policy is documented in the [Policy Hub](https://wso2.com/api-platform/policy-hub), the versioned reference for every API Management policy. For policy categories and how policies chain, see the [Policy Hub overview](../../policy-hub/overview.md).
+This policy is documented in the [Policy Hub](https://wso2.com/api-platform/policy-hub), the versioned reference for every gateway policy. For policy categories and how policies chain, see the [Policy Hub overview](../../policy-hub/overview.md).
 
 | Policy | What it does |
 |--------|--------------|

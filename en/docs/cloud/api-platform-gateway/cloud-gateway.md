@@ -90,7 +90,7 @@ https://acme-corp.gateway.bijira.dev/orders/v1
 
 ## Included Capabilities
 
-All features of the API Management platform are available with the Cloud Gateway:
+All API Management features are available with the Cloud Gateway:
 
 - **Policy Enforcement**: Apply rate limiting, authentication, and other policies
 - **Analytics**: Full API analytics and insights

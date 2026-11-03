@@ -117,7 +117,7 @@ Notes on the fields:
 
 - `remotes` falls back to a single `streamable-http` entry built from the server's production URL when the stored payload declares none.
 - `status` is one of `active`, `deprecated`, or `deleted`, mapping to the portal's published, deprecated, and deleted states.
-- `io.api-platform/mcp-capabilities` is a Choreo extension and is present only on responses that load the server's schema—the list endpoint omits it, so fetch a specific version when you need the tool list.
+- `io.api-platform/mcp-capabilities` is a Choreo API Management extension and is present only on responses that load the server's schema—the list endpoint omits it, so fetch a specific version when you need the tool list.
 
 ## Publishing endpoints
 

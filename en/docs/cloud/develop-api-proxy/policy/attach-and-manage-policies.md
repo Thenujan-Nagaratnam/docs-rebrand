@@ -30,11 +30,11 @@ When a mediation policy is attached to a specific flow, the API invocation under
 
  ![Flow diagram showing Client, Gateway, Mediation App, and Backend with Request Flow and Response Flow arrows](../../../assets/img/develop-api-proxy/policy/request-response-flow.png)
 
-- In the request path, the requests that pass through the gateway reach the relevant component, and API Management executes any attached policies to the resource's request path before sending it to the backend.
+- In the request path, the requests that pass through the gateway reach the relevant component, and the gateway executes any attached policies to the resource's request path before sending it to the backend.
 
-- In the response path, the mediation component receives response messages from the backend, and API Management executes any mediation policies attached to the `Response` flow or the `Error` flow. Then the response is forwarded to the client.
+- In the response path, the mediation component receives response messages from the backend, and the gateway executes any mediation policies attached to the `Response` flow or the `Error` flow. Then the response is forwarded to the client.
 
-- If an error occurs during the execution of policies or due to an internal error, API Management executes the `Error` flow and sends an error response to the client.
+- If an error occurs during the execution of policies or due to an internal error, the gateway executes the `Error` flow and sends an error response to the client.
 
 ## Attach a Policy
 
@@ -260,7 +260,7 @@ When implementing a policy, it is essential to follow best practices to ensure e
 - The HTTP request/response objects and context record parameters gets passed as references to the policy functions. Therefore, the changes you make to these values persist throughout the policy execution and are propagated to subsequent policies. This behavior allows the request and response objects to accumulate transformations applied by attached policies.
 - Familiarize yourself with the different return types of policy flows. The following return types are unmodifiable:
     - **http:Response** - Returns an HTTP response when you terminate the mediation flow prematurely. For example,  in the in-flow sequence, the mediation sequence terminates before calling the backend. The mediation policy then sends an HTTP response to the client.
-    - **false** - Returns `false` if you want to terminate the mediation sequence with a predefined response (on the API Management side).
+    - **false** - Returns `false` if you want to terminate the mediation sequence with a predefined response (on the gateway side).
     - **error** - Returns an error if you want to terminate the mediation flow and transfer control to the fault flow. The fault flow would then construct an error response and send it to the client.
     - **()** - Returns () to signal the successful completion of the policy. Once the proxy has completed executing the policy, it starts to execute the next policy in the sequence.
 

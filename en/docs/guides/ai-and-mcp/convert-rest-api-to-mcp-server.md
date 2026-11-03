@@ -34,7 +34,7 @@ Before you start, here are the Choreo API Management terms this guide uses:
 
 **Choreo MCP Gateway** is the infrastructure component that hosts and governs your MCP server — enforcing authentication, rate limits, and audit logging on every tool call.
 
-**Application** is a client identity in the Choreo API Management. You create an application to represent Claude Desktop, subscribe it to your MCP server, and generate the OAuth2 credentials it uses to authenticate.
+**Application** is a client identity in Choreo API Management. You create an application to represent Claude Desktop, subscribe it to your MCP server, and generate the OAuth2 credentials it uses to authenticate.
 
 **Subscription** links an application to a specific MCP server, giving that application permission to call the server's tools.
 

@@ -107,10 +107,10 @@ Draft a specification with Copilot, then review and fix governance findings.
 
 Choreo API Management and GitHub split the work like this:
 
-| Scenario | Choreo role | GitHub role | Runtime traffic |
+| Scenario | Choreo API Management role | GitHub role | Runtime traffic |
 | --- | --- | --- | --- |
 | GitHub Copilot through AI Gateway | Authenticates developers and applies guardrails, rate limits, and analytics | Provides the Copilot clients | BYOK model requests go through Choreo AI Gateway to the model provider |
-| API proxy from a GitHub repository | Builds, deploys, and manages the API proxy | Hosts the source and configuration | API traffic goes through the Choreo gateway, not through GitHub |
+| API proxy from a GitHub repository | Builds, deploys, and manages the API proxy | Hosts the source and configuration | API traffic goes through the Choreo API Gateway, not through GitHub |
 | API design with Copilot in VS Code | Provides the API Designer extension and governance rules | Provides Copilot Chat | Runs in the developer's editor, with no API traffic involved |
 
 ## Learn more

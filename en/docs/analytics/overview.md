@@ -29,7 +29,7 @@ For managed SaaS environments, setup is executed entirely through the cloud Cons
 
 When you create an organization using the Console, you can start using Moesif Basic right away without any additional steps. To access it, from the organization or project view in the Console, select **Insights** and then **API Insights** in the navigation menu.
 
-### Self-Hosted Platform Gateway (Choreo API Management)
+### Self-hosted gateways (Choreo API Management)
 
 For self-hosted Platform API and AI gateways, follow these instructions:
 

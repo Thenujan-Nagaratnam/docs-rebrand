@@ -149,7 +149,7 @@ policies:
 
 ### Overriding the Base Images
 
-`ap gateway image build` resolves three images during a build: the **builder** image that performs the build, and the **controller** and **runtime** base images that the produced images extend. By default, all three are pulled from the public Choreo GitHub Container Registry (GHCR) at the version declared in `gateway.version`.
+`ap gateway image build` resolves three images during a build: the **builder** image that performs the build, and the **controller** and **runtime** base images that the produced images extend. By default, all three are pulled from the public GitHub Container Registry (GHCR) at the version declared in `gateway.version`.
 
 You can override any of them independently by adding an `images` block under `gateway`. This is optional for standard builds that use the public images, but **required for Choreo subscription users**, who must point these images at the Choreo private registry (see below). It is also useful for air-gapped environments and internal registry mirrors.
 

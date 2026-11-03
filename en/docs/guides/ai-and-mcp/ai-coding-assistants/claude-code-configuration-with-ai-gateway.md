@@ -15,9 +15,9 @@ content_type: "how-to"
 
 # Configuring Claude Code with AI Gateway
 
-This guide explains how to configure Claude Code to send requests through Choreo API Management using an AI Gateway, an Anthropic LLM provider, and an App LLM Proxy.
+This guide explains how to configure Claude Code to send requests through the Choreo AI Gateway, using an Anthropic LLM provider and an App LLM Proxy.
 
-By routing requests through Choreo API Management instead of invoking Anthropic directly, you can apply security, traffic control, and governance policies such as guardrails, rate limiting, analytics, and monitoring. The Gateway acts as an intermediary, forwarding requests from Claude Code to Anthropic while enforcing these controls.
+By routing requests through the Choreo AI Gateway instead of invoking Anthropic directly, you can apply security, traffic control, and governance policies such as guardrails, rate limiting, analytics, and monitoring. The Gateway acts as an intermediary, forwarding requests from Claude Code to Anthropic while enforcing these controls.
 
 !!! note "Using a Claude Team or Claude Enterprise subscription?"
     This guide covers the API key billing model, where the Gateway holds an Anthropic API key and Anthropic charges per token. If your organization pays for Claude through a subscription instead, the Gateway forwards each developer's Claude token untouched and authenticates the developer against your identity provider. For that setup, see [Configure Claude Code with AI Gateway using a Claude subscription](./claude-code-subscription-configuration-with-ai-gateway.md).
@@ -101,7 +101,7 @@ The Anthropic LLM provider is now deployed to the selected AI Gateway.
 
 ## Step 3: Create and Deploy an App LLM Proxy
 
-The App LLM Proxy is the endpoint that Claude Code invokes through Choreo API Management.
+The App LLM Proxy is the endpoint that Claude Code invokes through the Choreo AI Gateway.
 
 1. Click **Back to Service Provider** to return to the Anthropic provider overview page.
 
@@ -235,7 +235,7 @@ After setting the required environment variables, run Claude Code:
 claude
 ```
 
-Claude Code will now send requests through Choreo API Management instead of directly calling Anthropic.
+Claude Code will now send requests through the Choreo AI Gateway instead of directly calling Anthropic.
 
 ---
 
@@ -245,7 +245,7 @@ Claude Code will now send requests through Choreo API Management instead of dire
 
 By routing Claude Code requests through the Choreo AI Gateway, you automatically gain access to built-in analytics and reporting capabilities.
 
-Choreo Labs provides integrated analytics, powered by Moesif, and also supports integration with external tools such as the ELK stack (**Elasticsearch**, **Logstash**, **Kibana**) and Choreo Analytics.
+Choreo API Management provides integrated analytics, powered by Moesif, and also supports integration with external tools such as the ELK stack (**Elasticsearch**, **Logstash**, **Kibana**) and Choreo Analytics.
 
 The following example shows Moesif being used to view analytics.  
 

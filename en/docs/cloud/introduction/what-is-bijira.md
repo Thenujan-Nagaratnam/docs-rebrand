@@ -14,7 +14,7 @@ content_type: "overview"
 
 # What is API Management Cloud?
 
-API Management Cloud is next-generation, AI-native SaaS solution for full lifecycle API management, built to meet the demands of cloud-native and AI-driven ecosystems. Designed to simplify and accelerate API development, deployment, security, and monitoring, API Management Cloud offers a unified control plane to manage all your APIs, whether they’re internal, external, or AI-powered, across hybrid and multi-cloud environments.
+API Management Cloud is an AI-native SaaS solution for managing APIs across their full lifecycle, built to meet the demands of cloud-native and AI-driven ecosystems. Designed to simplify and accelerate API development, deployment, security, and monitoring, API Management Cloud offers a unified control plane to manage all your APIs, whether they’re internal, external, or AI-powered, across hybrid and multi-cloud environments.
 
 Powered by the proven foundation of Choreo API Manager and enriched with key innovations from Choreo, API Management Cloud delivers a seamless developer experience, intelligent governance, and enterprise-grade scalability.
 

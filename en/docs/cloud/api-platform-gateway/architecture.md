@@ -22,7 +22,7 @@ The self-hosted gateway runs in a customer-managed private data plane while conn
 
 ## Cloud Control Plane
 
-The **API Management Control Plane** is hosted in the cloud and provides centralized API management capabilities. It is used to configure, publish, and manage APIs and policies.
+The **API Management Control Plane** is hosted in the cloud and provides centralized management for your APIs. It is used to configure, publish, and manage APIs and policies.
 
 The self-hosted gateway establishes an outbound WebSocket connection to the cloud control plane over **port 443**. This connection is used to receive API and policy configuration updates from the control plane. Since the connection is initiated from the private data plane, customers do not need to expose internal gateway management services to the public internet.
 

@@ -95,7 +95,7 @@ AI Workspace validates gateway associations within the organization context of t
 - **Git-based lifecycle**—Review, version, and promote AI Workspace artifacts through pull requests.
 - **Repeatable deployments**—Apply the same project files across environments using pipeline variables.
 - **Reduced drift**—Keep UI-managed artifacts aligned with the project files used by CI/CD.
-- **One model across artifact types**—Use the same build and apply model for every supported API Management artifact type.
+- **One model across artifact types**—Use the same build and apply model for every supported artifact type.
 
 ## Next steps
 

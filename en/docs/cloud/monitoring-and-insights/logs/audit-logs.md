@@ -38,7 +38,7 @@ In API Management, organization administrators are allowed to view audit logs by
 
 To view audit logs, follow these steps:
 
-1. Sign in to [API Management](https://console.bijira.dev/).
+1. Sign in to the [API Management Console](https://console.bijira.dev/).
 2. In the API Management Console, go to the top navigation menu and click **Organization**.
    
     !!! tip

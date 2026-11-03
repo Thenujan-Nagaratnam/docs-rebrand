@@ -15,9 +15,9 @@ content_type: "how-to"
 
 # Configuring OpenAI Codex CLI with AI Gateway
 
-This guide explains how to configure OpenAI Codex CLI to send requests through Choreo API Management using an AI Gateway, an OpenAI LLM provider, and an App LLM Proxy.
+This guide explains how to configure OpenAI Codex CLI to send requests through the Choreo AI Gateway, using an OpenAI LLM provider and an App LLM Proxy.
 
-By routing requests through Choreo API Management instead of invoking OpenAI directly, you can apply security, traffic control, and governance policies such as guardrails, rate limiting, analytics, and monitoring. The Gateway acts as an intermediary, forwarding requests from Codex CLI to OpenAI while enforcing these controls.
+By routing requests through the Choreo AI Gateway instead of invoking OpenAI directly, you can apply security, traffic control, and governance policies such as guardrails, rate limiting, analytics, and monitoring. The Gateway acts as an intermediary, forwarding requests from Codex CLI to OpenAI while enforcing these controls.
 
 ---
 
@@ -98,7 +98,7 @@ The OpenAI LLM provider is now deployed to the selected AI Gateway.
 
 ## Step 3: Create and Deploy an App LLM Proxy
 
-The App LLM Proxy is the endpoint that Codex CLI invokes through Choreo API Management.
+The App LLM Proxy is the endpoint that Codex CLI invokes through the Choreo AI Gateway.
 
 1. Click **Back to Service Provider** to return to the OpenAI provider overview page.
 
@@ -193,7 +193,7 @@ Codex CLI can be configured to use a custom OpenAI-compatible provider by updati
     env_http_headers = { "X-API-Key" = "OPENAI_AUTH_TOKEN" }
     ```
 
-    The configuration above instructs Codex CLI to use the Choreo API Management App LLM Proxy endpoint and send the Choreo API Management API key using the `X-API-Key` header.
+    The configuration above instructs Codex CLI to use the App LLM Proxy endpoint and send the API key from Choreo API Management using the `X-API-Key` header.
 
 
 ### Configure Environment Variables for Codex CLI
@@ -253,7 +253,7 @@ Execute Codex CLI:
 codex
 ```
 
-Requests will now be routed through Choreo API Management.
+Requests will now be routed through the Choreo AI Gateway.
 
 ---
 
@@ -263,7 +263,7 @@ Requests will now be routed through Choreo API Management.
 
 By routing Codex CLI requests through the Choreo API Manager AI Gateway, you automatically gain access to built-in analytics and reporting capabilities.
 
-Choreo Labs provides integrated analytics, powered by Moesif, and also supports integration with external tools such as the ELK stack (**Elasticsearch**, **Logstash**, **Kibana**) and Choreo Analytics.
+Choreo API Management provides integrated analytics, powered by Moesif, and also supports integration with external tools such as the ELK stack (**Elasticsearch**, **Logstash**, **Kibana**) and Choreo Analytics.
 
 The following example shows Moesif being used to view analytics.  
 

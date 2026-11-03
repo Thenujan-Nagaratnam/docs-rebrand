@@ -139,7 +139,7 @@ For more information, refer to the Azure documentation: [Add a Client Secret](ht
 1. Select Azure Active Directory (Azure AD) as an external key manager
 
 ## Step 5: Create an application in API Management Devportal
-Follow the steps below to consume the API Management API through external key manager for authentication:
+Follow the steps below to consume the API through external key manager for authentication:
 
 1. Sign in to the [API Management Developer Portal](https://devportal.bijira.dev/).
 2. Click **Applications** tab and then click **+Create**.
@@ -148,7 +148,7 @@ Follow the steps below to consume the API Management API through external key ma
 
 ## Step 6: Invoke the API with scopes
 
-You can now invoke the API Management API using the authorization code grant. API Management will authenticate the user with Azure AD and provide access to the resource.
+You can now invoke the API using the authorization code grant. API Management will authenticate the user with Azure AD and provide access to the resource.
 
 1. On the API Management Developer Portal, go to your application.
 2. In the overview, under **OAuth2 Credentials**, click **View**.

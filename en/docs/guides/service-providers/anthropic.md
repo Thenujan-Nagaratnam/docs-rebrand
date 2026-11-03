@@ -155,11 +155,11 @@ Put an MCP proxy in front of an MCP server, and control which tools Claude can c
 
 Choreo API Management and Anthropic split the work like this:
 
-| Scenario | Choreo role | Anthropic role | Runtime traffic |
+| Scenario | Choreo API Management role | Anthropic role | Runtime traffic |
 | --- | --- | --- | --- |
 | Claude Code through AI Gateway | Authenticates developers and applies guardrails, rate limits, and analytics | Hosts the Claude models and bills the API key or subscription | Goes through Choreo AI Gateway to Anthropic |
 | Applications calling Claude models | Proxies and governs LLM requests | Hosts the Claude models | Goes through Choreo AI Gateway to Anthropic |
-| Claude Desktop and Claude Code with governed tools | Proxies and governs your APIs and MCP servers | Provides the Claude client and model | Tool calls go through Choreo, and model requests go directly to Anthropic |
+| Claude Desktop and Claude Code with governed tools | Proxies and governs your APIs and MCP servers | Provides the Claude client and model | Tool calls go through Choreo API Management, and model requests go directly to Anthropic |
 
 ## Learn more
 

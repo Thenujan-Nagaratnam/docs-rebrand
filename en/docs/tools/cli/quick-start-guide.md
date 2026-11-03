@@ -1,6 +1,6 @@
 ---
 title: "API Management CLI quick start guide"
-description: "Install the ap CLI binary, set gateway credentials, and run your first commands from the API Management Controller."
+description: "Install the ap CLI binary, set gateway credentials, and run your first commands against the Gateway Controller."
 canonical_url: https://wso2.com/api-platform/docs/tools/cli/quick-start-guide/
 md_url: https://wso2.com/api-platform/docs/tools/cli/quick-start-guide.md
 tags:
@@ -12,7 +12,7 @@ last_updated: 2026-06-23
 content_type: "quickstart"
 ---
 
-## Quick Start — API Management Controller (ap)
+## Quick start — API Management CLI (ap)
 
 This short guide explains how to use a prebuilt `ap` binary so you can run the CLI from any location.
 

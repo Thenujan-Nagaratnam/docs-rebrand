@@ -36,7 +36,7 @@ Before you begin, ensure you have:
 ## Create an Event Gateway in API Management Console
 
 1. Sign in to [API Management Console](https://console.bijira.dev).
-2. Go to **Organization Level** in API Management.
+2. Go to **Organization Level** in the API Management Console.
 3. From the left navigation, select **Admin** → **Gateways**.
 
 4. Select the **API Management** tab.
