@@ -18,7 +18,7 @@ content_type: "quickstart"
 
 # AI Workspace quick start guide
 
-AI Workspace, hosted by WSO2, provides a central control plane for your AI infrastructure. It lets you manage:
+AI Workspace, hosted by Choreo Labs, provides a central control plane for your AI infrastructure. It lets you manage:
 
 - AI Gateways that route and govern AI traffic.
 - Large language model (LLM) providers that your applications use.

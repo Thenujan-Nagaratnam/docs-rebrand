@@ -147,7 +147,7 @@ The AI gateway is the runtime that hosts your proxy and enforces the MCP Access 
 ### Step 3: Create the MCP Proxy
 
 1. Click **MCP Proxies** > **+ Create MCP Proxy**.
-2. Click **Try with Sample URL** to point the proxy at a public reference MCP server hosted by WSO2, so you don't need to stand up your own server to follow along. It exercises the full MCP protocol (tools, resources, and prompts) with a small pizza-ordering scenario. AI Workspace fetches its capabilities immediately.
+2. Click **Try with Sample URL** to point the proxy at a public reference MCP server hosted by Choreo Labs, so you don't need to stand up your own server to follow along. It exercises the full MCP protocol (tools, resources, and prompts) with a small pizza-ordering scenario. AI Workspace fetches its capabilities immediately.
 
     ![Create MCP Proxy from Endpoint page with the sample URL filled in and the discovered server showing 4 tools, 10 resources, and 3 prompts](../../assets/img/guides/ai-and-mcp/mcp-tool-poisoning/mcp-proxy-sample-url-fetch-success.png){.cInlineImage-full}
 

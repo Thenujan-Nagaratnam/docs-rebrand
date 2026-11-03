@@ -49,7 +49,7 @@ The next question is: **who runs the infrastructure?**
 
     * **Best for:** Startups, mid-market companies, AI POCs, and teams that want to ship fast without managing infrastructure.
 
-    * **What is included:** API Control Plane, AI Workspace, API Portal & MCP Hub, Moesif Analytics, API Gateway, and AI Gateway, all managed by WSO2.
+    * **What is included:** API Control Plane, AI Workspace, API Portal & MCP Hub, Moesif Analytics, API Gateway, and AI Gateway, all managed by Choreo Labs.
 
     * [Cloud documentation](../cloud/introduction/what-is-bijira.md)
 
@@ -62,7 +62,7 @@ The next question is: **who runs the infrastructure?**
 
     * **Best for:** Mid-market and enterprise customers who need governance with data privacy. Organizations that want managed convenience but cannot allow traffic to flow through third-party infrastructure.
 
-    * **What is included:** Cloud control plane (AI Workspace, API Portal & MCP Hub, Moesif) managed by WSO2, plus self-hosted gateways (API Gateway, AI Gateway) in your environment. You can also federate third-party gateways (AWS, Azure, Kong, Envoy) under the same control plane.
+    * **What is included:** Cloud control plane (AI Workspace, API Portal & MCP Hub, Moesif) managed by Choreo Labs, plus self-hosted gateways (API Gateway, AI Gateway) in your environment. You can also federate third-party gateways (AWS, Azure, Kong, Envoy) under the same control plane.
 
     * [Set up hybrid deployment](../cloud/api-platform-gateway/getting-started.md)
 

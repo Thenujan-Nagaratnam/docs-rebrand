@@ -50,7 +50,7 @@ In the **Sync Status** column, each custom policy shows one of the following:
 - **Latest Version Available** — the policy is already synced and up to date. No action needed.
 
 !!! note
-    Policy Hub policies (managed by WSO2) show **N/A** in the Sync Status column and cannot be synced manually.
+    Policy Hub policies (managed by Choreo Labs) show **N/A** in the Sync Status column and cannot be synced manually.
 
 Once synced, the custom policy is available organization-wide and can be applied to APIs.
 

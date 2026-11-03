@@ -21,14 +21,14 @@ Not sure where to begin? This page helps you find the right quick start guide ba
 ### I want to manage and govern APIs
 You want the full platform experience: a web console to create, deploy, test, and govern APIs visually.
 
-**If you want WSO2 to host it:**
+**If you want Choreo Labs to host it:**
 
 | Guide | What you will do |
 | :--- | :--- |
 | [Publish your first API proxy](cloud/introduction/quick-start-guide.md) | Create a REST API proxy, deploy it, and invoke it from the cloud console. Takes about 10 minutes. |
 | [Publish your first MCP server](cloud/introduction/quick-start-guide-mcp.md) | Turn an existing API into an MCP server and call its tools from the cloud console. |
 
-**If you want WSO2 to host the console and you run the gateway (hybrid):**
+**If you want Choreo Labs to host the console and you run the gateway (hybrid):**
 
 | Guide | What you will do |
 | :--- | :--- |
