@@ -8,7 +8,7 @@ tags:
   - ai-and-mcp
   - ai-coding-assistants
   - gemini-cli
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-07-01
 content_type: "how-to"
 ---

@@ -7,7 +7,7 @@ tags:
   - cloud
   - api-portal
   - key-manager
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-11-01
 content_type: "how-to"
 ---

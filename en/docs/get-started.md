@@ -7,7 +7,7 @@ tags:
   - getting-started
   - api-management
   - ai-gateway
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-11
 content_type: "quickstart"
 ---

@@ -7,7 +7,7 @@ tags:
   - cloud
   - ai-workspace
   - ai-gateways
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-07-23
 content_type: "how-to"
 ---

@@ -8,7 +8,7 @@ tags:
   - concepts
   - data-planes
   - architecture
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-23
 content_type: "concept"
 ---

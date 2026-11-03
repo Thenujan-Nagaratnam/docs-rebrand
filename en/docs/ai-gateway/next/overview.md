@@ -9,7 +9,7 @@ tags:
   - mcp
   - a2a
   - agents
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-09-23
 content_type: "concept"
 ---

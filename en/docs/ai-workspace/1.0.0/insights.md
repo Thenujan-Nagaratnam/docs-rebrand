@@ -7,7 +7,7 @@ tags:
   - cloud
   - ai-workspace
   - insights
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-07-09
 content_type: "concept"
 ---

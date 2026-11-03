@@ -8,7 +8,7 @@ tags:
   - performance
   - benchmarks
   - api-management
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-07-01
 content_type: "overview"
 ---

@@ -10,7 +10,7 @@ tags:
   - claude-code
   - claude-desktop
   - service-provider-guides
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-10-21
 content_type: "reference"
 ---

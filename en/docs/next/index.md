@@ -7,7 +7,7 @@ tags:
   - api-management
   - ai-gateway
   - platform-overview
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-08-10
 content_type: "overview"
 ---

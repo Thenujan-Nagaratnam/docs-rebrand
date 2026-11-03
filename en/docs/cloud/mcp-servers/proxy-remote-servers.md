@@ -6,7 +6,7 @@ md_url: https://wso2.com/api-platform/docs/cloud/mcp-servers/proxy-remote-server
 tags:
   - cloud
   - mcp
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-18
 content_type: "how-to"
 ---

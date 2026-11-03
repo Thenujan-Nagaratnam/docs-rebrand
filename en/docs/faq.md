@@ -12,7 +12,7 @@ tags:
   - a2a
   - policies
   - deployment-options
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-10-16
 content_type: "faq"
 ---

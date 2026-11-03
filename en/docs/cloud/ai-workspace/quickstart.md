@@ -11,7 +11,7 @@ tags:
   - mcp
   - quickstart
   - docker
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-09-09
 content_type: "quickstart"
 ---

@@ -8,7 +8,7 @@ tags:
   - ai-workspace
   - policies
   - rate-limit
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-07-31
 content_type: "overview"
 ---

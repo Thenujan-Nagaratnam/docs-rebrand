@@ -6,7 +6,7 @@ md_url: https://wso2.com/api-platform/docs/cloud/samples/samples-overview.md
 tags:
   - cloud
   - samples
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-23
 content_type: "overview"
 ---

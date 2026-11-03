@@ -8,7 +8,7 @@ tags:
   - policies
   - custom-policies
   - cli
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-24
 content_type: "how-to"
 ---

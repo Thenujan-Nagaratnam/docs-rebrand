@@ -8,7 +8,7 @@ tags:
   - policies
   - cli
   - policy-hub
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-09-15
 content_type: "how-to"
 ---

@@ -7,7 +7,7 @@ tags:
   - ai-gateway
   - analytics
   - observability
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-16
 content_type: "how-to"
 ---

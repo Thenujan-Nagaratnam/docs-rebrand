@@ -6,7 +6,7 @@ md_url: https://wso2.com/api-platform/docs/ai-workspace/next/troubleshooting.md
 tags:
   - ai-workspace
   - troubleshooting
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-09-24
 content_type: "troubleshooting"
 ---

@@ -8,7 +8,7 @@ tags:
   - ai-workspace
   - secrets
   - security
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-08-07
 content_type: "how-to"
 ---

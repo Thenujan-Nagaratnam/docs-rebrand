@@ -8,7 +8,7 @@ tags:
   - security
   - signing
   - jwks
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-10-23
 content_type: "how-to"
 ---

@@ -6,7 +6,7 @@ md_url: https://wso2.com/api-platform/docs/api-gateway/1.1.0/gateway-controller-
 tags:
   - api-gateway
   - management-api
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-17
 content_type: "reference"
 ---

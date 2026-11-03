@@ -7,7 +7,7 @@ tags:
   - cloud
   - ai-workspace
   - ci-cd
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-07-08
 content_type: "overview"
 ---

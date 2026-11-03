@@ -8,7 +8,7 @@ tags:
   - api-portal
   - authentication
   - rest-api
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-07-24
 content_type: "how-to"
 ---

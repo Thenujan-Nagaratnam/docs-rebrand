@@ -8,7 +8,7 @@ tags:
   - ai-and-mcp
   - llm
   - ai-workspace
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-07-02
 content_type: "tutorial"
 ---

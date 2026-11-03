@@ -6,7 +6,7 @@ md_url: https://wso2.com/api-platform/docs/api-control-plane/next/overview.md
 tags:
   - api-control-plane
   - overview
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-10-05
 content_type: "overview"
 ---

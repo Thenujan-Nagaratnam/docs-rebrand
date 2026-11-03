@@ -6,7 +6,7 @@ md_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-ap
 tags:
   - cloud
   - api-proxy
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-18
 content_type: "how-to"
 ---

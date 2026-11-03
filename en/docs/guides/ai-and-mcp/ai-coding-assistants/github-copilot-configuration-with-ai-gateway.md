@@ -9,7 +9,7 @@ tags:
   - ai-coding-assistants
   - github-copilot
   - vs-code
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-10-02
 content_type: "how-to"
 ---
