@@ -1,13 +1,13 @@
 ---
 title: "Moesif Analytics"
-description: "Configure Moesif in API Platform AI Gateway to capture and publish API request and response data."
+description: "Configure Moesif in Choreo AI Gateway to capture and publish API request and response data."
 canonical_url: https://wso2.com/api-platform/docs/ai-gateway/1.0.0/analytics/moesif-analytics/
 md_url: https://wso2.com/api-platform/docs/ai-gateway/1.0.0/analytics/moesif-analytics.md
 tags:
   - ai-gateway
   - analytics
   - observability
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-16
 content_type: "how-to"
 ---
@@ -16,7 +16,7 @@ content_type: "how-to"
 
 ## Overview
 
-The Analytics feature enables the API Platform to capture, process, and publish API request and response data for observability and business insights. Analytics data is collected asynchronously from the gateway without impacting request latency and is published to an external analytics platform for further analysis and visualization.
+The Analytics feature enables the gateway to capture, process, and publish API request and response data for observability and business insights. Analytics data is collected asynchronously from the gateway without impacting request latency and is published to an external analytics platform for further analysis and visualization.
 
 This capability allows platform administrators and business stakeholders to gain visibility into API usage patterns, traffic behavior, latency characteristics, and consumer activity across the platform.
 

@@ -1,6 +1,6 @@
 ---
 title: "AWS Bedrock Guardrail for AI APIs"
-description: "Integrate AWS Bedrock Guardrails with AI API proxies in WSO2 API Platform for real-time content safety validation and PII protection."
+description: "Integrate AWS Bedrock Guardrails with AI API proxies in Choreo API Management for real-time content safety validation and PII protection."
 canonical_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/guardrails/third-party-guardrail-integrations/aws-bedrock-guardrail/
 md_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/guardrails/third-party-guardrail-integrations/aws-bedrock-guardrail.md
 tags:
@@ -8,7 +8,7 @@ tags:
   - ai-gateway
   - guardrails
   - aws
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-18
 content_type: "how-to"
 ---

@@ -9,14 +9,14 @@ tags:
   - mcp
   - quickstart
   - docker
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-08-26
 content_type: "quickstart"
 ---
 
 # Quick Start Guide
 
-This guide takes you from a downloaded distribution to a large language model (LLM) request routed through the API Platform AI Gateway. It then shows you how to govern that gateway from [AI Workspace](../../ai-workspace/1.0.0/overview.md), the control plane for AI traffic.
+This guide takes you from a downloaded distribution to a large language model (LLM) request routed through the Choreo AI Gateway. It then shows you how to govern that gateway from [AI Workspace](../../ai-workspace/1.0.0/overview.md), the control plane for AI traffic.
 
 ## Prerequisites
 
@@ -43,7 +43,7 @@ The **Windows (PowerShell)** examples on this page require PowerShell 7.3 or lat
 
 ## Start the gateway
 
-The commands below use version `1.2.0`. Substitute the API Platform AI Gateway release version you want to run in the download URL, the archive name, and the directory name.
+The commands below use version `1.2.0`. Substitute the Choreo AI Gateway release version you want to run in the download URL, the archive name, and the directory name.
 
 === "Linux / macOS"
 

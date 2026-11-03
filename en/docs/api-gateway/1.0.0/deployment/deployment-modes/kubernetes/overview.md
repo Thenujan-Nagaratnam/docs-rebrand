@@ -1,37 +1,37 @@
 ---
-title: "API Platform Kubernetes Gateway (V2.0.0)"
-description: "Overview of API Platform Kubernetes Gateway V2.0.0 deployment modes: standalone, operator-managed, and Kubernetes Gateway API workflows."
+title: "Choreo Kubernetes Gateway (V2.0.0)"
+description: "Overview of Choreo Kubernetes Gateway V2.0.0 deployment modes: standalone, operator-managed, and Kubernetes Gateway API workflows."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/1.0.0/deployment/deployment-modes/kubernetes/overview/
 md_url: https://wso2.com/api-platform/docs/api-gateway/1.0.0/deployment/deployment-modes/kubernetes/overview.md
 tags:
   - api-gateway
   - kubernetes
   - deployment
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-19
 content_type: "overview"
 ---
 
-# API Platform Kubernetes Gateway (V2.0.0)
+# Choreo Kubernetes Gateway (V2.0.0)
 
-API Platform Gateway is the latest evolution of the WSO2 Kubernetes gateway experience.  
-If you are coming from WSO2 Kubernetes gateway `1.3.0`, treat this as the successor track with a broader API Platform integration model and improved Kubernetes-native workflows.
+Choreo API Gateway is the successor to APK, the earlier Kubernetes gateway.  
+If you are coming from APK `1.3.0`, treat this as the successor track with a broader model for integrating with API Management and improved Kubernetes-native workflows.
 
-- Previous generation (reference): [WSO2 APK 1.3.0 docs](https://apk.docs.wso2.com/en/latest/)
-- Current generation: API Platform Kubernetes Gateway V2.0.0 (this documentation set)
+- Previous generation (reference): [APK 1.3.0 docs](https://apk.docs.wso2.com/en/latest/)
+- Current generation: Choreo Kubernetes Gateway V2.0.0 (this documentation set)
 
 ## What Is New in V2.0.0
 
-- Unified API Platform gateway model for both standalone and operator-driven deployments.
+- Unified gateway model for both standalone and operator-driven deployments.
 - Native support for Kubernetes Operator workflows and GitOps-style resource management.
 - Flexible API exposure model:
-    - API Platform CRDs (`APIGateway`, `RestApi`, and related CRDs)
+    - Choreo API Gateway CRDs (`APIGateway`, `RestApi`, and related CRDs)
     - Kubernetes Gateway API (`GatewayClass`, `Gateway`, `HTTPRoute`, optional `APIPolicy`)
 - Improved extensibility for policies and secret/config-based parameter references.
 
-## Benefits of API Platform Kubernetes Gateway V2.0.0
+## Benefits of Choreo Kubernetes Gateway V2.0.0
 
-### Unified API Platform Model
+### Unified Gateway Model
 
 - Single gateway model covering both standalone and operator-driven deployments, removing the fragmentation from the APK 1.3.0 era.
 
@@ -41,7 +41,7 @@ If you are coming from WSO2 Kubernetes gateway `1.3.0`, treat this as the succes
 
 ### Flexible API Exposure Model
 
-- Supports both WSO2-native CRDs and the standard Kubernetes Gateway API, avoiding vendor lock-in.
+- Supports both the gateway's own CRDs and the standard Kubernetes Gateway API, avoiding vendor lock-in.
 
 ### Extensible Policy Engine
 
@@ -81,7 +81,7 @@ Use this mode when you want operator-managed lifecycle, declarative resources, a
 
 - Installs the Gateway Operator via Helm.
 - Supports:
-    - API Platform CRD path (`APIGateway` + `RestApi`)
+    - Choreo API Gateway CRD path (`APIGateway` + `RestApi`)
     - Kubernetes Gateway API path (`Gateway` + `HTTPRoute`)
 - Guide: [`gateway-operator.md`](./gateway-operator.md)
 
@@ -92,7 +92,7 @@ Use this mode when you want operator-managed lifecycle, declarative resources, a
 
 ## Policy Configuration
 
-API Platform Kubernetes Gateway V2.0.0 supports attaching policies to APIs deployed in either mode. Policies control request/response mediation, rate limiting, authentication, and other gateway behaviors.
+Choreo Kubernetes Gateway V2.0.0 supports attaching policies to APIs deployed in either mode. Policies control request/response mediation, rate limiting, authentication, and other gateway behaviors.
 
 For a full reference on available policies and how to configure them, see [Policy Configuration Overview](https://wso2.com/api-platform/docs/api-gateway/policies/overview/).
 

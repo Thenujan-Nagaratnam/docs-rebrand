@@ -7,7 +7,7 @@ tags:
   - ai-workspace
   - platform-api
   - security
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-08-07
 content_type: "reference"
 ---
@@ -86,7 +86,7 @@ If omitted, all types are returned.
       "expiresAt": "2019-08-24T14:15:22Z",
       "issuer": "api-platform-devportal",
       "allowedTargets": "string",
-      "artifactId": "wso2-openai-provider",
+      "artifactId": "choreo-openai-provider",
       "artifactType": "RestApi"
     }
   ],

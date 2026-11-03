@@ -1,6 +1,6 @@
 ---
 title: "Create API Proxy for AWS Bedrock"
-description: "Create and deploy an API proxy for the AWS Bedrock provider in WSO2 API Platform, configure backend authentication, and publish it."
+description: "Create and deploy an API proxy for the AWS Bedrock provider in Choreo API Management, configure backend authentication, and publish it."
 canonical_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/awsbedrock/
 md_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/awsbedrock.md
 tags:
@@ -8,7 +8,7 @@ tags:
   - api-proxy
   - ai-gateway
   - aws-bedrock
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-18
 content_type: "how-to"
 ---
@@ -19,9 +19,9 @@ Follow the steps below to create an AI API:
 
 ---
 
-## 1. Access the API Platform Console
+## 1. Access the API Management Console
 
-1. Sign in to the [API Platform Console](https://console.bijira.dev/) and select your project.  
+1. Sign in to the [API Management Console](https://console.bijira.dev/) and select your project.  
 
 ---
 
@@ -88,4 +88,4 @@ Follow the steps below to create an AI API:
 
 - **Publish the API for consumers** to enable integration into applications. See [Lifecycle Management](../../develop-api-proxy/lifecycle-management.md).  
 
-By following these steps, you can efficiently integrate Open AI services into your API Platform environment and manage them with ease.  
+By following these steps, you can efficiently integrate Open AI services into your API Management environment and manage them with ease.  

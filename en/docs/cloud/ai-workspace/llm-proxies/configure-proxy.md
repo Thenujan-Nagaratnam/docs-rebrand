@@ -7,7 +7,7 @@ tags:
   - cloud
   - ai-workspace
   - llm-proxies
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-10-19
 content_type: "how-to"
 ---
@@ -21,7 +21,7 @@ This guide walks you through creating an App LLM Proxy, optionally attaching gua
 ## Prerequisites
 
 !!! info "Before You Begin"
-    - Access to API Platform Console with **Admin** or **Developer** role
+    - Access to API Management Console with **Admin** or **Developer** role
     - At least one [configured and deployed LLM Provider](../llm-providers/configure-provider.md)
 
 ---

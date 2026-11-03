@@ -1,20 +1,20 @@
 ---
 title: "Gateway Logging"
-description: "Configure centralized log collection for API Platform AI Gateway using Fluent Bit, OpenSearch, and alternative logging stacks."
+description: "Configure centralized log collection for Choreo AI Gateway using Fluent Bit, OpenSearch, and alternative logging stacks."
 canonical_url: https://wso2.com/api-platform/docs/ai-gateway/1.0.0/observability/logging/
 md_url: https://wso2.com/api-platform/docs/ai-gateway/1.0.0/observability/logging.md
 tags:
   - ai-gateway
   - observability
   - devops
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-16
 content_type: "how-to"
 ---
 
 # Gateway Logging
 
-This guide explains how to implement and configure logging for the API Platform Gateway components.
+This guide explains how to implement and configure logging for the Choreo API Gateway components.
 
 ## Overview
 

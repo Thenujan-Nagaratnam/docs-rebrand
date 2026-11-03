@@ -11,7 +11,7 @@ tags:
   - analytics
   - mcp
   - ai-workspace
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-09-18
 content_type: "how-to"
 ---
@@ -22,7 +22,7 @@ content_type: "how-to"
 
 When AI agents call tools through your gateway, ordinary API monitoring tells you very little. A request count doesn't say which tool the agent reached for, how many agent runs it took, or whether a failure came from the agent or from your tool.
 
-The WSO2 AI Gateway reports on the Model Context Protocol (MCP) proxies that expose your tools to agents. For each one you can observe call volume per tool, agent sessions, which client runtimes are calling, latency, and the error types behind every failure.
+The Choreo AI Gateway reports on the Model Context Protocol (MCP) proxies that expose your tools to agents. For each one you can observe call volume per tool, agent sessions, which client runtimes are calling, latency, and the error types behind every failure.
 
 This guide shows you where to find each of those figures and how to read them.
 
@@ -48,7 +48,7 @@ This guide shows you where to find each of those figures and how to read them.
 
 ## Prerequisites
 
-- A WSO2 API Platform account. [Sign up for free](https://console.bijira.dev).
+- A Choreo API Management account. [Sign up for free](https://console.bijira.dev).
 - An AI gateway that shows **Active** in the AI Workspace. See [Setting up an AI Gateway](../../cloud/ai-workspace/ai-gateways/setting-up.md).
 - An [MCP proxy](../../cloud/ai-workspace/mcp-proxies/configure-proxy.md) fronting an MCP server, deployed to that gateway.
 - The invoke URL for the proxy, and an API key if the proxy has authentication enabled.
@@ -57,7 +57,7 @@ This guide shows you where to find each of those figures and how to read them.
 If you're new to the AI Workspace, [AI Workspace quick start guide](../../cloud/ai-workspace/quickstart.md) covers the gateway and proxy setup end to end.
 
 !!! note
-    Insights in the AI Workspace is powered by [Moesif](https://www.moesif.com/) and comes integrated, so there's nothing to connect. If your organization was created before February 20, 2026 and you already have a Moesif organization you want to use, see [Integrate API Platform with Moesif](../../cloud/monitoring-and-insights/integrate-bijira-with-moesif.md).
+    Insights in the AI Workspace is powered by [Moesif](https://www.moesif.com/) and comes integrated, so there's nothing to connect. If your organization was created before February 20, 2026 and you already have a Moesif organization you want to use, see [Integrate API Management with Moesif](../../cloud/monitoring-and-insights/integrate-bijira-with-moesif.md).
 
 ## Step 1: Send traffic through your gateway
 
@@ -135,7 +135,7 @@ Follow the same sequence here. Skipping it still produces tool calls, but the pa
 
 ## Step 2: Open Insights and set the scope
 
-1. Sign in to [WSO2 API Platform](https://console.bijira.dev/), then click **AI Workspace** in the header.
+1. Sign in to [Choreo API Management](https://console.bijira.dev/), then click **AI Workspace** in the header.
 2. Select your organization and project from the selectors at the top of the page.
 3. In the left navigation menu, click **Insights**.
 4. Set **Environment** to the environment your proxy is deployed to, such as **Development**.

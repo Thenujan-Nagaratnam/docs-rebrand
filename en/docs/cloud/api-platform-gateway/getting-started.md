@@ -1,27 +1,27 @@
 ---
 title: "Self-hosted gateway quick start guide"
-description: "Set up an API Platform Self-Hosted Gateway in your own infrastructure and connect it to the API Platform Cloud control plane."
+description: "Set up an API Management Self-Hosted Gateway in your own infrastructure and connect it to the API Management Cloud control plane."
 canonical_url: https://wso2.com/api-platform/docs/cloud/api-platform-gateway/getting-started/
 md_url: https://wso2.com/api-platform/docs/cloud/api-platform-gateway/getting-started.md
 tags:
   - cloud
   - api-gateway
   - hybrid-deployment
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-11
 content_type: "quickstart"
 ---
 
 # Self-hosted gateway quick start guide
 
-This guide walks you through setting up an API Platform Self-Hosted Gateway in your environment. Follow these quick steps to get your gateway running and connected to API Platform's control plane.
+This guide walks you through setting up an API Management Self-Hosted Gateway in your environment. Follow these quick steps to get your gateway running and connected to API Management's control plane.
 
 !!! note
     This feature is currently available in the **US region** only.
 
 ## Overview
 
-The Self-Hosted Gateway enables you to run the API Platform API Gateway in your own infrastructure while maintaining centralized management through API Platform's control plane. This guide covers the fastest way to get started.
+The Self-Hosted Gateway enables you to run the Choreo API Gateway in your own infrastructure while maintaining centralized management through API Management's control plane. This guide covers the fastest way to get started.
 
 
 ## Prerequisites
@@ -33,15 +33,15 @@ Before you begin, ensure you have:
 - **Docker** installed and running (for Quick Start)
 - **Docker Compose** installed
 
-## Create a Self-Hosted Gateway in API Platform Console
+## Create a Self-Hosted Gateway in API Management Console
 
-1. Sign in to [API Platform Console](https://console.bijira.dev).
-2. Go to **Organization Level** in API Platform.
+1. Sign in to [API Management Console](https://console.bijira.dev).
+2. Go to **Organization Level** in the API Management Console.
 3. From the left navigation, select **Admin** → **Gateways**.
 
-    ![Gateways page showing API Platform tab with one WSO2-Managed gateway listed and Add Self-Hosted Gateway button](../../assets/img/api-platform-gateway/gateway/gateway-list-empty.png)
+    ![Gateways page showing API Management tab with one Choreo-Managed gateway listed and Add Self-Hosted Gateway button](../../assets/img/api-platform-gateway/gateway/gateway-list-empty.png)
 
-4. Select the **API Platform** tab.
+4. Select the **API Management** tab.
 5. Click **+ Add Self-Hosted Gateway**.
 6. Provide the following details:
 
@@ -116,7 +116,7 @@ Before you begin, ensure you have:
     curl http://localhost:9094/api/admin/v1/health
     ```
 
-    The gateway should show as **Active** in the API Platform Console under **Gateways**.
+    The gateway should show as **Active** in the API Management Console under **Gateways**.
 
 ## Add API and Invoke
 
@@ -132,7 +132,7 @@ In this guide, you will specify a URL to an OpenAPI definition of a sample API t
 1. Navigate to **projects**.
 
 
-    ![WSO2 API Platform header showing Organization dropdown with jamesdoe selected and Select Project button](../../assets/img/api-platform-gateway/gateway/navigate-project.png)
+    ![Choreo API Management header showing Organization dropdown with jamesdoe selected and Select Project button](../../assets/img/api-platform-gateway/gateway/navigate-project.png)
 
 
 2. To create a new project for your APIs, click **+ Create Project** and follow the setup steps. Otherwise, select **Default** to continue with the default project.

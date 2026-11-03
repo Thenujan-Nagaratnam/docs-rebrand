@@ -1,24 +1,24 @@
 ---
-title: "API Platform Gateway Quick Start Guide"
-description: "Run API Platform Gateway in standalone mode with Docker Compose, deploy your first REST API, and invoke it through the gateway in minutes."
+title: "Choreo API Gateway Quick Start Guide"
+description: "Run Choreo API Gateway in standalone mode with Docker Compose, deploy your first REST API, and invoke it through the gateway in minutes."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/1.0.0/quick-start-guide/
 md_url: https://wso2.com/api-platform/docs/api-gateway/1.0.0/quick-start-guide.md
 tags:
   - api-gateway
   - quickstart
   - docker
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-08-11
 content_type: "quickstart"
 ---
 
 # Quick Start Guide
 
-This guide walks you through running the API Platform Gateway in standalone mode using Docker Compose. Follow these steps to get your gateway running, deploy a REST API, and invoke it in minutes.
+This guide walks you through running the Choreo API Gateway in standalone mode using Docker Compose. Follow these steps to get your gateway running, deploy a REST API, and invoke it in minutes.
 
 ## Overview
 
-The API Platform Gateway in standalone mode runs entirely in your own infrastructure without requiring a connection to any external control plane. All API configurations are managed directly through the gateway's built-in management API. This guide covers the fastest way to get started.
+The Choreo API Gateway in standalone mode runs entirely in your own infrastructure without requiring a connection to any external control plane. All API configurations are managed directly through the gateway's built-in management API. This guide covers the fastest way to get started.
 
 ## Prerequisites
 
@@ -41,7 +41,7 @@ docker compose version
 
 ### Step 1: Download the Gateway
 
-Run this command in your terminal to download and unzip the API Platform Gateway distribution:
+Run this command in your terminal to download and unzip the Choreo API Gateway distribution:
 
 ```bash
 wget https://github.com/wso2/api-platform/releases/download/gateway/v1.0.0/wso2apip-api-gateway-1.0.0.zip
@@ -182,7 +182,7 @@ This stops the containers and removes the `controller-data` volume. The next sta
 Your standalone gateway is now running! Here's what to do next:
 
 - **Configure Policies**: Apply traffic management, security, and transformation [policies](policies/overview.md) to your APIs
-- **Connect to API Platform Cloud**: Run the gateway as a [Self-Hosted Gateway](../../cloud/api-platform-gateway/getting-started.md) connected to the API Platform control plane for centralized management and analytics
+- **Connect to API Management Cloud**: Run the gateway as a [Self-Hosted Gateway](../../cloud/api-platform-gateway/getting-started.md) connected to the API Management control plane for centralized management and analytics
 
 ## Advanced Configuration
 

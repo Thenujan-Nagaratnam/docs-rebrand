@@ -9,7 +9,7 @@ tags:
   - mcp
   - mcp-hub
   - claude-desktop
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-23
 content_type: "tutorial"
 ---
@@ -35,7 +35,7 @@ In this guide, you will walk through a scenario where an AI engineer is building
 
 ## Prerequisites
 
-- A WSO2 API Platform account with access to the MCP Hub.
+- A Choreo API Management account with access to the MCP Hub.
 - Claude Desktop installed. Download from [claude.ai/download](https://claude.ai/download).
 
 ---
@@ -47,7 +47,7 @@ In this guide, you will walk through a scenario where an AI engineer is building
     |  browses MCP catalog (by server name)
     v
 +--------------------------------------+
-|  WSO2 MCP Hub                        |
+|  Choreo MCP Hub                      |
 |  catalog · tool schemas              |
 |  MCP Server URLs                     |
 |  OAuth2 app creation + token gen     |
@@ -58,7 +58,7 @@ In this guide, you will walk through a scenario where an AI engineer is building
     |  tool call + OAuth2
     v
 +-----------------------------+
-|  WSO2 AI Gateway            |
+|  Choreo AI Gateway          |
 |  OAuth2 · rate limiting     |
 |  audit logging              |
 +-----------------------------+

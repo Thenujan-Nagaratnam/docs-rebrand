@@ -7,36 +7,36 @@ tags:
   - analytics
   - moesif
   - api-management
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-07-03
 content_type: "overview"
 ---
   
-Moesif Basic provides a frictionless and integrated API analytics experience in WSO2 API Platform at no additional expense under your current WSO2 subscription. Without any complex setup or instrumentation, you get real-time observability and telemetry across heterogeneous API environments. You can leverage this unified telemetry plane to monitor traffic, audit system behaviors, diagnose infrastructure latencies, and more. WSO2 gateways directly integrate with and route telemetry to Moesif, helping enterprise architects eliminate the overhead associated with constructing bespoke analytical pipelines.
+Moesif Basic provides a frictionless and integrated API analytics experience in Choreo API Management at no additional expense under your current Choreo subscription. Without any complex setup or instrumentation, you get real-time observability and telemetry across heterogeneous API environments. You can leverage this unified telemetry plane to monitor traffic, audit system behaviors, diagnose infrastructure latencies, and more. Choreo gateways directly integrate with and route telemetry to Moesif, helping enterprise architects eliminate the overhead associated with constructing bespoke analytical pipelines.
 
-This document describes the setup processes and the available features to help you get started with Moesif in WSO2 API Platform. 
+This document describes the setup processes and the available features to help you get started with Moesif in Choreo API Management. 
 
 ## Setup and access configurations
 
 Moesif is available in: 
 
-* SaaS/cloud-managed endpoints in WSO2 API Platform Cloud  
-* Self-managed, hybrid deployments using the self-hosted API Platform Gateway and API Manager
+* SaaS/cloud-managed endpoints in Choreo API Management Cloud  
+* Self-managed, hybrid deployments using the self-hosted Choreo API Gateway and API Manager
 
-### SaaS control plane in WSO2 API Platform Cloud
+### SaaS control plane in Choreo API Management Cloud
 
 For managed SaaS environments, setup is executed entirely through the cloud Console.
 
 When you create an organization using the Console, you can start using Moesif Basic right away without any additional steps. To access it, from the organization or project view in the Console, select **Insights** and then **API Insights** in the navigation menu.
 
-### Self-Hosted Platform Gateway (WSO2 API Platform)
+### Self-hosted gateways (Choreo API Management)
 
 For self-hosted Platform API and AI gateways, follow these instructions:
 
 * [Moesif Analytics in API Gateway](../api-gateway/1.2.0/analytics/moesif-analytics.md)  
 * [Moesif Analytics in AI Gateway](../ai-gateway/1.2.0/analytics/moesif-analytics.md) 
 
-### Self-Managed WSO2 API Manager
+### Self-Managed Choreo API Manager
 
 Follow the instructions in [Moesif Analytics Integration in API Manager docs](https://apim.docs.wso2.com/en/latest/monitoring/api-analytics/moesif-analytics/moesif-integration-guide/).
 
@@ -44,16 +44,16 @@ Follow the instructions in [Moesif Analytics Integration in API Manager docs](ht
 
 To see your first API calls in Moesif, follow these steps:
 
-1. Deploy an API and invoke it. Follow the quick start guide for [API Platform Cloud](../cloud/introduction/quick-start-guide.md), the [API Gateway](../api-gateway/1.2.0/quick-start-guide.md), or the [AI Gateway](../ai-gateway/1.2.0/quick-start-guide.md).
+1. Deploy an API and invoke it. Follow the quick start guide for [API Management Cloud](../cloud/introduction/quick-start-guide.md), the [API Gateway](../api-gateway/1.2.0/quick-start-guide.md), or the [AI Gateway](../ai-gateway/1.2.0/quick-start-guide.md).
 2. Set up Moesif for your deployment, as described in [Setup and access configurations](#setup-and-access-configurations). For a self-hosted gateway, add the Moesif configuration to the gateway's `config.toml` file and restart the gateway.
 3. Send a few more requests through your gateway.
-4. Open the analytics dashboards. In API Platform Cloud, select **Insights**, then **API Insights**. For a self-hosted gateway, open your Moesif dashboard.
+4. Open the analytics dashboards. In API Management Cloud, select **Insights**, then **API Insights**. For a self-hosted gateway, open your Moesif dashboard.
 
 New to Moesif? Start with the [Moesif overview](https://www.moesif.com/docs/getting-started/overview/) and [API observability](https://www.moesif.com/docs/getting-started/api-observability/) guides.
 
 ## How to Use Moesif Basic 
 
-Moesif Basic provides real-time traffic observability, automated email alerting, and highly optimized analytics panels accessible directly from the API Platform Cloud Console and API Manager Publisher Portal.
+Moesif Basic provides real-time traffic observability, automated email alerting, and highly optimized analytics panels accessible directly from the API Management Cloud Console and API Manager Publisher Portal.
 
 ### Real-Time Alerts
 

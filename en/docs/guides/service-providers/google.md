@@ -1,6 +1,6 @@
 ---
 title: "Google guides"
-description: "Use WSO2 API Platform to route Google Gemini CLI through AI Gateway, govern Gemini model traffic, and send gateway telemetry to Google Cloud."
+description: "Use Choreo API Management to route Google Gemini CLI through AI Gateway, govern Gemini model traffic, and send gateway telemetry to Google Cloud."
 canonical_url: https://wso2.com/api-platform/docs/guides/service-providers/google/
 md_url: https://wso2.com/api-platform/docs/guides/service-providers/google.md
 tags:
@@ -9,14 +9,14 @@ tags:
   - gemini
   - gemini-cli
   - service-provider-guides
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-10-21
 content_type: "reference"
 ---
 
 # Govern Gemini models and Gemini CLI
 
-WSO2 API Platform works alongside the Google products and services you already use. Govern Gemini model traffic, route Gemini CLI through AI Gateway, and send gateway telemetry to Google Cloud.
+Choreo API Management works alongside the Google products and services you already use. Govern Gemini model traffic, route Gemini CLI through AI Gateway, and send gateway telemetry to Google Cloud.
 
 ## End-to-end guides
 
@@ -34,7 +34,7 @@ A step-by-step guide for Gemini CLI.
 
 ## AI Gateway with Gemini models
 
-Route, secure, and govern traffic to Gemini models through WSO2 AI Gateway, including traffic from Gemini CLI.
+Route, secure, and govern traffic to Gemini models through Choreo AI Gateway, including traffic from Gemini CLI.
 
 <div class="vendor-cap" markdown="1">
 
@@ -113,12 +113,12 @@ Point the collector at Cloud Monitoring for metrics and at Cloud Trace for trace
 
 ## Architecture and responsibility model
 
-WSO2 API Platform and Google split the work like this:
+Choreo API Management and Google split the work like this:
 
-| Scenario | WSO2 role | Google role | Runtime traffic |
+| Scenario | Choreo API Management role | Google role | Runtime traffic |
 | --- | --- | --- | --- |
-| Gemini CLI through AI Gateway | Authenticates developers and applies guardrails, rate limits, and analytics | Hosts the Gemini models and bills the API key | Goes through WSO2 AI Gateway to the Gemini API |
-| Applications calling Gemini models | Proxies and governs LLM requests | Hosts the Gemini models | Goes through WSO2 AI Gateway to the Gemini API |
+| Gemini CLI through AI Gateway | Authenticates developers and applies guardrails, rate limits, and analytics | Hosts the Gemini models and bills the API key | Goes through Choreo AI Gateway to the Gemini API |
+| Applications calling Gemini models | Proxies and governs LLM requests | Hosts the Gemini models | Goes through Choreo AI Gateway to the Gemini API |
 | Gateway telemetry in Google Cloud | Emits metrics and traces from the gateway | Stores and displays the telemetry | The collector sends telemetry to Google Cloud without affecting API traffic |
 
 ## Learn more

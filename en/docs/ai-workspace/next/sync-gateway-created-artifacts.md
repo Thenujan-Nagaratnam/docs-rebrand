@@ -7,7 +7,7 @@ tags:
   - cloud
   - ai-workspace
   - ai-gateway
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-09-30
 content_type: "how-to"
 ---
@@ -148,7 +148,7 @@ kind: LlmProvider
 metadata:
   name: my-llm-provider
 spec:
-  displayName: WSO2 My LLM Provider
+  displayName: Choreo My LLM Provider
   version: v1.0
   context: /openai-dp-1
   template: my-llm-provider-template   # ← must match the template's metadata.name
@@ -174,11 +174,11 @@ The proxy belongs to a project (the `project-id` annotation) and links to the LL
 apiVersion: gateway.api-platform.wso2.com/v1
 kind: LlmProxy
 metadata:
-  name: wso2con-assistant
+  name: choreocon-assistant
   annotations:
     "gateway.api-platform.wso2.com/project-id": "default"   # ← must be an existing project
 spec:
-  displayName: WSO2 Con Assistant
+  displayName: Choreo Con Assistant
   version: v1.0
   context: "/project-1/assistant"
   provider:

@@ -1,6 +1,6 @@
 ---
 title: "Token-Based Rate Limiting for AI APIs"
-description: "Configure token-based rate limiting on AI API proxies in WSO2 API Platform to control usage and cost per prompt, completion, and total tokens."
+description: "Configure token-based rate limiting on AI API proxies in Choreo API Management to control usage and cost per prompt, completion, and total tokens."
 canonical_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/token-ratelimit/
 md_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/token-ratelimit.md
 tags:
@@ -8,7 +8,7 @@ tags:
   - api-proxy
   - ai-gateway
   - rate-limiting
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-18
 content_type: "how-to"
 ---
@@ -16,7 +16,7 @@ content_type: "how-to"
 # Token-based rate limiting
 
 AI services often incur costs on a per-token basis, making usage control critical.
-API Platform’s AI Gateway introduces token-based rate limiting that can be applied at the API level.
+API Management’s AI Gateway introduces token-based rate limiting that can be applied at the API level.
 
 ## Configure Token Based Ratelimit Policy
 

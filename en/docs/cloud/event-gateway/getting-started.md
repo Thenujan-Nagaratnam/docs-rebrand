@@ -1,27 +1,27 @@
 ---
 title: "Event Gateway quick start guide"
-description: "Create an Event Gateway in the API Platform Console, deploy a WebSub API proxy, and test it end to end."
+description: "Create an Event Gateway in the API Management Console, deploy a WebSub API proxy, and test it end to end."
 canonical_url: https://wso2.com/api-platform/docs/cloud/event-gateway/getting-started/
 md_url: https://wso2.com/api-platform/docs/cloud/event-gateway/getting-started.md
 tags:
   - cloud
   - event-gateway
   - quickstart
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-23
 content_type: "quickstart"
 ---
 
 # Event Gateway quick start guide
 
-This guide walks you through setting up an API Platform Event Gateway in your environment. Follow these quick steps to get your gateway running and connected to API Platform's control plane.
+This guide walks you through setting up a Choreo Event Gateway in your environment. Follow these quick steps to get your gateway running and connected to API Management's control plane.
 
 !!! note
     This feature is currently available in the **US region** only.
 
 ## Overview
 
-The Event Gateway enables you to run the API Platform Event Gateway in your own infrastructure while maintaining centralized management through API Platform's control plane. This guide covers the fastest way to get started.
+The Event Gateway enables you to run the Choreo Event Gateway in your own infrastructure while maintaining centralized management through API Management's control plane. This guide covers the fastest way to get started.
 
 
 ## Prerequisites
@@ -33,13 +33,13 @@ Before you begin, ensure you have:
 - **Docker** installed and running (for Quick Start)
 - **Docker Compose** installed
 
-## Create an Event Gateway in API Platform Console
+## Create an Event Gateway in API Management Console
 
-1. Sign in to [API Platform Console](https://console.bijira.dev).
-2. Go to **Organization Level** in API Platform.
+1. Sign in to [API Management Console](https://console.bijira.dev).
+2. Go to **Organization Level** in the API Management Console.
 3. From the left navigation, select **Admin** → **Gateways**.
 
-4. Select the **API Platform** tab.
+4. Select the **API Management** tab.
 5. Click **+ Add Self-Hosted Gateway**.
 6. Select **Event Gateway** as the Type.
 7. Provide the following details:
@@ -101,7 +101,7 @@ docker compose ps
 curl http://localhost:9002/health
 ```
 
-The gateway should show as **Active** in the API Platform Console under **Gateways**.
+The gateway should show as **Active** in the API Management Console under **Gateways**.
 
 ## Add API and Invoke
 

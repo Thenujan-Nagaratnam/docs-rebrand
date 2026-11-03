@@ -1,12 +1,12 @@
 ---
 title: "Management API Schemas"
-description: "JSON schema definitions for all API Platform Gateway Controller management API request and response objects."
+description: "JSON schema definitions for all Choreo API Gateway Controller management API request and response objects."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/next/gateway-controller-management-api/schemas/
 md_url: https://wso2.com/api-platform/docs/api-gateway/next/gateway-controller-management-api/schemas.md
 tags:
   - api-gateway
   - management-api
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-09-30
 content_type: "reference"
 ---
@@ -2230,7 +2230,7 @@ and
   "apiVersion": "gateway.api-platform.wso2.com/v1",
   "kind": "LlmProvider",
   "metadata": {
-    "name": "wso2-openai-provider"
+    "name": "choreo-openai-provider"
   },
   "spec": {
     "displayName": "OpenAI Provider",
@@ -2301,7 +2301,7 @@ and
   "apiVersion": "gateway.api-platform.wso2.com/v1",
   "kind": "LlmProvider",
   "metadata": {
-    "name": "wso2-openai-provider"
+    "name": "choreo-openai-provider"
   },
   "spec": {
     "displayName": "OpenAI Provider",
@@ -2340,7 +2340,7 @@ and
     }
   },
   "status": {
-    "id": "wso2-openai-provider",
+    "id": "choreo-openai-provider",
     "state": "deployed",
     "createdAt": "2026-04-24T07:21:13Z",
     "updatedAt": "2026-04-24T07:21:13Z",
@@ -2374,7 +2374,7 @@ and
 
 ```json
 {
-  "displayName": "WSO2 OpenAI Provider",
+  "displayName": "Choreo OpenAI Provider",
   "version": "v1.0",
   "context": "/openai",
   "vhost": "api.openai.com",
@@ -2581,7 +2581,7 @@ continued
 
 ```json
 {
-  "id": "wso2-openai-provider",
+  "id": "choreo-openai-provider",
   "auth": {
     "type": "api-key",
     "header": "string",
@@ -2857,7 +2857,7 @@ Request/response translator applied when this provider is the selected upstream.
     "version": "v1.0",
     "context": "/openai-proxy",
     "provider": {
-      "id": "wso2-openai-provider"
+      "id": "choreo-openai-provider"
     },
     "policies": []
   }
@@ -2900,7 +2900,7 @@ Request/response translator applied when this provider is the selected upstream.
     "version": "v1.0",
     "context": "/openai-proxy",
     "provider": {
-      "id": "wso2-openai-provider"
+      "id": "choreo-openai-provider"
     },
     "policies": []
   },
@@ -2944,7 +2944,7 @@ and
   "context": "/openai",
   "vhost": "api.openai.com",
   "provider": {
-    "id": "wso2-openai-provider",
+    "id": "choreo-openai-provider",
     "auth": {
       "type": "api-key",
       "header": "string",

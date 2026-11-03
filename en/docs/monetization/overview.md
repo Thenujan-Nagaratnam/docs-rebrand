@@ -1,13 +1,13 @@
 ---
 title: "API Monetization overview"
-description: "Generate revenue from your APIs with Stripe-powered paid subscription plans and flexible pricing models in API Platform."
+description: "Generate revenue from your APIs with Stripe-powered paid subscription plans and flexible pricing models in API Management."
 canonical_url: https://wso2.com/api-platform/docs/monetization/overview/
 md_url: https://wso2.com/api-platform/docs/monetization/overview.md
 tags:
   - cloud
   - monetization
   - billing
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-23
 content_type: "overview"
 ---
@@ -16,18 +16,18 @@ content_type: "overview"
 
 ## What is API Monetization?
 
-API monetization allows organizations to generate revenue from their APIs by offering paid subscription plans to API consumers. By integrating with Stripe as a payment provider, API Platform enables organizations to define flexible pricing models and manage billing for API usage directly from the console.
+API monetization allows organizations to generate revenue from their APIs by offering paid subscription plans to API consumers. By integrating with Stripe as a payment provider, API Management enables organizations to define flexible pricing models and manage billing for API usage directly from the console.
 
 ## API Monetization Overview
 
-With API monetization in API Platform, organizations can seamlessly monetize their APIs by creating paid subscription plans with various pricing models. This allows you to:
+With API monetization in API Management, organizations can seamlessly monetize their APIs by creating paid subscription plans with various pricing models. This allows you to:
 
-- **Integrate with Stripe:** Connect your Stripe account to API Platform to handle payments and billing securely.
+- **Integrate with Stripe:** Connect your Stripe account to API Management to handle payments and billing securely.
 - **Define Flexible Pricing Models:** Create subscription plans using pricing models such as Free, Flat, Unit, Volume, and Graduated to match different business needs.
 - **Enable Monetization Per API:** Choose which APIs offer paid plans, giving you granular control over your monetization strategy.
 - **Manage Subscriptions:** API consumers can discover and subscribe to paid plans via the Developer Portal, streamlining the purchasing experience.
 
-By monetizing APIs through API Platform, organizations gain a streamlined way to offer tiered access, manage billing, and grow API-driven revenue.
+By monetizing APIs through API Management, organizations gain a streamlined way to offer tiered access, manage billing, and grow API-driven revenue.
 
 ## Getting Started
 

@@ -1,12 +1,12 @@
 ---
 title: "Management API: WebSub API Management"
-description: "REST API reference for creating, listing, updating, and deleting WebSub API configurations and API keys in API Platform Gateway."
+description: "REST API reference for creating, listing, updating, and deleting WebSub API configurations and API keys in Choreo API Gateway."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/1.1.0/gateway-controller-management-api/websub-api-management/
 md_url: https://wso2.com/api-platform/docs/api-gateway/1.1.0/gateway-controller-management-api/websub-api-management.md
 tags:
   - api-gateway
   - management-api
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-17
 content_type: "reference"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Import WebSocket API Contract"
-description: "Create a WebSocket API proxy by importing an AsyncAPI contract URL in WSO2 API Platform, then configure, deploy, and test it."
+description: "Create a WebSocket API proxy by importing an AsyncAPI contract URL in Choreo API Management, then configure, deploy, and test it."
 canonical_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/my-apis/websocket/import-api-contract/
 md_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/my-apis/websocket/import-api-contract.md
 tags:
@@ -8,7 +8,7 @@ tags:
   - api-proxy
   - websocket
   - asyncapi
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-18
 content_type: "how-to"
 ---
@@ -27,8 +27,8 @@ In this guide, you will:
 
 ## Prerequisites
 
-- If you're signing in to the API Platform Console for the first time, create an organization:
-    1. Go to [API Platform Console](https://console.bijira.dev/) and sign in using your preferred method.
+- If you're signing in to the API Management Console for the first time, create an organization:
+    1. Go to [API Management Console](https://console.bijira.dev/) and sign in using your preferred method.
     2. Enter a unique organization name. For example, `Stark Industries`.
     3. Read and accept the privacy policy and terms of use.
     4. Click **Create**.
@@ -39,7 +39,7 @@ In this guide, you will:
 
 In this guide, you will specify a URL to an AsyncAPI definition of a sample API to create a WebSocket API proxy.
 
-1. Go to [API Platform Console](https://console.bijira.dev/) and sign in. This opens the project home page.
+1. Go to [API Management Console](https://console.bijira.dev/) and sign in. This opens the project home page.
 2. If you already have one or more components in your project, click + Create. Otherwise, proceed to the next step.
 3. Select **Import API Contract**.
 4. Select the API Type as **WebSocket**.

@@ -1,13 +1,13 @@
 ---
 title: "Management API: LLM Proxy Management"
-description: "REST API reference for creating, listing, updating, and deleting LLM proxy configurations and API keys in API Platform Gateway."
+description: "REST API reference for creating, listing, updating, and deleting LLM proxy configurations and API keys in Choreo API Gateway."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/1.1.0/gateway-controller-management-api/llm-proxy-management/
 md_url: https://wso2.com/api-platform/docs/api-gateway/1.1.0/gateway-controller-management-api/llm-proxy-management.md
 tags:
   - api-gateway
   - management-api
   - llm
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-17
 content_type: "reference"
 ---
@@ -50,7 +50,7 @@ Add a new LLM proxy to the Gateway. A proxy defines how to interact with an LLM 
     "version": "v1.0",
     "context": "/openai-proxy",
     "provider": {
-      "id": "wso2-openai-provider"
+      "id": "choreo-openai-provider"
     },
     "policies": []
   }
@@ -88,7 +88,7 @@ Required roles: `admin`, `developer`
     "version": "v1.0",
     "context": "/openai-proxy",
     "provider": {
-      "id": "wso2-openai-provider"
+      "id": "choreo-openai-provider"
     },
     "policies": []
   },
@@ -175,7 +175,7 @@ Required roles: `admin`, `developer`
         "version": "v1.0",
         "context": "/openai-proxy",
         "provider": {
-          "id": "wso2-openai-provider"
+          "id": "choreo-openai-provider"
         },
         "policies": []
       },
@@ -314,7 +314,7 @@ Required roles: `admin`, `developer`
     "version": "v1.0",
     "context": "/openai-proxy",
     "provider": {
-      "id": "wso2-openai-provider"
+      "id": "choreo-openai-provider"
     },
     "policies": []
   },
@@ -370,7 +370,7 @@ Update an existing LLM proxy in the Gateway.
     "version": "v1.0",
     "context": "/openai-proxy",
     "provider": {
-      "id": "wso2-openai-provider"
+      "id": "choreo-openai-provider"
     },
     "policies": []
   }
@@ -409,7 +409,7 @@ Required roles: `admin`, `developer`
     "version": "v1.0",
     "context": "/openai-proxy",
     "provider": {
-      "id": "wso2-openai-provider"
+      "id": "choreo-openai-provider"
     },
     "policies": []
   },

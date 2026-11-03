@@ -8,7 +8,7 @@ tags:
   - api-gateway
   - self-hosted
   - custom-policy
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-22
 content_type: "how-to"
 ---
@@ -19,8 +19,8 @@ After [building the gateway with your custom policies](build-gateway-with-custom
 
 ## Step 1: View the Gateway Policies
 
-1. Sign in to [API Platform Console](https://console.bijira.dev).
-2. Go to **Organization Level** in API Platform.
+1. Sign in to [API Management Console](https://console.bijira.dev).
+2. Go to **Organization Level** in the API Management Console.
 3. From the left navigation, select **Admin** → **Gateways**.
 4. Select your gateway to open the gateway detail view.
 5. Click the **Policies** tab.
@@ -50,7 +50,7 @@ In the **Sync Status** column, each custom policy shows one of the following:
 - **Latest Version Available** — the policy is already synced and up to date. No action needed.
 
 !!! note
-    Policy Hub policies (managed by WSO2) show **N/A** in the Sync Status column and cannot be synced manually.
+    Policy Hub policies (managed by Choreo Labs) show **N/A** in the Sync Status column and cannot be synced manually.
 
 Once synced, the custom policy is available organization-wide and can be applied to APIs.
 
@@ -67,7 +67,7 @@ Once synced, the custom policy is available organization-wide and can be applied
 After syncing, the custom policy appears in the **Custom Policies** section on the main Gateways page. To view it:
 
 1. From the left navigation, select **Admin** → **Gateways**.
-2. Select the **API Platform** tab to ensure the Hybrid Gateways view is active.
+2. Select the **API Management** tab to ensure the Hybrid Gateways view is active.
 3. Scroll down to the **Custom Policies** section below the gateway list.
 
 This section lists all custom policies available in the organization with the following details:

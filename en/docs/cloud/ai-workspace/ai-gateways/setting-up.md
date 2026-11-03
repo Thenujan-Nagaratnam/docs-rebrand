@@ -7,7 +7,7 @@ tags:
   - cloud
   - ai-workspace
   - ai-gateways
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-22
 content_type: "how-to"
 ---
@@ -18,7 +18,7 @@ AI Gateways are the runtime components that process and route requests between y
 
 ## Prerequisites
 
-- Access to API Platform Console with **Admin** role
+- Access to API Management Console with **Admin** role
 
 ---
 

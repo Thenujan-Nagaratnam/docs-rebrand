@@ -1,6 +1,6 @@
 ---
-title: "API Platform AI Gateway Overview"
-description: "Manage and secure AI traffic with API Platform AI Gateway: LLM providers, LLM proxies, MCP proxies, A2A agents, and guardrails for AI traffic."
+title: "Choreo AI Gateway Overview"
+description: "Manage and secure AI traffic with Choreo AI Gateway: LLM providers, LLM proxies, MCP proxies, A2A agents, and guardrails for AI traffic."
 canonical_url: https://wso2.com/api-platform/docs/ai-gateway/2026.10.0/overview/
 md_url: https://wso2.com/api-platform/docs/ai-gateway/2026.10.0/overview.md
 tags:
@@ -9,12 +9,12 @@ tags:
   - mcp
   - a2a
   - agents
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-09-23
 content_type: "concept"
 ---
 
-# API Platform AI Gateway
+# Choreo AI Gateway
 
 A gateway for managing and securing AI traffic, including Large Language Model (LLM) APIs, Model Context Protocol (MCP) servers, and Agent2Agent (A2A) agents.
 

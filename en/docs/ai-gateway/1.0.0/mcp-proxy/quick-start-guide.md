@@ -1,13 +1,13 @@
 ---
 title: "MCP Proxy Quick Start Guide"
-description: "Run API Platform AI Gateway with Docker Compose, configure an MCP proxy, and route your first MCP traffic through the gateway."
+description: "Run Choreo AI Gateway with Docker Compose, configure an MCP proxy, and route your first MCP traffic through the gateway."
 canonical_url: https://wso2.com/api-platform/docs/ai-gateway/1.0.0/mcp-proxy/quick-start-guide/
 md_url: https://wso2.com/api-platform/docs/ai-gateway/1.0.0/mcp-proxy/quick-start-guide.md
 tags:
   - ai-gateway
   - mcp
   - quickstart
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-08-05
 content_type: "quickstart"
 ---

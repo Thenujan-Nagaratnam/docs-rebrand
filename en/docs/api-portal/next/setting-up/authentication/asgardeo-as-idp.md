@@ -1,6 +1,6 @@
 ---
 title: "Set up Asgardeo as your identity provider"
-description: "Configure WSO2 Asgardeo as the OIDC identity provider for a production API Portal deployment, from application registration to config.toml."
+description: "Configure Choreo Asgardeo as the OIDC identity provider for a production API Portal deployment, from application registration to config.toml."
 canonical_url: https://wso2.com/api-platform/docs/api-portal/next/setting-up/authentication/asgardeo-as-idp/
 md_url: https://wso2.com/api-platform/docs/api-portal/next/setting-up/authentication/asgardeo-as-idp.md
 tags:
@@ -8,14 +8,14 @@ tags:
   - api-portal
   - tutorials
   - authentication
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-08-04
 content_type: "tutorial"
 ---
 
 # Set up Asgardeo as your identity provider
 
-This tutorial walks you through configuring WSO2 Asgardeo as the identity provider for a production API Portal deployment. It's one worked example of the general procedure in [Connect an identity provider to the API Portal](connect-an-identity-provider.md)—read that first if you're integrating a different provider. For how identity provider authentication compares with local authentication, see [Authentication in the API Portal & MCP Hub](overview.md).
+This tutorial walks you through configuring Choreo Asgardeo as the identity provider for a production API Portal deployment. It's one worked example of the general procedure in [Connect an identity provider to the API Portal](connect-an-identity-provider.md)—read that first if you're integrating a different provider. For how identity provider authentication compares with local authentication, see [Authentication in the API Portal & MCP Hub](overview.md).
 
 The API Portal & MCP Hub uses Asgardeo's sub-organization model: each API Portal organization maps to one Asgardeo sub-organization. A single Asgardeo application, shared across every portal organization, handles login, and each session is scoped to one sub-organization:
 

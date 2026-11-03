@@ -1,28 +1,28 @@
 ---
 title: "Create API Proxy from Marketplace"
-description: "Create and publish an API proxy for a third-party API available in the WSO2 API Platform Marketplace."
+description: "Create and publish an API proxy for a third-party API available in the Choreo API Management Marketplace."
 canonical_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/get-from-marketplace/
 md_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/get-from-marketplace.md
 tags:
   - cloud
   - api-proxy
   - marketplace
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-18
 content_type: "how-to"
 ---
 
 # Creating an API Proxy from Marketplace
 
-API Platform provides built-in support for multiple well-known third-party APIs through the API Platform Marketplace. The marketplace contains API contracts for these third-party services, allowing you to create and publish API proxies effortlessly.
+API Management provides built-in support for multiple well-known third-party APIs through the API Management Marketplace. The marketplace contains API contracts for these third-party services, allowing you to create and publish API proxies effortlessly.
 
 ## Steps to Create an API Proxy from the Marketplace
 
-Follow these steps to create an API proxy for a third-party API available in the API Platform Marketplace:
+Follow these steps to create an API proxy for a third-party API available in the API Management Marketplace:
 
-### 1. Access the API Platform Console
+### 1. Access the API Management Console
 
-1. Sign in to the [API Platform Console](https://console.bijira.dev/) and select your project.
+1. Sign in to the [API Management Console](https://console.bijira.dev/) and select your project.
 
 ### 2. Select a Third-Party API
 
@@ -71,4 +71,4 @@ To integrate the `Currency API`, follow these steps:
 - Apply additional policies if needed (e.g., rate limiting, security policies). See [Policy Overview](../../develop-api-proxy/policy/attach-and-manage-policies.md#attach-a-policy).
 - Publish the API for consumers.  See [Lifecycle Management](../../develop-api-proxy/lifecycle-management.md).
 
-By following these steps, you can seamlessly integrate third-party APIs into your API Platform environment and manage them efficiently.
+By following these steps, you can seamlessly integrate third-party APIs into your API Management environment and manage them efficiently.

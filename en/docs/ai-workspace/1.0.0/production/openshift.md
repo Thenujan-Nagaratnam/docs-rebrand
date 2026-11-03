@@ -9,7 +9,7 @@ tags:
   - deployment
   - kubernetes
   - helm
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-10-24
 content_type: "how-to"
 ---
@@ -32,7 +32,7 @@ Each component creates an OpenShift **Route** for external access, so you don't 
     2. **cert-manager or your own TLS Secrets**: they provide the HTTPS certificates of both components.
     3. **A StorageClass**: the Platform API stores its SQLite database in a PersistentVolumeClaim (PVC). The cluster needs a default StorageClass, or you set one explicitly.
     4. **Chart 1.0.1 or later**: earlier charts have no OpenShift values, so they create no Routes and report no error.
-    5. **Images at update level 0.16.0.4 (Platform API) and 1.0.0.6 (AI Workspace) or later**: you set them in [Step 6](#step-6). Update levels are available with a WSO2 subscription.
+    5. **Images at update level 0.16.0.4 (Platform API) and 1.0.0.6 (AI Workspace) or later**: you set them in [Step 6](#step-6). Update levels are available with a Choreo subscription.
 
 ## Step 1: Install the required tools { #step-1 }
 
@@ -189,13 +189,13 @@ The AI Workspace UI needs its own Secret only for OpenID Connect (OIDC) login. F
     **Images**: use the update-level images.
 
     !!! note "Use Platform API 0.16.0.4 and AI Workspace 1.0.0.6 or later"
-        These update levels are verified on OpenShift. With a WSO2 subscription, create the registry pull Secret in the project, as described in [WSO2 Subscription Users](../../../api-gateway/1.2.0/deployment/high-availability-production-deployment.md#wso2-subscription-users), and set it in `global.wso2.subscription.imagePullSecret`. The chart then pulls from `registry.wso2.com/wso2-api-platform/`, but it keeps the default tags, so set the update-level tags too:
+        These update levels are verified on OpenShift. With a Choreo subscription, create the registry pull Secret in the project, as described in [Choreo Subscription Users](../../../api-gateway/1.2.0/deployment/high-availability-production-deployment.md#choreo-subscription-users), and set it in `global.wso2.subscription.imagePullSecret`. The chart then pulls from `registry.wso2.com/wso2-api-platform/`, but it keeps the default tags, so set the update-level tags too:
 
         ```yaml
         global:
           wso2:
             subscription:
-              imagePullSecret: wso2-subscription-creds
+              imagePullSecret: choreo-subscription-creds
         platform-api:
           image:
             tag: "0.16.0.4"
@@ -982,13 +982,13 @@ ai-workspace-ui:
     pullPolicy: IfNotPresent
 ```
 
-With a WSO2 subscription, set the pull secret once. The chart attaches it to every pod and rewrites the default image repositories to the subscription registry:
+With a Choreo subscription, set the pull secret once. The chart attaches it to every pod and rewrites the default image repositories to the subscription registry:
 
 ```yaml
 global:
   wso2:
     subscription:
-      imagePullSecret: wso2-subscription-creds
+      imagePullSecret: choreo-subscription-creds
 ```
 
 #### Verify the hardening { #openshift-harden-verify }

@@ -1,6 +1,6 @@
 ---
 title: "Create WebSocket API Proxy with GenAI"
-description: "Create a WebSocket API proxy using GenAI prompts in WSO2 API Platform, then configure, deploy, test, and publish it to the Developer Portal."
+description: "Create a WebSocket API proxy using GenAI prompts in Choreo API Management, then configure, deploy, test, and publish it to the Developer Portal."
 canonical_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/my-apis/websocket/create-with-genai/
 md_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/my-apis/websocket/create-with-genai.md
 tags:
@@ -8,7 +8,7 @@ tags:
   - api-proxy
   - websocket
   - genai
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-18
 content_type: "how-to"
 ---
@@ -21,8 +21,8 @@ The WebSocket connection begins with an initial handshake that leverages the HTT
 
 ## Prerequisites
 
-- If you're signing in to the API Platform Console for the first time, create an organization:
-    1. Go to [API Platform Console](https://console.bijira.dev/) and sign in using your preferred method.
+- If you're signing in to the API Management Console for the first time, create an organization:
+    1. Go to [API Management Console](https://console.bijira.dev/) and sign in using your preferred method.
     2. Enter a unique organization name. For example, `Stark Industries`.
     3. Read and accept the privacy policy and terms of use.
     4. Click **Create**.
@@ -33,7 +33,7 @@ The WebSocket connection begins with an initial handshake that leverages the HTT
 
 In this guide, you will create an API proxy with AI.
 
-1. Go to [API Platform Console](https://console.bijira.dev/) and sign in. This opens the project home page.
+1. Go to [API Management Console](https://console.bijira.dev/) and sign in. This opens the project home page.
 2. If you already have one or more components in your project, click + Create. Otherwise, proceed to the next step.
 3. Select **Create with GenAI**.
 4. Click **Create an Chat Bot API**.

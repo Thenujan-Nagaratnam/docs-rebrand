@@ -1,6 +1,6 @@
 ---
 title: "Self-Hosted Gateway architecture"
-description: "Learn how the Self-Hosted Gateway connects to the API Platform control plane through the Gateway Controller and Gateway Runtime components."
+description: "Learn how the Self-Hosted Gateway connects to the API Management control plane through the Gateway Controller and Gateway Runtime components."
 canonical_url: https://wso2.com/api-platform/docs/cloud/api-platform-gateway/architecture/
 md_url: https://wso2.com/api-platform/docs/cloud/api-platform-gateway/architecture.md
 tags:
@@ -8,21 +8,21 @@ tags:
   - api-gateway
   - self-hosted
   - architecture
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-22
 content_type: "concept"
 ---
 
 # Self-Hosted Gateway Architecture
 
-The self-hosted gateway runs in a customer-managed private data plane while connecting to the API Platform Control Plane hosted in the cloud. This architecture allows organizations to manage APIs centrally while keeping API traffic, runtime execution, and backend connectivity within their own environment.
+The self-hosted gateway runs in a customer-managed private data plane while connecting to the API Management Control Plane hosted in the cloud. This architecture allows organizations to manage APIs centrally while keeping API traffic, runtime execution, and backend connectivity within their own environment.
 
-!!! note "Self-hosted gateways in API Platform Cloud"
-    API Platform Cloud supports three self-hosted gateways that use this architecture: the API Gateway, the [AI Gateway](../ai-gateway/overview.md), and the [Event Gateway](../event-gateway/overview.md). The API Gateway is the same runtime as the standalone [API Gateway](../../api-gateway/1.2.0/overview.md).
+!!! note "Self-hosted gateways in API Management Cloud"
+    API Management Cloud supports three self-hosted gateways that use this architecture: the API Gateway, the [AI Gateway](../ai-gateway/overview.md), and the [Event Gateway](../event-gateway/overview.md). The API Gateway is the same runtime as the standalone [API Gateway](../../api-gateway/1.2.0/overview.md).
 
 ## Cloud Control Plane
 
-The **API Platform Control Plane** is hosted in the cloud and provides centralized API management capabilities. It is used to configure, publish, and manage APIs and policies.
+The **API Management Control Plane** is hosted in the cloud and provides centralized management for your APIs. It is used to configure, publish, and manage APIs and policies.
 
 The self-hosted gateway establishes an outbound WebSocket connection to the cloud control plane over **port 443**. This connection is used to receive API and policy configuration updates from the control plane. Since the connection is initiated from the private data plane, customers do not need to expose internal gateway management services to the public internet.
 
@@ -30,7 +30,7 @@ The self-hosted gateway establishes an outbound WebSocket connection to the clou
 
 The **Private Data Plane** runs within the customer’s infrastructure. It handles API traffic, applies runtime policies, and communicates with backend services. API requests from consumers are processed entirely within this private environment.
 
-![Architecture diagram showing API Platform Control Plane connected via port 443 WebSocket to Gateway Controller and Gateway Runtime in the private data plane](../../assets/img/api-platform-gateway/gateway/architecture.png)
+![Architecture diagram showing API Management Control Plane connected via port 443 WebSocket to Gateway Controller and Gateway Runtime in the private data plane](../../assets/img/api-platform-gateway/gateway/architecture.png)
 
 The Gateway includes the following components:
 

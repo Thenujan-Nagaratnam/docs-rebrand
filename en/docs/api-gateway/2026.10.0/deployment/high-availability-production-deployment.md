@@ -1,6 +1,6 @@
 ---
 title: "High-Availability Production Deployment"
-description: "Deploy API Platform Gateway in a highly available, production-grade configuration on Kubernetes with Helm, an external database (PostgreSQL or SQL Server), and replicated workloads."
+description: "Deploy Choreo API Gateway in a highly available, production-grade configuration on Kubernetes with Helm, an external database (PostgreSQL or SQL Server), and replicated workloads."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/2026.10.0/deployment/high-availability-production-deployment/
 md_url: https://wso2.com/api-platform/docs/api-gateway/2026.10.0/deployment/high-availability-production-deployment.md
 tags:
@@ -8,14 +8,14 @@ tags:
   - deployment
   - kubernetes
   - devops
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-26
 content_type: "how-to"
 ---
 
 # High-Availability Production Deployment
 
-This guide covers deploying the API Platform Gateway in a production-grade, highly available configuration using Helm on Kubernetes. Security is hardened, an external database (PostgreSQL or SQL Server) backs the deployment state, and workloads are replicated across nodes.
+This guide covers deploying the Choreo API Gateway in a production-grade, highly available configuration using Helm on Kubernetes. Security is hardened, an external database (PostgreSQL or SQL Server) backs the deployment state, and workloads are replicated across nodes.
 
 ## Prerequisites
 
@@ -115,7 +115,7 @@ If you are using the [bottom-up deployment](./deploying-apis/bottom-up-api-deplo
 
 ### Start with the Base Values File
 
-Export the default `values.yaml` for the gateway Helm chart and use it as the starting point for your production configuration. All steps in this guide reference fields within this file. The chart comes from the WSO2 private registry, so log Helm in with your WSO2 subscription credentials first.
+Export the default `values.yaml` for the gateway Helm chart and use it as the starting point for your production configuration. All steps in this guide reference fields within this file. The chart comes from the Choreo private registry, so log Helm in with your Choreo subscription credentials first.
 
 ```bash
 helm registry login registry.wso2.com
@@ -142,20 +142,20 @@ gateway:
 !!! note
     It is strongly recommended to use the same version tag for both the controller and runtime components to ensure compatibility and avoid unexpected behavior.
 
-### WSO2 Subscription Users
+### Choreo Subscription Users
 
-The gateway images are pulled from the WSO2 private registry (`registry.wso2.com`), so the cluster needs your WSO2 subscription credentials to pull them.
+The gateway images are pulled from the Choreo private registry (`registry.wso2.com`), so the cluster needs your Choreo subscription credentials to pull them.
 
 **Step 1 — Create the image pull secret**
 
-Create a `docker-registry` Secret in the namespace where the chart will be installed (replace `<namespace>`, `<wso2-email>`, and `<wso2-password-or-token>` with your values):
+Create a `docker-registry` Secret in the namespace where the chart will be installed (replace `<namespace>`, `<choreo-email>`, and `<choreo-password-or-token>` with your values):
 
 ```bash
-kubectl create secret docker-registry wso2-subscription-creds \
+kubectl create secret docker-registry choreo-subscription-creds \
   --namespace <namespace> \
   --docker-server=registry.wso2.com \
-  --docker-username=<wso2-email> \
-  --docker-password=<wso2-password-or-token>
+  --docker-username=<choreo-email> \
+  --docker-password=<choreo-password-or-token>
 ```
 
 !!! note
@@ -166,7 +166,7 @@ kubectl create secret docker-registry wso2-subscription-creds \
 ```yaml
 wso2:
   subscription:
-    imagePullSecret: wso2-subscription-creds
+    imagePullSecret: choreo-subscription-creds
 ```
 
 Setting this field injects the named Secret into the `imagePullSecrets` block of every component. Any explicit `image.repository` override (for example, pointing to an internal mirror) is passed through unchanged.

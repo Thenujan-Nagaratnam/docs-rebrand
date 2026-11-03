@@ -7,7 +7,7 @@ tags:
   - cloud
   - api-portal
   - release-notes
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-08-04
 content_type: "release-notes"
 ---
@@ -22,7 +22,7 @@ For more information on the API Portal & MCP Hub, see the [overview](overview.md
 
 ## Downloads
 
-Download the standalone distribution from the WSO2 API Platform release page:
+Download the standalone distribution from the Choreo API Management release page:
 
 ```bash
 curl -sLO https://github.com/wso2/api-platform/releases/download/api-portal%2Fv1.0.0/wso2apip-api-portal-1.0.0.zip && \
@@ -143,7 +143,7 @@ The API Portal & MCP Hub shares a control plane with AI Workspace. The following
 
 | Product | Compatible version |
 |---------|--------------------|
-| WSO2 AI Workspace | 1.0.0 |
+| Choreo AI Workspace | 1.0.0 |
 
 The distribution bundles the Platform API control plane so the local-auth quick start guide works out of the box, and the two are versioned and shipped together—no separate compatibility check is needed. A production deployment that authenticates against an identity provider doesn't need the bundled Platform API for login. To propagate credential and plan changes to gateways, it still needs a webhook subscriber, such as an existing Platform API, a gateway, or your own handler. See [Control plane connection](deployment/control-plane-connection.md). Full prerequisites are listed in the [quick start guide](quickstart-guide.md).
 

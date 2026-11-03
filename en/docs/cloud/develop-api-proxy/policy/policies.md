@@ -1,13 +1,13 @@
 ---
 title: "API Proxy Mediation Policies"
-description: "Reference for WSO2 API Platform inbuilt API- and resource-level mediation policies: OAuth2, rate limiting, CORS, and payload transforms."
+description: "Reference for Choreo API Management inbuilt API- and resource-level mediation policies: OAuth2, rate limiting, CORS, and payload transforms."
 canonical_url: https://wso2.com/api-platform/docs/cloud/develop-api-proxy/policy/policies/
 md_url: https://wso2.com/api-platform/docs/cloud/develop-api-proxy/policy/policies.md
 tags:
   - cloud
   - api-proxy
   - policy
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-18
 content_type: "reference"
 ---
@@ -20,7 +20,7 @@ You can apply a policy in API or resource level to alter the  `Request`, `Respon
 
 ## Inbuilt Mediation Policies
 
-API Platform supports a set of inbuilt mediation policies that can handle common API transformation and mediation tasks. These policies run within a single mediation service, making it straightforward to implement and manage complex mediation logic. The following inbuilt policies are available in API Platform at API level and resource level:
+API Management supports a set of inbuilt mediation policies that can handle common API transformation and mediation tasks. These policies run within a single mediation service, making it straightforward to implement and manage complex mediation logic. The following inbuilt policies are available in API Management at API level and resource level:
 
 ### API-level Policies
 
@@ -44,7 +44,7 @@ API Platform supports a set of inbuilt mediation policies that can handle common
 
 These inbuilt mediation policies provide flexibility to manage API requests and responses, allowing for custom transformations and logic without requiring custom code.
 
-For details on attaching and managing one or more policies to an API proxy component implementation via the API Platform Console, see [Attach and Manage Policies](../policy/attach-and-manage-policies.md).
+For details on attaching and managing one or more policies to an API proxy component implementation via the API Management Console, see [Attach and Manage Policies](../policy/attach-and-manage-policies.md).
 
 <!-- TODO: Check whether we need advanced settings on mediation policies -->
 <!-- For details on applying advanced settings on mediation policies, see [Apply Advanced Settings on Mediation Policies](../policy/apply-advanced-settings-on-mediation-policies.md). -->

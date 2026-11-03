@@ -1,38 +1,38 @@
 ---
 title: "Configure a custom external key manager"
-description: "Integrate any OIDC/OAuth2-compliant identity provider with API Platform as a custom external key manager."
+description: "Integrate any OIDC/OAuth2-compliant identity provider with API Management as a custom external key manager."
 canonical_url: https://wso2.com/api-platform/docs/cloud/administer/configure-an-external-idp/configure-custom-external-idp/
 md_url: https://wso2.com/api-platform/docs/cloud/administer/configure-an-external-idp/configure-custom-external-idp.md
 tags:
   - cloud
   - administer
   - key-manager
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-23
 content_type: "how-to"
 ---
 
 # Configure Custom External Key Manager
 
-If your organization uses Asgardeo or Microsoft Azure Active Directory (Azure AD) as a key manager follow the platform-specific guides below to add them as an external key manager in API Platform.
+If your organization uses Asgardeo or Microsoft Azure Active Directory (Azure AD) as a key manager follow the platform-specific guides below to add them as an external key manager in API Management.
 
 - [Configure Asgardeo as an External Key Manager](configure-asgardeo-as-an-external-idp.md)
 - [Configure Azure as an External Key Manager](configure-azure-ad-as-an-external-idp.md)
 
-If you use any other Key manager, you can still integrate it with API Platform provided it supports standard OIDC/OAuth2 endpoints. Integrating a custom key manager allows you to enforce API access using scopes and restrict access to specific user groups. This guide walks you through the steps to set up the external key manager.
+If you use any other Key manager, you can still integrate it with API Management provided it supports standard OIDC/OAuth2 endpoints. Integrating a custom key manager allows you to enforce API access using scopes and restrict access to specific user groups. This guide walks you through the steps to set up the external key manager.
 
 ## Prerequisites
 
 Before you try out this guide, be sure you have the following:
 
 - The key manager's `Well‑Known URL` (to import configuration automatically).
-- Administrator access to your API Platform organization and to the key manager.
+- Administrator access to your API Management organization and to the key manager.
 
-## Step 1: Add custom external key manager in API Platform
+## Step 1: Add custom external key manager in API Management
 
-Follow the steps below to add a custom key manager in API Platform:
+Follow the steps below to add a custom key manager in API Management:
 
-1. Sign in to the API Platform Console at [https://console.bijira.dev/](https://console.bijira.dev).
+1. Sign in to the API Management Console at [https://console.bijira.dev/](https://console.bijira.dev).
 2. In the left navigation menu, click **Settings**.
 3. In the header, click the **Organization** list. This will open the organization level settings page.
 4. On the **Key Managers** tab, click **+ Key Manager**.
@@ -53,20 +53,20 @@ Follow the steps below to add a custom key manager in API Platform:
     ![Custom key manager step 2 showing Issuer, Token, Authorization, JWKS, Revoke, OIDC Logout, and Scope Key Identifier fields](../../../assets/img/administer/settings/external-km/add_external_km_custom_page_2.png)
 10. The next page will list all the relevant configurations extracted from the `Well-Known URL`. Review the configurations and click **Add**.
 
-Now you have configured your custom key manager as an external key manager in API Platform.
+Now you have configured your custom key manager as an external key manager in API Management.
 
 ![Key Managers list showing Bijira Built-in STS and newly added custom-key-manager entries](../../../assets/img/administer/settings/external-km/add_external_km_custom_list.png)
 
-## Step 2: Add the external key manager in API Platform Developer Portal
+## Step 2: Add the external key manager in API Management Developer Portal
 
-Once the key manager is configured as an external key manager in API Platform, it is necessary to configure it in the API Platform Developer Portal as well. For that, follow the steps below.
+Once the key manager is configured as an external key manager in API Management, it is necessary to configure it in the API Management Developer Portal as well. For that, follow the steps below.
 
-1. In the left navigation menu of the API Platform Console, click **Admin** and then click **Settings**.
-2. Click the **Developer Portal** tab, then click the **Key Managers** tab. This page will list all the key managers available in API Platform.
-3. Select the key manager you configured at [Step 1](#step-1-add-custom-external-key-manager-in-api-platform).
+1. In the left navigation menu of the API Management Console, click **Admin** and then click **Settings**.
+2. Click the **Developer Portal** tab, then click the **Key Managers** tab. This page will list all the key managers available in API Management.
+3. Select the key manager you configured at [Step 1](#step-1-add-custom-external-key-manager-in-api-management).
 4. Click **Save**.
 
-Now you have configured your key manager as an external key manager in API Platform Developer Portal as well.
+Now you have configured your key manager as an external key manager in API Management Developer Portal as well.
 
 ![Developer Portal Key Managers tab with custom-key-manager selected and Save button](../../../assets/img/administer/settings/external-km/add_external_km_custom_devportal.png)
 

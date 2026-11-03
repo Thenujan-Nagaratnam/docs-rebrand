@@ -10,7 +10,7 @@ tags:
   - kubernetes
   - helm
   - devops
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-10-24
 content_type: "how-to"
 ---
@@ -51,7 +51,7 @@ api-portal-ui:
 The examples in this guide add to a values file named `values-production.yaml`.
 
 !!! note "The public `1.0.0` image serves the portal without `/api-portal`"
-    This guide's URLs and routing use the portal's `/api-portal` path, which the update-level images, such as 1.0.0.7, serve. Update levels are available with a WSO2 subscription. The public `1.0.0` image, the chart's default, serves the portal at the root path instead. If you run that image, drop `/api-portal` from `callbackUrl` and `logoutRedirectUri` in [Step 3](#configure-authentication) and from your routing in [Step 8](#front-the-portal).
+    This guide's URLs and routing use the portal's `/api-portal` path, which the update-level images, such as 1.0.0.7, serve. Update levels are available with a Choreo subscription. The public `1.0.0` image, the chart's default, serves the portal at the root path instead. If you run that image, drop `/api-portal` from `callbackUrl` and `logoutRedirectUri` in [Step 3](#configure-authentication) and from your routing in [Step 8](#front-the-portal).
 
 ## Step 1: Provision the secrets { #provision-the-secrets }
 

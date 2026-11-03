@@ -11,14 +11,14 @@ tags:
   - mcp
   - quickstart
   - docker
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-09-09
 content_type: "quickstart"
 ---
 
 # AI Workspace quick start guide
 
-AI Workspace, hosted by WSO2, provides a central control plane for your AI infrastructure. It lets you manage:
+AI Workspace, hosted by Choreo Labs, provides a central control plane for your AI infrastructure. It lets you manage:
 
 - AI Gateways that route and govern AI traffic.
 - Large language model (LLM) providers that your applications use.
@@ -39,7 +39,7 @@ This guide walks you through:
 
 By the end, you'll have an AI Gateway, connected through AI Workspace to both an LLM provider and an MCP server. You'll send a real chat completion request and a real tool call through the resulting endpoints.
 
-It's written for platform engineers, developers, and anyone evaluating AI Workspace for AI governance. No prior WSO2 API Platform experience is required. For optional background on the concepts this guide uses, see:
+It's written for platform engineers, developers, and anyone evaluating AI Workspace for AI governance. No prior Choreo API Management experience is required. For optional background on the concepts this guide uses, see:
 
 - [AI Workspace and how it relates to the AI Gateway](overview.md)
 - [LLM providers](llm-providers/overview.md)
@@ -47,13 +47,13 @@ It's written for platform engineers, developers, and anyone evaluating AI Worksp
 
 The gateway you run fans out to both back ends:
 
-![AI Gateway routes requests to an LLM provider and an MCP server, configured by AI Workspace, which WSO2 hosts](../../assets/img/ai-gateway/ai-workspace/quickstart/architecture-overview.svg)
+![AI Gateway routes requests to an LLM provider and an MCP server, configured by AI Workspace, which Choreo Labs hosts](../../assets/img/ai-gateway/ai-workspace/quickstart/architecture-overview.svg)
 
 ## Before you start
 
 Complete the following prerequisites:
 
-- A WSO2 API Platform account: sign up at [API Platform Console](https://console.bijira.dev/) with Google, GitHub, Microsoft, or email. The free trial covers this guide.
+- A Choreo API Management account: sign up at [API Management Console](https://console.bijira.dev/) with Google, GitHub, Microsoft, or email. The free trial covers this guide.
 - Install [Docker](https://docs.docker.com/get-docker/) with the Compose plugin, on the machine where the gateway will run, or another Compose-compatible container runtime such as Podman.
 - Port `8443` free on that machine, for the gateway's HTTPS listener.
 - Install `curl` and `unzip`.
@@ -67,7 +67,7 @@ Everything in the platform lives under an *organization*, which you create once,
 
 ### Step 1: Create your organization
 
-1. Go to the [API Platform Console](https://console.bijira.dev/) and sign in. If you already have an organization, open it from the **Organization** menu and skip to [Part 2](#part-2-connect-an-ai-gateway).
+1. Go to the [API Management Console](https://console.bijira.dev/) and sign in. If you already have an organization, open it from the **Organization** menu and skip to [Part 2](#part-2-connect-an-ai-gateway).
 2. On first sign-in, enter a name for your organization, accept the Privacy Policy and Terms of Use, and click **Create**.
 
     ![Console screen for creating your first organization, with a name field and an agree checkbox](../../assets/img/ai-gateway/ai-workspace/quickstart/create-organization.png)

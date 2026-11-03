@@ -9,7 +9,7 @@ tags:
   - deployment
   - kubernetes
   - helm
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-10-23
 content_type: "how-to"
 ---
@@ -893,13 +893,13 @@ ai-workspace-ui:
     pullPolicy: IfNotPresent
 ```
 
-With a WSO2 subscription, set the pull secret once. The chart attaches it to every pod and rewrites the default image repositories to the subscription registry:
+With a Choreo subscription, set the pull secret once. The chart attaches it to every pod and rewrites the default image repositories to the subscription registry:
 
 ```yaml
 global:
   wso2:
     subscription:
-      imagePullSecret: wso2-subscription-creds
+      imagePullSecret: choreo-subscription-creds
 ```
 
 ### Verify the hardening { #harden-verify }

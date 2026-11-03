@@ -6,7 +6,7 @@ md_url: https://wso2.com/api-platform/docs/api-control-plane/next/overview.md
 tags:
   - api-control-plane
   - overview
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-10-05
 content_type: "overview"
 ---
@@ -17,4 +17,4 @@ The API Control Plane is where you design, publish, version, and govern APIs. It
 
 ## What you can manage
 
-- [GraphQL APIs](graphql-apis/overview.md): expose a GraphQL backend through the API Platform Gateway.
+- [GraphQL APIs](graphql-apis/overview.md): expose a GraphQL backend through the Choreo API Gateway.

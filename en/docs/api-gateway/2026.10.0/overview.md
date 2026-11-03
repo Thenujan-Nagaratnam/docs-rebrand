@@ -1,20 +1,20 @@
 ---
-title: "API Platform Gateway Overview"
-description: "Learn the architecture and components of API Platform Gateway: Gateway Controller, Gateway Runtime, Policy Engine, default ports, and the ap CLI."
+title: "Choreo API Gateway Overview"
+description: "Learn the architecture and components of Choreo API Gateway: Gateway Controller, Gateway Runtime, Policy Engine, default ports, and the ap CLI."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/2026.10.0/overview/
 md_url: https://wso2.com/api-platform/docs/api-gateway/2026.10.0/overview.md
 tags:
   - api-gateway
   - architecture
   - api-management
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-11
 content_type: "concept"
 ---
 
-# API Platform Gateway Overview
+# Choreo API Gateway Overview
 
-API Platform Gateway is the complete API gateway system for managing, securing, and routing API traffic to your backend services.
+Choreo API Gateway is the complete API gateway system for managing, securing, and routing API traffic to your backend services.
 
 ## Components
 

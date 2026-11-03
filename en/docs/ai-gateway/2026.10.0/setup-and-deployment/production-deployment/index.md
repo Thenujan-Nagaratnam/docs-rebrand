@@ -1,6 +1,6 @@
 ---
 title: "Production Deployment Overview"
-description: "Plan a high-availability production deployment of API Platform AI Gateway on Kubernetes with Helm, an external database, and replicated workloads."
+description: "Plan a high-availability production deployment of Choreo AI Gateway on Kubernetes with Helm, an external database, and replicated workloads."
 canonical_url: https://wso2.com/api-platform/docs/ai-gateway/2026.10.0/setup-and-deployment/production-deployment/
 md_url: https://wso2.com/api-platform/docs/ai-gateway/2026.10.0/setup-and-deployment/production-deployment.md
 tags:
@@ -9,14 +9,14 @@ tags:
   - deployment
   - kubernetes
   - high-availability
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-08-17
 content_type: "concept"
 ---
 
 # Production deployment overview
 
-This section is for platform engineers and site reliability engineers who run API Platform AI Gateway 2026.10.0 for an organization. It covers a highly available Helm deployment on Kubernetes:
+This section is for platform engineers and site reliability engineers who run Choreo AI Gateway 2026.10.0 for an organization. It covers a highly available Helm deployment on Kubernetes:
 
 - Hardened security.
 - An external database shared by every controller replica.
@@ -103,7 +103,7 @@ helm version
 
 ### Start with the base values file
 
-Export the `values.yaml` that ships with the 2026.10.0 gateway chart and use it as the starting point. Every field referenced in this section lives in this file. The chart comes from the WSO2 private registry, so log Helm in with your WSO2 subscription credentials first.
+Export the `values.yaml` that ships with the 2026.10.0 gateway chart and use it as the starting point. Every field referenced in this section lives in this file. The chart comes from the Choreo private registry, so log Helm in with your Choreo subscription credentials first.
 
 ```bash
 helm registry login registry.wso2.com
@@ -127,21 +127,21 @@ gateway:
 !!! note
     Use the same tag for both components. Mixed versions between the controller and the runtime aren't supported. Keep the major version of the image tags aligned with the major version of the Helm chart.
 
-### Pull images from the WSO2 private registry
+### Pull images from the Choreo private registry
 
-The gateway images come from the WSO2 private registry (`registry.wso2.com`), so the cluster needs your WSO2 subscription credentials to pull them.
+The gateway images come from the Choreo private registry (`registry.wso2.com`), so the cluster needs your Choreo subscription credentials to pull them.
 
-Create an image pull Secret in the namespace you install into. Replace `<namespace>` and `<wso2-email>` with your values, then enter your password or token at the prompt:
+Create an image pull Secret in the namespace you install into. Replace `<namespace>` and `<choreo-email>` with your values, then enter your password or token at the prompt:
 
 ```bash
-read -rsp "WSO2 password or token: " WSO2_TOKEN && echo
-WSO2_USER='<wso2-email>'
+read -rsp "Choreo password or token: " WSO2_TOKEN && echo
+WSO2_USER='<choreo-email>'
 
 json_escape() { printf '%s' "$1" | sed -e 's/\\/\\\\/g' -e 's/"/\\"/g'; }
 
 printf '{"auths":{"registry.wso2.com":{"username":"%s","password":"%s"}}}' \
   "$(json_escape "$WSO2_USER")" "$(json_escape "$WSO2_TOKEN")" |
-  kubectl create secret generic wso2-subscription-creds \
+  kubectl create secret generic choreo-subscription-creds \
     --namespace <namespace> \
     --type=kubernetes.io/dockerconfigjson \
     --from-file=.dockerconfigjson=/dev/stdin
@@ -156,7 +156,7 @@ Then name that Secret in `values.yaml`:
 ```yaml
 wso2:
   subscription:
-    imagePullSecret: wso2-subscription-creds
+    imagePullSecret: choreo-subscription-creds
 ```
 
 Setting this field injects the Secret into the `imagePullSecrets` block of every component. An explicit `image.repository` override, such as an internal mirror, passes through unchanged.

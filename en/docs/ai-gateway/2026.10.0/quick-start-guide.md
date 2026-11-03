@@ -9,14 +9,14 @@ tags:
   - mcp
   - quickstart
   - docker
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-08-26
 content_type: "quickstart"
 ---
 
 # Quick Start Guide
 
-This guide takes you from a downloaded distribution to a large language model (LLM) request routed through the API Platform AI Gateway. It then shows you how to govern that gateway from [AI Workspace](../../ai-workspace/next/overview.md), the control plane for AI traffic.
+This guide takes you from a downloaded distribution to a large language model (LLM) request routed through the Choreo AI Gateway. It then shows you how to govern that gateway from [AI Workspace](../../ai-workspace/next/overview.md), the control plane for AI traffic.
 
 ## Prerequisites
 
@@ -39,13 +39,13 @@ docker compose version
 
 To call an LLM through the gateway, you also need an API key from the specific LLM service.
 
-You also need WSO2 subscription credentials to pull the gateway images from the WSO2 private registry (`registry.wso2.com`).
+You also need Choreo subscription credentials to pull the gateway images from the Choreo private registry (`registry.wso2.com`).
 
 The **Windows (PowerShell)** examples on this page require PowerShell 7.3 or later.
 
 ## Start the gateway
 
-Download the API Platform AI Gateway 2026.10.0 distribution from the [WSO2 downloads page]({{ sts_downloads_page }}), or download [`wso2apip-ai-gateway-stsrelease-2026.10.0.zip`](../../assets/files/gateway/2026.10.0/wso2apip-ai-gateway-stsrelease-2026.10.0.zip) directly. Then run the following commands from the folder where you saved it.
+Download the Choreo AI Gateway 2026.10.0 distribution from the [Choreo downloads page]({{ sts_downloads_page }}), or download [`wso2apip-ai-gateway-stsrelease-2026.10.0.zip`](../../assets/files/gateway/2026.10.0/wso2apip-ai-gateway-stsrelease-2026.10.0.zip) directly. Then run the following commands from the folder where you saved it.
 
 === "Linux / macOS"
 
@@ -66,7 +66,7 @@ Download the API Platform AI Gateway 2026.10.0 distribution from the [WSO2 downl
     export ADMIN_USERNAME=admin
     export ADMIN_PASSWORD='<the password scripts/setup.sh printed>'
 
-    # Log in to the WSO2 private registry with your WSO2 subscription credentials.
+    # Log in to the Choreo private registry with your Choreo subscription credentials.
     docker login registry.wso2.com
 
     # Start the complete stack in the background
@@ -95,7 +95,7 @@ Download the API Platform AI Gateway 2026.10.0 distribution from the [WSO2 downl
     $env:ADMIN_USERNAME='admin'
     $env:ADMIN_PASSWORD='<the password setup.ps1 printed>'
 
-    # Log in to the WSO2 private registry with your WSO2 subscription credentials.
+    # Log in to the Choreo private registry with your Choreo subscription credentials.
     docker login registry.wso2.com
 
     # Start the complete stack in the background

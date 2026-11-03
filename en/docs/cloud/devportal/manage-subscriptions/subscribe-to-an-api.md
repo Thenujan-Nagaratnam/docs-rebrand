@@ -7,7 +7,7 @@ tags:
   - cloud
   - devportal
   - subscriptions
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-22
 content_type: "how-to"
 ---
@@ -18,7 +18,7 @@ The subscription process ensures secure authentication of API requests using app
 
 To subscribe to an API via an application, follow these steps:
 
-1. Go to the [API Platform Developer Portal](https://devportal.bijira.dev) and sign in to your organization.
+1. Go to the [API Management Developer Portal](https://devportal.bijira.dev) and sign in to your organization.
 
 2. To navigate to applications, in the Developer Portal sidebar, click **Applications**.
 

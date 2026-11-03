@@ -8,7 +8,7 @@ tags:
   - ai-and-mcp
   - mcp
   - arazzo
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-09-08
 content_type: "tutorial"
 ---

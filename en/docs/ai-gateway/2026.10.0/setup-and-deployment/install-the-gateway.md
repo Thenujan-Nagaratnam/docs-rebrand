@@ -7,7 +7,7 @@ tags:
   - ai-gateway
   - installation
   - deployment
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-08-17
 content_type: "how-to"
 ---
@@ -20,7 +20,7 @@ This page installs a gateway and starts it, and nothing else. For a walkthrough 
 
 The commands below use version `2026.10.0`. The PowerShell commands require PowerShell 7.3 or later.
 
-You also need WSO2 subscription credentials to pull the gateway images from the WSO2 private registry (`registry.wso2.com`).
+You also need Choreo subscription credentials to pull the gateway images from the Choreo private registry (`registry.wso2.com`).
 
 ## Install and start the gateway
 
@@ -34,7 +34,7 @@ Select the context you're installing in, then follow the steps in that tab.
 
     **Step 1: Download the distribution**
 
-    Download the distribution from the [WSO2 downloads page]({{ sts_downloads_page }}), or download [`wso2apip-ai-gateway-stsrelease-2026.10.0.zip`](../../../assets/files/gateway/2026.10.0/wso2apip-ai-gateway-stsrelease-2026.10.0.zip) directly. Then unzip it:
+    Download the distribution from the [Choreo downloads page]({{ sts_downloads_page }}), or download [`wso2apip-ai-gateway-stsrelease-2026.10.0.zip`](../../../assets/files/gateway/2026.10.0/wso2apip-ai-gateway-stsrelease-2026.10.0.zip) directly. Then unzip it:
 
     ```bash
     # Unzip the downloaded distribution.
@@ -84,7 +84,7 @@ Select the context you're installing in, then follow the steps in that tab.
     **Step 4: Start the gateway and verify it answers**
 
     ```bash
-    # Log in to the WSO2 private registry with your WSO2 subscription credentials.
+    # Log in to the Choreo private registry with your Choreo subscription credentials.
     docker login registry.wso2.com
 
     # Start the complete stack in the background
@@ -106,7 +106,7 @@ Select the context you're installing in, then follow the steps in that tab.
 
     **Step 1: Download the distribution**
 
-    Download the distribution from the [WSO2 downloads page]({{ sts_downloads_page }}), or download [`wso2apip-ai-gateway-stsrelease-2026.10.0.zip`](../../../assets/files/gateway/2026.10.0/wso2apip-ai-gateway-stsrelease-2026.10.0.zip) directly, and copy it to the VM. Then unzip it:
+    Download the distribution from the [Choreo downloads page]({{ sts_downloads_page }}), or download [`wso2apip-ai-gateway-stsrelease-2026.10.0.zip`](../../../assets/files/gateway/2026.10.0/wso2apip-ai-gateway-stsrelease-2026.10.0.zip) directly, and copy it to the VM. Then unzip it:
 
     ```bash
     # Unzip the downloaded distribution.
@@ -156,7 +156,7 @@ Select the context you're installing in, then follow the steps in that tab.
     **Step 4: Start the gateway and verify it answers**
 
     ```bash
-    # Log in to the WSO2 private registry with your WSO2 subscription credentials.
+    # Log in to the Choreo private registry with your Choreo subscription credentials.
     docker login registry.wso2.com
 
     # Start the complete stack in the background
@@ -181,7 +181,7 @@ Select the context you're installing in, then follow the steps in that tab.
 
     **Step 1: Download the distribution**
 
-    Download the distribution from the [WSO2 downloads page]({{ sts_downloads_page }}), or download [`wso2apip-ai-gateway-stsrelease-2026.10.0.zip`](../../../assets/files/gateway/2026.10.0/wso2apip-ai-gateway-stsrelease-2026.10.0.zip) directly. Then unzip it:
+    Download the distribution from the [Choreo downloads page]({{ sts_downloads_page }}), or download [`wso2apip-ai-gateway-stsrelease-2026.10.0.zip`](../../../assets/files/gateway/2026.10.0/wso2apip-ai-gateway-stsrelease-2026.10.0.zip) directly. Then unzip it:
 
     ```bash
     # Unzip the downloaded distribution.
@@ -231,7 +231,7 @@ Select the context you're installing in, then follow the steps in that tab.
     **Step 4: Start the gateway and verify it answers**
 
     ```bash
-    # Log in to the WSO2 private registry with your WSO2 subscription credentials.
+    # Log in to the Choreo private registry with your Choreo subscription credentials.
     docker login registry.wso2.com
 
     # Start the complete stack in the background

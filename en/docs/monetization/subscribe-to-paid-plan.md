@@ -8,7 +8,7 @@ tags:
   - monetization
   - devportal
   - subscriptions
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-23
 content_type: "how-to"
 ---
@@ -30,7 +30,7 @@ Before you begin, ensure you have:
 
 ## Subscribe to an API with a Paid Plan
 
-1. Go to the [API Platform Developer Portal](https://devportal.bijira.dev/) and sign in to your organization.
+1. Go to the [API Management Developer Portal](https://devportal.bijira.dev/) and sign in to your organization.
 2. In the Developer Portal sidebar, click **APIs** to open the API listing page.
 3. Locate the API you want to subscribe to and click **Subscribe** on the API card.
 
@@ -43,7 +43,7 @@ Before you begin, ensure you have:
 5. A secure Stripe checkout window opens. Enter your payment details and complete the payment.
 
     !!! note
-        Payments are processed by Stripe. API Platform does not store your payment details. Billing and receipts are managed through Stripe.
+        Payments are processed by Stripe. API Management does not store your payment details. Billing and receipts are managed through Stripe.
 
 6. Once the payment is successful, the application is subscribed to the API under the selected paid plan.
 

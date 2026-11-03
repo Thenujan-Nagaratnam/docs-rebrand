@@ -1,6 +1,6 @@
 ---
 title: "Discover APIs from AWS API Gateway"
-description: "Connect an AWS API Gateway account to API Platform and federate discovered REST APIs into your organization."
+description: "Connect an AWS API Gateway account to API Management and federate discovered REST APIs into your organization."
 canonical_url: https://wso2.com/api-platform/docs/cloud/federation/api-discovery-aws/
 md_url: https://wso2.com/api-platform/docs/cloud/federation/api-discovery-aws.md
 tags:
@@ -8,14 +8,14 @@ tags:
   - api-gateway
   - third-party-gateways
   - aws
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-22
 content_type: "how-to"
 ---
 
 # Discover APIs from AWS API Gateway
 
-API Platform allows you to discover APIs from AWS API Gateway and bring them under centralized governance.
+API Management allows you to discover APIs from AWS API Gateway and bring them under centralized governance.
 
 ---
 
@@ -25,7 +25,7 @@ Before you begin, ensure you have:
 
 - An active AWS account with access to AWS API Gateway
 - Appropriate permissions to create IAM users and manage API Gateway resources
-- Admin access to your API Platform organization. (Only required for Step 1 and 2)
+- Admin access to your API Management organization. (Only required for Step 1 and 2)
 
 ---
 
@@ -41,11 +41,11 @@ Before you begin, ensure you have:
 
 ---
 
-## Step 2: Add an External Gateway in API Platform
+## Step 2: Add an External Gateway in API Management
 
-Now that you have your AWS credentials ready, configure the external gateway connection in API Platform.
+Now that you have your AWS credentials ready, configure the external gateway connection in API Management.
 
-1. Navigate to **Organization Level** in API Platform.  
+1. Navigate to **Organization Level** in the API Management Console.  
 2. Click **Add External Gateway**.
 
       ![External Gateway empty state page with Add Gateway button and API gateway icon, shown under Admin > External Gateway menu](../../assets/img/gateway-federation/add-external-gateway.png)
@@ -60,15 +60,15 @@ Now that you have your AWS credentials ready, configure the external gateway con
    
    ![Add External Gateway form with AWS vendor selected, display name, description, AWS region us-east-1, stage name dev, access key, and secret key fields](../../assets/img/gateway-federation/add-external-gateway-form.png){ width="800" }
 
-The external gateway is now connected to API Platform and ready for API discovery.
+The external gateway is now connected to API Management and ready for API discovery.
 
 ---
 
 ## Step 3: Discover APIs from the Gateway
 
-Once the external gateway is configured, you can discover and federate APIs into API Platform.
+Once the external gateway is configured, you can discover and federate APIs into API Management.
 
-1. Navigate to a **Project** in API Platform.  
+1. Navigate to a **Project** in the API Management Console.  
 2. Click **Create** in the project overview.
 3. Click on **Discover APIs**.
 
@@ -88,7 +88,7 @@ Once the external gateway is configured, you can discover and federate APIs into
 !!! Note
         Only [REST APIs](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-rest-api.html) are supported for discovery from AWS API Gateway.
 
-6. For each API, click **Create** next to the API name. This federates the API into the API Platform control plane.
+6. For each API, click **Create** next to the API name. This federates the API into the API Management control plane.
    - Repeat for all desired APIs.
    - Navigate to the project **Overview** page to view all federated APIs.
 7. You can view the federated API overview by navigating to the API overview page

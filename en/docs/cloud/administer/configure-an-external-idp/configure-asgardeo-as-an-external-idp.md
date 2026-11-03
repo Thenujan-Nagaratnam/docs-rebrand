@@ -1,6 +1,6 @@
 ---
 title: "Configure Asgardeo as an external key manager"
-description: "Connect your Asgardeo identity provider to API Platform and the Developer Portal to manage API access control with scopes."
+description: "Connect your Asgardeo identity provider to API Management and the Developer Portal to manage API access control with scopes."
 canonical_url: https://wso2.com/api-platform/docs/cloud/administer/configure-an-external-idp/configure-asgardeo-as-an-external-idp/
 md_url: https://wso2.com/api-platform/docs/cloud/administer/configure-an-external-idp/configure-asgardeo-as-an-external-idp.md
 tags:
@@ -8,14 +8,14 @@ tags:
   - administer
   - key-manager
   - asgardeo
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-23
 content_type: "how-to"
 ---
 
 # Configure Asgardeo as an External Key Manager
 
-Asgardeo is an identity-as-a-service (IDaaS) solution designed to create seamless login experiences for your applications. Asgardeo seamlessly integrates with API Platform, providing powerful API access control through the use of API scopes. This enables restricting API access to designated user groups. By configuring Asgardeo as an external key manager in API Platform, you can leverage your Asgardeo user stores to manage API access control effectively. This guide walks you through the steps to set up Asgardeo as your external key manager.
+Asgardeo is an identity-as-a-service (IDaaS) solution designed to create seamless login experiences for your applications. Asgardeo seamlessly integrates with API Management, providing powerful API access control through the use of API scopes. This enables restricting API access to designated user groups. By configuring Asgardeo as an external key manager in API Management, you can leverage your Asgardeo user stores to manage API access control effectively. This guide walks you through the steps to set up Asgardeo as your external key manager.
 
 ## Prerequisites
 
@@ -29,11 +29,11 @@ Before you proceed, be sure to complete the following:
 - Find the Client ID:
   Go to the **Protocol** tab of the Asgardeo application and copy the **Client ID**.
 
-## Step 1: Add Asgardeo as an external key manager in API Platform
+## Step 1: Add Asgardeo as an external key manager in API Management
 
-Follow the steps below to add Asgardeo as an external key manager in API Platform:
+Follow the steps below to add Asgardeo as an external key manager in API Management:
 
-1. Sign in to the API Platform Console at [https://console.bijira.dev/](https://console.bijira.dev).
+1. Sign in to the API Management Console at [https://console.bijira.dev/](https://console.bijira.dev).
 2. In the left navigation menu, click **Admin** and then click **Settings**.
 3. In the header, click the **Organization** list. This opens the organization-level settings page.
 4. Click the **Key Managers** tab.
@@ -60,21 +60,21 @@ Follow the steps below to add Asgardeo as an external key manager in API Platfor
 
 11. Click **Add**.
 
-Now you have configured Asgardeo as an external key manager in API Platform.
+Now you have configured Asgardeo as an external key manager in API Management.
 
 ![Key Managers list showing Bijira Built-in STS and newly added external-asgardeo-km entries](../../../assets/img/administer/settings/external-km/add_external_km_asgardeo_list.png)
 
-## Step 2: Add Asgardeo as an external key manager in API Platform Developer Portal
+## Step 2: Add Asgardeo as an external key manager in API Management Developer Portal
 
-Once the Asgardeo is configured as an external key manager in API Platform, it is necessary to configure it in the API Platform Developer Portal as well. For that, follow the steps below.
+Once the Asgardeo is configured as an external key manager in API Management, it is necessary to configure it in the API Management Developer Portal as well. For that, follow the steps below.
 
 
-1. In the left navigation menu of the API Platform Console, click **Admin** and then click **Settings**.
-2. Click the **Developer Portal** tab, then click the **Key Managers** tab. This page will list all the key managers available in API Platform.
-3. Select the key manager you configured at [Step 1](#step-1-add-asgardeo-as-an-external-key-manager-in-api-platform).
+1. In the left navigation menu of the API Management Console, click **Admin** and then click **Settings**.
+2. Click the **Developer Portal** tab, then click the **Key Managers** tab. This page will list all the key managers available in API Management.
+3. Select the key manager you configured at [Step 1](#step-1-add-asgardeo-as-an-external-key-manager-in-api-management).
 4. Click **Save**.
 
-Now you have configured Asgardeo as an external key manager in API Platform Developer Portal as well.
+Now you have configured Asgardeo as an external key manager in API Management Developer Portal as well.
 
 ![Developer Portal Key Managers tab with external-asgardeo-km selected and Save button](../../../assets/img/administer/settings/external-km/add_external_km_asgardeo_devportal.png)
 

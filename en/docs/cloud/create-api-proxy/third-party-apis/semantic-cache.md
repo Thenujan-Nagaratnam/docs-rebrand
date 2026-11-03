@@ -1,6 +1,6 @@
 ---
 title: "Semantic Caching for AI APIs"
-description: "Configure semantic caching on AI API proxies in WSO2 API Platform to reuse responses to similar requests and reduce latency and cost."
+description: "Configure semantic caching on AI API proxies in Choreo API Management to reuse responses to similar requests and reduce latency and cost."
 canonical_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/semantic-cache/
 md_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/third-party-apis/semantic-cache.md
 tags:
@@ -8,14 +8,14 @@ tags:
   - api-proxy
   - ai-gateway
   - semantic-cache
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-18
 content_type: "how-to"
 ---
 
 # Semantic Caching
 
-AI services frequently involve repetitive queries, leading to unnecessary token usage and increased latency. API Platform’s AI Gateway introduces semantic caching, allowing responses to similar requests to be cached and reused intelligently, minimizing redundant processing, improving response times, and reducing overall costs.
+AI services frequently involve repetitive queries, leading to unnecessary token usage and increased latency. API Management’s AI Gateway introduces semantic caching, allowing responses to similar requests to be cached and reused intelligently, minimizing redundant processing, improving response times, and reducing overall costs.
 
 
 ## Configure Semantic Caching Policy
@@ -122,5 +122,5 @@ Second Request:
 - **Test the AI API** to ensure it properly cache and serves those cached responses upon receiving semantically similar queries. See [Test REST Endpoints via the OpenAPI Console](../../test-api-proxy/openapi-console.md).  
  
 
-By configuring semantic caching as outlined above, you can efficiently optimize AI service usage within your API Platform environment, significantly reducing latency and operational costs.
+By configuring semantic caching as outlined above, you can efficiently optimize AI service usage within your API Management environment, significantly reducing latency and operational costs.
   

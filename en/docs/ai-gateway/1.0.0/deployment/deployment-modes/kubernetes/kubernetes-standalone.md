@@ -1,20 +1,20 @@
 ---
 title: "Kubernetes Standalone Mode"
-description: "Install and manage API Platform AI Gateway on Kubernetes using the standalone Helm chart without the Gateway Operator."
+description: "Install and manage Choreo AI Gateway on Kubernetes using the standalone Helm chart without the Gateway Operator."
 canonical_url: https://wso2.com/api-platform/docs/ai-gateway/1.0.0/deployment/deployment-modes/kubernetes/kubernetes-standalone/
 md_url: https://wso2.com/api-platform/docs/ai-gateway/1.0.0/deployment/deployment-modes/kubernetes/kubernetes-standalone.md
 tags:
   - ai-gateway
   - kubernetes
   - deployment
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-16
 content_type: "how-to"
 ---
 
-# API Platform Gateway - Kubernetes Standalone Mode
+# Choreo API Gateway - Kubernetes Standalone Mode
 
-This guide explains how to run API Platform Gateway in **Standalone Mode** using the gateway Helm chart only (without the Gateway Operator).
+This guide explains how to run Choreo API Gateway in **Standalone Mode** using the gateway Helm chart only (without the Gateway Operator).
 
 Standalone mode is recommended when you want:
 
@@ -22,11 +22,11 @@ Standalone mode is recommended when you want:
 - A simpler footprint without operator-managed CRDs.
 - Explicit control over values and release upgrades.
 
-For mode selection and architecture context, see [API Platform Kubernetes Gateway deployment modes](./overview.md).
+For mode selection and architecture context, see [Choreo Kubernetes Gateway deployment modes](./overview.md).
 
 ## What Gets Deployed
 
-The gateway chart deploys the runtime components used by API Platform Gateway (controller and gateway runtime workloads) from chart templates and values.
+The gateway chart deploys the runtime components used by Choreo API Gateway (controller and gateway runtime workloads) from chart templates and values.
 
 Chart reference:
 

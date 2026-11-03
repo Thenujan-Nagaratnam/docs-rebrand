@@ -7,7 +7,7 @@ tags:
   - ai-gateway
   - installation
   - deployment
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-08-17
 content_type: "how-to"
 ---
@@ -18,7 +18,7 @@ You can run the AI Gateway on your own machine, on a virtual machine, in Docker,
 
 This page installs a gateway and starts it, and nothing else. For a walkthrough that also deploys an LLM provider and an LLM proxy and routes a request through them, see the [quick start guide](../quick-start-guide.md).
 
-The commands below use version `1.2.0`. Substitute the API Platform AI Gateway release version you want to run in the download URL, the archive name, and the directory name. The PowerShell commands require PowerShell 7.3 or later.
+The commands below use version `1.2.0`. Substitute the Choreo AI Gateway release version you want to run in the download URL, the archive name, and the directory name. The PowerShell commands require PowerShell 7.3 or later.
 
 ## Install and start the gateway
 

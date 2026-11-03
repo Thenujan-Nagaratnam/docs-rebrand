@@ -7,7 +7,7 @@ tags:
   - cloud
   - ai-workspace
   - insights
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-07-09
 content_type: "concept"
 ---
@@ -76,4 +76,4 @@ See [Policies overview](policies/overview.md) for more on configuring guardrails
 - [Set up an AI Gateway](ai-gateways/setting-up.md)—configure `MOESIF_KEY` on the gateway runtime
 - [Token-based rate limiting](policies/overview.md#token-based-rate-limit)—set token limits and use analytics to monitor usage
 - [Policies overview](policies/overview.md)—monitor guardrail interventions through analytics
-- [Integrate API Platform with Moesif](../../cloud/monitoring-and-insights/integrate-bijira-with-moesif.md)—advanced Moesif integration options for the broader API Platform
+- [Integrate API Management with Moesif](../../cloud/monitoring-and-insights/integrate-bijira-with-moesif.md)—advanced Moesif integration options for the broader API Management

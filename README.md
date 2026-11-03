@@ -1,8 +1,8 @@
-# API Platform Documentation
+# API Management Documentation
 
-This is the WSO2 API Platform documentation repository. This repository is open and we welcome your contributions!
+This is the Choreo API Management documentation repository. This repository is open and we welcome your contributions!
 
-To see the API Platform documentation site, go to [https://wso2.com/api-platform/docs/](https://wso2.com/api-platform/docs/)
+To see the API Management documentation site, go to [https://wso2.com/api-platform/docs/](https://wso2.com/api-platform/docs/)
 
 ## Local Development Setup
 
@@ -242,7 +242,7 @@ placeholders and paste the prompt below. It captures every rule above so the
 agent can do the change end-to-end.
 
 ````text
-You are working in the WSO2 API Platform docs repo (MkDocs Material, root `en/`).
+You are working in the Choreo API Management docs repo (MkDocs Material, root `en/`).
 Add a left-nav VERSION SELECTOR to an existing top-level nav section, using the
 existing versioned-section mechanism. DO NOT modify the theme files that power it
 (`en/theme/material/partials/nav-item.html`, `en/docs/assets/js/theme.js`,

@@ -1,17 +1,17 @@
-# API Platform Cloud Gateway
+# API Management Cloud Gateway
 
-API Platform Cloud Gateway is a fully managed, WSO2-hosted API gateway that provides instant API deployment with zero infrastructure management.
+API Management Cloud Gateway is a fully managed, Choreo-hosted API gateway that provides instant API deployment with zero infrastructure management.
 
 ## Overview
 
-The API Platform Cloud Gateway is the default gateway available in your organization. When you deploy an API proxy, it's automatically routed through the cloud gateway without any additional setup or configuration required.
+The API Management Cloud Gateway is the default gateway available in your organization. When you deploy an API proxy, it's automatically routed through the cloud gateway without any additional setup or configuration required.
 
 ## Key Features
 
 | Feature | Description |
 |---------|-------------|
 | **Zero Setup** | No infrastructure provisioning or configuration required |
-| **Fully Managed** | WSO2 handles all operations, scaling, and maintenance |
+| **Fully Managed** | Choreo Labs handles all operations, scaling, and maintenance |
 | **High Availability** | Built-in redundancy with automatic failover |
 | **Auto-Scaling** | Automatically scales based on API traffic |
 | **Global Reach** | Available across multiple cloud regions |
@@ -21,7 +21,7 @@ The API Platform Cloud Gateway is the default gateway available in your organiza
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
-│                     API Platform Control Plane                        │
+│                     API Management Control Plane                        │
 │  ┌─────────────┐  ┌─────────────┐  ┌─────────────────────────┐  │
 │  │ API Manager │  │ Policy Hub  │  │ Monitoring & Analytics  │  │
 │  └─────────────┘  └─────────────┘  └─────────────────────────┘  │
@@ -29,7 +29,7 @@ The API Platform Cloud Gateway is the default gateway available in your organiza
                             │
                             ▼
 ┌─────────────────────────────────────────────────────────────────┐
-│                  API Platform Cloud Gateway (WSO2-Managed)            │
+│                  API Management Cloud Gateway (Choreo-Managed)            │
 │  ┌─────────────────────────────────────────────────────────┐    │
 │  │              Managed Gateway Cluster                     │    │
 │  │  ┌─────────┐  ┌─────────┐  ┌─────────┐  ┌─────────┐     │    │
@@ -45,9 +45,9 @@ The API Platform Cloud Gateway is the default gateway available in your organiza
                    (publicly accessible)
 ```
 
-## When to Use API Platform Cloud Gateway
+## When to Use API Management Cloud Gateway
 
-The API Platform Cloud Gateway is ideal for:
+The API Management Cloud Gateway is ideal for:
 
 - **Quick starts**: Get APIs running immediately without infrastructure setup
 - **Managed operations**: Focus on API development, not gateway management
@@ -66,18 +66,18 @@ Consider using a [Self-Hosted Gateway](getting-started.md) instead if you requir
 
 ## Getting Started
 
-The API Platform Cloud Gateway is available by default. To deploy an API:
+The API Management Cloud Gateway is available by default. To deploy an API:
 
-1. **Create an API proxy** in the API Platform Console.
+1. **Create an API proxy** in the API Management Console.
 2. **Configure your API** with endpoints, policies, and security settings.
 3. **Deploy the API** to an environment.
 4. **Access your API** through the generated gateway URL.
 
-That's it! Your API is immediately available through the API Platform Cloud Gateway.
+That's it! Your API is immediately available through the API Management Cloud Gateway.
 
 ## Gateway URL
 
-APIs deployed to the API Platform Cloud Gateway are accessible at:
+APIs deployed to the API Management Cloud Gateway are accessible at:
 
 ```
 https://<organization>.gateway.bijira.dev/<api-context>/<version>
@@ -90,7 +90,7 @@ https://acme-corp.gateway.bijira.dev/orders/v1
 
 ## Included Capabilities
 
-All features of the API Platform platform are available with the Cloud Gateway:
+All API Management features are available with the Cloud Gateway:
 
 - **Policy Enforcement**: Apply rate limiting, authentication, and other policies
 - **Analytics**: Full API analytics and insights

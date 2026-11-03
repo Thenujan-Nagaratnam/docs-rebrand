@@ -1,32 +1,32 @@
 ---
 title: "Create REST API Proxy from GitHub"
-description: "Create and auto-build a REST API proxy from a GitHub repository using a component.yaml file in WSO2 API Platform."
+description: "Create and auto-build a REST API proxy from a GitHub repository using a component.yaml file in Choreo API Management."
 canonical_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/my-apis/http/import-api-from-github/
 md_url: https://wso2.com/api-platform/docs/cloud/create-api-proxy/my-apis/http/import-api-from-github.md
 tags:
   - cloud
   - api-proxy
   - github
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-18
 content_type: "how-to"
 ---
 
 # Create an API Proxy from a GitHub Repository Source
 
-An API proxy acts as an intermediary between an existing API and API Platform, intercepting all requests made to the API. It also functions as a managed API, allowing you to apply essential API management features such as security policies and rate limiting.
+An API proxy acts as an intermediary between an existing API and API Management, intercepting all requests made to the API. It also functions as a managed API, allowing you to apply essential API management features such as security policies and rate limiting.
 
 ## Prerequisites
 
-1. If you're signing in to the API Platform Console for the first time, create an organization:
-    1. Go to [API Platform Console](https://console.bijira.dev/) and sign in using your preferred method.
+1. If you're signing in to the API Management Console for the first time, create an organization:
+    1. Go to [API Management Console](https://console.bijira.dev/) and sign in using your preferred method.
     2. Enter a unique organization name. For example, `Stark Industries`.
     3. Read and accept the privacy policy and terms of use.
     4. Click **Create**.
 
     This creates the organization and opens the **Project Home** page of the default project created for you.
 
-2. Fork the [API Platform samples repository](https://github.com/wso2/bijira-samples), which contains the [sample proxy source](https://github.com/wso2/bijira-samples/tree/main/reading-list-api).
+2. Fork the [API Management samples repository](https://github.com/wso2/bijira-samples), which contains the [sample proxy source](https://github.com/wso2/bijira-samples/tree/main/reading-list-api).
 
 ## Configure component.yaml
 
@@ -50,27 +50,27 @@ proxy:
 | `proxy.schemaFilePath` | Required | The path to your API specification file relative to the API directory. For REST APIs, this should point to your OpenAPI specification file (e.g., `openapi.yaml`). For WebSocket APIs, this should point to your AsyncAPI specification file (e.g., `asyncapi.yaml`). |
 
 !!! note
-    The `component.yaml` file must be present in the `.choreo` directory within your API directory for API Platform to successfully build and deploy your API proxy from GitHub.
+    The `component.yaml` file must be present in the `.choreo` directory within your API directory for API Management to successfully build and deploy your API proxy from GitHub.
 
 ## Step 1: Create an API proxy
 
 You can create an API proxy either by selecting the source from a GitHub repository, uploading an OpenAPI specification file, or providing an OpenAPI specification URL. This guide demonstrates how to create an API proxy using a GitHub repository as the source.
 
-1. Go to the [API Platform Console](https://console.bijira.dev/) and sign in. This opens the project home page.
+1. Go to the [API Management Console](https://console.bijira.dev/) and sign in. This opens the project home page.
 2. If you already have one or more components in your project, click **+ Create**. Otherwise, proceed to the next step.
 3. Select Import API Contract and click on GitHub tab.
 4. Click on **Authorize With GitHub** card under **Connect a Git Repository** section to connect your GitHub account.
-    - If you haven’t connected your GitHub repository to API Platform, enter your GitHub credentials and select the repository you forked in the prerequisites section to install the [API Platform GitHub App](https://github.com/marketplace/choreo-apps).
+    - If you haven’t connected your GitHub repository to API Management, enter your GitHub credentials and select the repository you forked in the prerequisites section to install the [API Management GitHub App](https://github.com/marketplace/choreo-apps).
 
     !!! note
-        The **API Platform GitHub App** requires the following permissions:
+        The **API Management GitHub App** requires the following permissions:
          - Read and write access to code and pull requests.
          - Read access to issues and metadata.
 
-        You can [revoke access](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/reviewing-your-authorized-integrations#reviewing-your-authorized-github-apps) if needed. Write access is only used for sending pull requests; API Platform will not push changes directly to your repository.
+        You can [revoke access](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/reviewing-your-authorized-integrations#reviewing-your-authorized-github-apps) if needed. Write access is only used for sending pull requests; API Management will not push changes directly to your repository.
 
     !!! note
-        If you are the owner of the GitHub organization and need to authorize the API Platform GitHub App on behalf of your collaborators, you can install the API Platform GitHub App directly in your organization via [install App](https://github.com/marketplace/choreo-apps).
+        If you are the owner of the GitHub organization and need to authorize the API Management GitHub App on behalf of your collaborators, you can install the API Management GitHub App directly in your organization via [install App](https://github.com/marketplace/choreo-apps).
 
 5. Enter the following repository details:
 
@@ -123,4 +123,4 @@ You can create an API proxy either by selecting the source from a GitHub reposit
 !!! note
     You can enable **Auto Deploy** using the toggle switch available on the API proxy. When enabled, the proxy is automatically deployed to a lower, non-critical environment once the proxy build completes successfully, without requiring manual intervention.
 
-Now, you are ready to test the API proxy. You can test the API via the [OpenAPI Console](../../../test-api-proxy/openapi-console.md) provided in API Platform
+Now, you are ready to test the API proxy. You can test the API via the [OpenAPI Console](../../../test-api-proxy/openapi-console.md) provided in API Management

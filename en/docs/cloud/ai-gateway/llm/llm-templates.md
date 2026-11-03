@@ -8,7 +8,7 @@ tags:
   - ai-gateway
   - llm
   - templates
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-22
 content_type: "reference"
 ---
@@ -25,7 +25,7 @@ LLM Provider Templates define the characteristics and behaviors specific to an A
 
 ## Out-of-the-Box Supported Templates
 
-The API Platform Gateway ships with the following pre-configured LLM provider templates that platform administrators can use immediately without any additional configuration:
+The Choreo API Gateway ships with the following pre-configured LLM provider templates that platform administrators can use immediately without any additional configuration:
 
 | Template ID | Display Name | Provider |
 |-------------|--------------|----------|

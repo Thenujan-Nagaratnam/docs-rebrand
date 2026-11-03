@@ -1,6 +1,6 @@
 ---
 title: "Deploy and Verify"
-description: "Install the API Platform AI Gateway Helm chart, confirm the controller and runtime are healthy, route a live LLM request, and run upgrades and rollbacks."
+description: "Install the Choreo AI Gateway Helm chart, confirm the controller and runtime are healthy, route a live LLM request, and run upgrades and rollbacks."
 canonical_url: https://wso2.com/api-platform/docs/ai-gateway/2026.10.0/setup-and-deployment/production-deployment/deploy-and-verify/
 md_url: https://wso2.com/api-platform/docs/ai-gateway/2026.10.0/setup-and-deployment/production-deployment/deploy-and-verify.md
 tags:
@@ -8,7 +8,7 @@ tags:
   - production
   - helm
   - kubernetes
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-08-17
 content_type: "how-to"
 ---

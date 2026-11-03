@@ -9,14 +9,14 @@ tags:
   - kubernetes
   - deployment
   - helm
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-10-24
 content_type: "how-to"
 ---
 
 # Deploy AI Gateway on OpenShift in standalone mode
 
-This guide explains how to run API Platform AI Gateway on Red Hat OpenShift with the gateway Helm chart only, without the Gateway Operator. The AI Gateway runs the same gateway chart and images as API Platform Gateway, so the deployment steps are the same; the AI-specific steps are in [Step 8](#step-8) and [AI traffic on OpenShift](#ai-traffic). It's intended for platform engineers who deploy and operate the gateway.
+This guide explains how to run Choreo AI Gateway on Red Hat OpenShift with the gateway Helm chart only, without the Gateway Operator. The AI Gateway runs the same gateway chart and images as Choreo API Gateway, so the deployment steps are the same; the AI-specific steps are in [Step 8](#step-8) and [AI traffic on OpenShift](#ai-traffic). It's intended for platform engineers who deploy and operate the gateway.
 
 Gateway artifacts can be deployed on OpenShift using the same Helm charts, Docker images, and configuration model as standard Kubernetes deployments. By default, OpenShift may assign a random UID to the container process within the project's permitted range. Containers typically run with GID 0 (the root group), allowing applications to access files and directories with appropriate group permissions without requiring root privileges. When deploying gateway artifacts, ensure that the pod and container security contexts configured through the Helm chart values are compatible with the Security Context Constraints (SCCs) enforced by your OpenShift cluster. Review the [Security context](#security-context) section for configuration guidance.
 
@@ -26,7 +26,7 @@ For more information about OpenShift container security and file permissions, se
 
 Make sure you have the following before you deploy:
 
-- **WSO2 subscription credentials:** the chart and images come from the WSO2 private registry (`registry.wso2.com`). You use them in [Step 5](#step-5).
+- **Choreo subscription credentials:** the chart and images come from the Choreo private registry (`registry.wso2.com`). You use them in [Step 5](#step-5).
 - **An at-rest encryption key Secret:** the chart refuses to install without it. You create it in [Step 5](#step-5).
 - **cert-manager, or your own TLS Secret:** the chart uses it for the gateway's HTTPS listener certificate.
 - **A StorageClass:** the gateway controller stores its state in a PersistentVolumeClaim (PVC). Either the cluster has a default StorageClass, or you set one explicitly.
@@ -163,14 +163,14 @@ The gateway controller encrypts sensitive data at rest with an AES-256 key. The 
     oc get secret gateway-encryption-keys -n <PROJECT-NAME>
     ```
 
-3. Log Helm in to the WSO2 private registry, and create an image pull secret so the cluster can pull the gateway images:
+3. Log Helm in to the Choreo private registry, and create an image pull secret so the cluster can pull the gateway images:
 
     ```bash
     helm registry login registry.wso2.com
-    oc create secret docker-registry wso2-subscription-creds \
+    oc create secret docker-registry choreo-subscription-creds \
       --docker-server=registry.wso2.com \
-      --docker-username=<wso2-username> \
-      --docker-password=<wso2-password> \
+      --docker-username=<choreo-username> \
+      --docker-password=<choreo-password> \
       -n <PROJECT-NAME>
     ```
 
@@ -193,7 +193,7 @@ The gateway controller encrypts sensitive data at rest with an AES-256 key. The 
     ```yaml
     wso2:
       subscription:
-        imagePullSecret: wso2-subscription-creds
+        imagePullSecret: choreo-subscription-creds
     ```
 
     **Encryption key:** reference the Secret from [Step 5](#step-5):

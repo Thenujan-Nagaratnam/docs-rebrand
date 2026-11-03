@@ -7,7 +7,7 @@ tags:
   - guides
   - developer-portal
   - api-discovery
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-23
 content_type: "tutorial"
 ---
@@ -29,7 +29,7 @@ In this guide, you will walk through a scenario where a developer new to a team 
 
 ## Prerequisites
 
-- A WSO2 API Platform account. [Sign up for free](https://wso2.com/api-platform/).
+- A Choreo API Management account. [Sign up for free](https://wso2.com/api-platform/).
 - `curl` or Postman for testing.
 
 ## Architecture
@@ -43,7 +43,7 @@ In this guide, you will walk through a scenario where a developer new to a team 
                |                    |
                v                    v
 +-------------------------+   +---------------------------------------------+
-|  WSO2 DEVELOPER PORTAL  |   |  WSO2 API GATEWAY                           |
+| Choreo DEVELOPER PORTAL |   |  Choreo API GATEWAY                         |
 |     catalog · docs      |   |  API key · subscription token · rate limit  |
 |                         |   |                                             |
 +-------------------------+   +---------------------------------------------+
@@ -53,7 +53,7 @@ In this guide, you will walk through a scenario where a developer new to a team 
                               [Orders API backend]
 ```
 
-The diagram shows how a new developer uses the WSO2 Developer Portal to discover APIs, obtain credentials, and subscribe to APIs, then makes authenticated and rate-limited API calls through the WSO2 API Gateway to the backend services.
+The diagram shows how a new developer uses the Choreo Developer Portal to discover APIs, obtain credentials, and subscribe to APIs, then makes authenticated and rate-limited API calls through the Choreo API Gateway to the backend services.
 
 ## Step 1: Navigate to the Developer Portal and search for the Orders API
 

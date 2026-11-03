@@ -1,6 +1,6 @@
 ---
 title: "High-Availability Production Deployment"
-description: "Deploy API Platform Gateway in a highly available, production-grade configuration on Kubernetes with Helm, PostgreSQL, and replicated workloads."
+description: "Deploy Choreo API Gateway in a highly available, production-grade configuration on Kubernetes with Helm, PostgreSQL, and replicated workloads."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/1.1.0/deployment/high-availability-production-deployment/
 md_url: https://wso2.com/api-platform/docs/api-gateway/1.1.0/deployment/high-availability-production-deployment.md
 tags:
@@ -8,14 +8,14 @@ tags:
   - deployment
   - kubernetes
   - devops
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-11
 content_type: "how-to"
 ---
 
 # High-Availability Production Deployment
 
-This guide covers deploying the API Platform Gateway in a production-grade, highly available configuration using Helm on Kubernetes. Development mode is disabled, security is hardened, PostgreSQL backs the deployment state, and workloads are replicated across nodes.
+This guide covers deploying the Choreo API Gateway in a production-grade, highly available configuration using Helm on Kubernetes. Development mode is disabled, security is hardened, PostgreSQL backs the deployment state, and workloads are replicated across nodes.
 
 ## Prerequisites
 
@@ -146,25 +146,25 @@ gateway:
 !!! note
     It is strongly recommended to use the same version tag for both the controller and runtime components to ensure compatibility and avoid unexpected behavior.
 
-!!! note "WSO2 Subscription Users"
-    If you have a WSO2 subscription, use image tags that include the **U2 update version (4th digit)**, for example `1.1.0.1`, instead of the base release `1.1.0`.
+!!! note "Choreo Subscription Users"
+    If you have a Choreo subscription, use image tags that include the **U2 update version (4th digit)**, for example `1.1.0.1`, instead of the base release `1.1.0`.
 
-    The 4th digit represents **patch-level (U2) updates**, which include the latest fixes and security updates delivered through the WSO2 private registry. See [WSO2 Subscription Users](#wso2-subscription-users) below for registry configuration.
+    The 4th digit represents **patch-level (U2) updates**, which include the latest fixes and security updates delivered through the Choreo private registry. See [Choreo Subscription Users](#choreo-subscription-users) below for registry configuration.
 
-### WSO2 Subscription Users
+### Choreo Subscription Users
 
-If you have a WSO2 Subscription, images are pulled from the WSO2 private registry (`registry.wso2.com`) instead of the public GHCR registry. A single Helm field activates this mode end-to-end.
+If you have a Choreo Subscription, images are pulled from the Choreo private registry (`registry.wso2.com`) instead of the public GHCR registry. A single Helm field activates this mode end-to-end.
 
 **Step 1 — Create the image pull secret**
 
-Create a `docker-registry` Secret in the namespace where the chart will be installed (replace `<namespace>`, `<wso2-email>`, and `<wso2-password-or-token>` with your values):
+Create a `docker-registry` Secret in the namespace where the chart will be installed (replace `<namespace>`, `<choreo-email>`, and `<choreo-password-or-token>` with your values):
 
 ```bash
-kubectl create secret docker-registry wso2-subscription-creds \
+kubectl create secret docker-registry choreo-subscription-creds \
   --namespace <namespace> \
   --docker-server=registry.wso2.com \
-  --docker-username=<wso2-email> \
-  --docker-password=<wso2-password-or-token>
+  --docker-username=<choreo-email> \
+  --docker-password=<choreo-password-or-token>
 ```
 
 !!! note
@@ -175,7 +175,7 @@ kubectl create secret docker-registry wso2-subscription-creds \
 ```yaml
 wso2:
   subscription:
-    imagePullSecret: wso2-subscription-creds
+    imagePullSecret: choreo-subscription-creds
 ```
 
 Setting this field causes the chart to:

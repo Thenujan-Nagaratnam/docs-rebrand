@@ -8,14 +8,14 @@ tags:
   - ai-gateway
   - observability
   - tracing
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-22
 content_type: "how-to"
 ---
 
 # Gateway Tracing
 
-This guide explains how to implement and configure distributed tracing for the API Platform Gateway components.
+This guide explains how to implement and configure distributed tracing for the Choreo API Gateway components.
 
 ## Overview
 

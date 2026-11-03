@@ -1,6 +1,6 @@
 ---
 title: "Production Deployment Overview"
-description: "Plan a high-availability production deployment of API Platform AI Gateway on Kubernetes with Helm, an external database, and replicated workloads."
+description: "Plan a high-availability production deployment of Choreo AI Gateway on Kubernetes with Helm, an external database, and replicated workloads."
 canonical_url: https://wso2.com/api-platform/docs/ai-gateway/1.2.0/setup-and-deployment/production-deployment/
 md_url: https://wso2.com/api-platform/docs/ai-gateway/1.2.0/setup-and-deployment/production-deployment.md
 tags:
@@ -9,14 +9,14 @@ tags:
   - deployment
   - kubernetes
   - high-availability
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-08-17
 content_type: "concept"
 ---
 
 # Production deployment overview
 
-This section is for platform engineers and site reliability engineers who run API Platform AI Gateway 1.2.0 for an organization. It covers a highly available Helm deployment on Kubernetes:
+This section is for platform engineers and site reliability engineers who run Choreo AI Gateway 1.2.0 for an organization. It covers a highly available Helm deployment on Kubernetes:
 
 - Hardened security.
 - An external database shared by every controller replica.
@@ -126,24 +126,24 @@ gateway:
 !!! note
     Use the same tag for both components. Mixed versions between the controller and the runtime aren't supported. Keep the major version of the image tags aligned with the major version of the Helm chart.
 
-!!! note "WSO2 subscription users"
-    With a WSO2 subscription, use image tags that carry the U2 update version as a fourth digit, such as `1.2.0.1`, instead of the base `1.2.0` release. The fourth digit carries patch-level updates delivered through the WSO2 private registry.
+!!! note "Choreo subscription users"
+    With a Choreo subscription, use image tags that carry the U2 update version as a fourth digit, such as `1.2.0.1`, instead of the base `1.2.0` release. The fourth digit carries patch-level updates delivered through the Choreo private registry.
 
-### Pull images from the WSO2 private registry
+### Pull images from the Choreo private registry
 
-With a WSO2 subscription, images come from `registry.wso2.com` instead of the public GHCR registry. One chart field switches this on end to end.
+With a Choreo subscription, images come from `registry.wso2.com` instead of the public GHCR registry. One chart field switches this on end to end.
 
-Create an image pull Secret in the namespace you install into. Replace `<namespace>` and `<wso2-email>` with your values, then enter your password or token at the prompt:
+Create an image pull Secret in the namespace you install into. Replace `<namespace>` and `<choreo-email>` with your values, then enter your password or token at the prompt:
 
 ```bash
-read -rsp "WSO2 password or token: " WSO2_TOKEN && echo
-WSO2_USER='<wso2-email>'
+read -rsp "Choreo password or token: " WSO2_TOKEN && echo
+WSO2_USER='<choreo-email>'
 
 json_escape() { printf '%s' "$1" | sed -e 's/\\/\\\\/g' -e 's/"/\\"/g'; }
 
 printf '{"auths":{"registry.wso2.com":{"username":"%s","password":"%s"}}}' \
   "$(json_escape "$WSO2_USER")" "$(json_escape "$WSO2_TOKEN")" |
-  kubectl create secret generic wso2-subscription-creds \
+  kubectl create secret generic choreo-subscription-creds \
     --namespace <namespace> \
     --type=kubernetes.io/dockerconfigjson \
     --from-file=.dockerconfigjson=/dev/stdin
@@ -158,7 +158,7 @@ Then name that Secret in `values.yaml`:
 ```yaml
 wso2:
   subscription:
-    imagePullSecret: wso2-subscription-creds
+    imagePullSecret: choreo-subscription-creds
 ```
 
 Setting this field rewrites every default `ghcr.io/wso2/api-platform/` repository to `registry.wso2.com/wso2-api-platform/` and injects the Secret into the `imagePullSecrets` block of every component. An explicit `image.repository` override, such as an internal mirror, passes through unchanged. Left empty, the chart renders exactly as a non-subscription install.

@@ -1,17 +1,17 @@
-# API Platform Gateway Overview
+# Choreo API Gateway Overview
 
-API Platform provides two types of API Platform gateways powered by WSO2, giving you flexibility to choose the deployment model that best fits your requirements. Both gateway types are managed through API Platform's unified control plane, ensuring consistent API management, policy enforcement, and monitoring across all your environments.
+API Management provides two types of gateways, giving you flexibility to choose the deployment model that best fits your requirements. Both gateway types are managed through API Management's unified control plane, ensuring consistent API management, policy enforcement, and monitoring across all your environments.
 
 ## Gateway Types
 
-### API Platform Cloud Gateway (SaaS)
+### API Management Cloud Gateway (SaaS)
 
-The API Platform Cloud Gateway is a fully managed, WSO2-hosted gateway that requires zero infrastructure management on your part.
+The API Management Cloud Gateway is a fully managed, Choreo-hosted gateway that requires zero infrastructure management on your part.
 
 | Aspect | Description |
 |--------|-------------|
-| **Deployment** | WSO2-managed cloud infrastructure |
-| **Management** | Fully managed by WSO2 |
+| **Deployment** | Choreo-managed cloud infrastructure |
+| **Management** | Fully managed by Choreo |
 | **Availability** | High availability with automatic failover |
 | **Scaling** | Automatic scaling based on traffic |
 | **Maintenance** | Zero maintenance required |
@@ -25,12 +25,12 @@ The API Platform Cloud Gateway is a fully managed, WSO2-hosted gateway that requ
 
 ### Self-Hosted Gateway
 
-The Self-Hosted Gateway is a containerized instance of the API Platform Gateway that you deploy and manage in your own infrastructure—on-premises, in a private cloud, or in any public cloud provider.
+The Self-Hosted Gateway is a containerized instance of the Choreo API Gateway that you deploy and manage in your own infrastructure—on-premises, in a private cloud, or in any public cloud provider.
 
 | Aspect | Description |
 |--------|-------------|
 | **Deployment** | Your infrastructure (Kubernetes, Docker, VM) |
-| **Management** | You manage the runtime; API Platform manages configuration |
+| **Management** | You manage the runtime; API Management manages configuration |
 | **Availability** | You control redundancy and failover |
 | **Scaling** | You control scaling based on your needs |
 | **Maintenance** | You handle runtime updates and patches |
@@ -44,10 +44,10 @@ The Self-Hosted Gateway is a containerized instance of the API Platform Gateway 
 
 ## Comparison
 
-| Feature | API Platform Cloud Gateway | Self-Hosted Gateway |
+| Feature | API Management Cloud Gateway | Self-Hosted Gateway |
 |---------|---------------------|---------------------|
-| Infrastructure management | WSO2 | You |
-| Data residency control | WSO2 cloud regions | Your choice |
+| Infrastructure management | Choreo Labs | You |
+| Data residency control | Choreo cloud regions | Your choice |
 | Backend connectivity | Public endpoints | Public and private |
 | Setup time | Instant | Requires deployment |
 | Scaling | Automatic | Manual or auto (your infra) |
@@ -58,11 +58,11 @@ The Self-Hosted Gateway is a containerized instance of the API Platform Gateway 
 
 ## Architecture
 
-Both gateway types connect to API Platform's unified control plane:
+Both gateway types connect to API Management's unified control plane:
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
-│                     API Platform Control Plane                  │
+│                     API Management Control Plane                │
 │  ┌─────────────┐  ┌─────────────┐  ┌─────────────────────────┐  │
 │  │ API Manager │  │ Policy Hub  │  │ Monitoring & Analytics  │  │
 │  └─────────────┘  └─────────────┘  └─────────────────────────┘  │
@@ -70,8 +70,8 @@ Both gateway types connect to API Platform's unified control plane:
             │                                   │
             ▼                                   ▼
 ┌───────────────────────────────┐    ┌───────────────────────────┐
-│  API Platform Cloud Gateway   │    │    Your Environment       │
-│  (WSO2-Managed)               │    │  ┌─────────────────────┐  │
+│  API Management Cloud Gateway │    │    Your Environment       │
+│  (Choreo-Managed)             │    │  ┌─────────────────────┐  │
 │  ┌─────────────────┐          │    │  │  Self-Hosted Gateway│  │
 │  │  Gateway Cluster│          │    │  │  ┌─────┐ ┌─────┐    │  │
 │  └─────────────────┘          │    │  │  │ GW1 │ │ GW2 │    │  │
@@ -100,15 +100,15 @@ Both gateway types share these capabilities through the unified control plane:
 
 ## Getting Started
 
-### Using API Platform Cloud Gateway
+### Using API Management Cloud Gateway
 
-The API Platform Cloud Gateway is available by default in your organization. Simply deploy your APIs and they will be routed through the managed gateway.
+The API Management Cloud Gateway is available by default in your organization. Simply deploy your APIs and they will be routed through the managed gateway.
 
-1. Create an API proxy in the API Platform Console.
+1. Create an API proxy in the API Management Console.
 2. Deploy the API to an environment.
 3. The API is automatically available through the cloud gateway.
 
-For more details, see [API Platform Cloud Gateway](cloud-gateway.md).
+For more details, see [API Management Cloud Gateway](cloud-gateway.md).
 
 ### Using Self-Hosted Gateway
 

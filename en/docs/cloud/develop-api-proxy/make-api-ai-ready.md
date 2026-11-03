@@ -7,7 +7,7 @@ tags:
   - cloud
   - api-proxy
   - ai-discoverability
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-18
 content_type: "how-to"
 ---
@@ -64,7 +64,7 @@ All published APIs are agent visible by default. If an API should not be surface
 
 **To hide an API from agents:**
 
-1. Sign in to the [API Platform Console](https://console.bijira.dev/).
+1. Sign in to the [API Management Console](https://console.bijira.dev/).
 2. Select the project and the API.
 3. Navigate to **Manage** and then **Lifecycle**.
 4. Click **Publish** to open the publish dialog.

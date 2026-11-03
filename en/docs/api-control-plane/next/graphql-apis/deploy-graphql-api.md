@@ -1,12 +1,12 @@
 ---
 title: "Deploy a GraphQL API"
-description: "Deploy a GraphQL API from the API Control Plane to a connected API Platform Gateway, and stop, redeploy, or restore deployments."
+description: "Deploy a GraphQL API from the API Control Plane to a connected Choreo API Gateway, and stop, redeploy, or restore deployments."
 canonical_url: https://wso2.com/api-platform/docs/api-control-plane/next/graphql-apis/deploy-graphql-api/
 md_url: https://wso2.com/api-platform/docs/api-control-plane/next/graphql-apis/deploy-graphql-api.md
 tags:
   - api-control-plane
   - graphql
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-10-05
 content_type: "how-to"
 ---
@@ -17,7 +17,7 @@ When you deploy a GraphQL API, the control plane sends the current API configura
 
 ## Before you begin
 
-Connect at least one API Platform Gateway to the control plane. For more information, see [Control plane connection](../../../api-gateway/next/deployment/production-deployment/control-plane-connection.md).
+Connect at least one Choreo API Gateway to the control plane. For more information, see [Control plane connection](../../../api-gateway/next/deployment/production-deployment/control-plane-connection.md).
 
 ## Deploy the API to a gateway
 

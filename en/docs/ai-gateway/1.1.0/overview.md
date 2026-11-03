@@ -1,18 +1,18 @@
 ---
-title: "API Platform AI Gateway Overview"
-description: "Manage and secure AI traffic with API Platform AI Gateway: LLM providers, LLM proxies, MCP proxies, and guardrails for LLM APIs and MCP servers."
+title: "Choreo AI Gateway Overview"
+description: "Manage and secure AI traffic with Choreo AI Gateway: LLM providers, LLM proxies, MCP proxies, and guardrails for LLM APIs and MCP servers."
 canonical_url: https://wso2.com/api-platform/docs/ai-gateway/1.1.0/overview/
 md_url: https://wso2.com/api-platform/docs/ai-gateway/1.1.0/overview.md
 tags:
   - ai-gateway
   - llm
   - mcp
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-07-08
 content_type: "concept"
 ---
 
-# API Platform AI Gateway
+# Choreo AI Gateway
 
 A gateway for managing and securing AI traffic, including Large Language Model (LLM) APIs and Model Context Protocol (MCP) servers.
 
@@ -26,7 +26,7 @@ A gateway for managing and securing AI traffic, including Large Language Model (
 You can run the AI Gateway in two ways:
 
 - **Standalone:** You configure LLM providers, App LLM proxies, and MCP proxies through YAML files or the gateway's REST API. The gateway doesn't need a control plane.
-- **Connected to a control plane:** The gateway still runs in your infrastructure, and it receives artifacts from API Platform Cloud or WSO2 API Manager. To set up the connection, see [Connect to a control plane](deployment/production-deployment/control-plane-connection.md). AI Workspace works with AI Gateway 1.2.0 and later, so a 1.1.0 gateway can't register with it.
+- **Connected to a control plane:** The gateway still runs in your infrastructure, and it receives artifacts from API Management Cloud or Choreo API Manager. To set up the connection, see [Connect to a control plane](deployment/production-deployment/control-plane-connection.md). AI Workspace works with AI Gateway 1.2.0 and later, so a 1.1.0 gateway can't register with it.
 
 ## Key Concepts
 

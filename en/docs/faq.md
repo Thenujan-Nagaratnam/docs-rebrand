@@ -1,6 +1,6 @@
 ---
-title: "WSO2 API Platform FAQ"
-description: "Answers to common questions about WSO2 API Platform gateways, control plane, API Portal and MCP Hub, AI governance, analytics, and monetization."
+title: "Choreo API Management FAQ"
+description: "Answers to common questions about Choreo API Management gateways, control plane, API Portal and MCP Hub, AI governance, analytics, and monetization."
 canonical_url: https://wso2.com/api-platform/docs/faq/
 md_url: https://wso2.com/api-platform/docs/faq.md
 tags:
@@ -12,22 +12,22 @@ tags:
   - a2a
   - policies
   - deployment-options
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-10-16
 content_type: "faq"
 ---
 
-# WSO2 API Platform FAQ
+# Choreo API Management FAQ
 
-This page answers common questions about WSO2 API Platform. The questions cover the gateways, the control plane, API Portal and MCP Hub, analytics, and monetization. It's for developers, platform engineers, administrators, and API product managers who evaluate or use the platform. Notes titled **Upcoming** describe features that aren't released yet.
+This page answers common questions about Choreo API Management. The questions cover the gateways, the control plane, API Portal and MCP Hub, analytics, and monetization. It's for developers, platform engineers, administrators, and API product managers who evaluate or use the platform. Notes titled **Upcoming** describe features that aren't released yet.
 
 Last updated: October 16, 2026
 
-## WSO2 API Platform overview
+## Choreo API Management overview
 
-### What is the WSO2 API Platform?
+### What is Choreo API Management?
 
-WSO2 API Platform manages, secures, governs, and monetizes APIs and AI services. It builds on an open-source foundation and governs traffic through three gateways:
+Choreo API Management manages, secures, governs, and monetizes APIs and AI services. It builds on an open-source foundation and governs traffic through three gateways:
 
 - **API Gateway:** REST, GraphQL, SOAP, and WebSocket traffic, both inbound and outbound.
 - **AI Gateway:** traffic to large language model (LLM) providers, Model Context Protocol (MCP) traffic between agents and tools, and Agent2Agent (A2A) agent traffic.
@@ -50,10 +50,10 @@ Each component is a separate product. You can start with one gateway and add the
 
 ### What deployment models are supported?
 
-WSO2 API Platform supports the following deployment models:
+Choreo API Management supports the following deployment models:
 
-- **Cloud (SaaS):** WSO2 runs the control plane and gateways for you as a software as a service (SaaS) offering.
-- **Hybrid:** WSO2 runs the control plane, and the gateways run in your infrastructure. Your traffic never leaves your infrastructure.
+- **Cloud (SaaS):** Choreo Labs runs the control plane and gateways for you as a software as a service (SaaS) offering.
+- **Hybrid:** Choreo Labs runs the control plane, and the gateways run in your infrastructure. Your traffic never leaves your infrastructure.
 - **Self-managed:** everything runs in your infrastructure, with multi-tenancy and air-gapped support.
 - **Standalone:** a gateway runs alone, with no control plane, and you configure it as code.
 
@@ -70,7 +70,7 @@ Yes. You configure every component in YAML and version the configuration in Git.
 - Governance checks run in continuous integration and continuous delivery (CI/CD) pipelines before an API reaches any environment.
 - Immutable Gateway mode builds the configuration into the gateway at build time, for air-gapped environments.
 
-For more information, see the [API Platform CLI quick start guide](tools/cli/quick-start-guide.md).
+For more information, see the [API Management CLI quick start guide](tools/cli/quick-start-guide.md).
 
 ### How does the platform manage third-party APIs such as OpenAI or Salesforce?
 
@@ -93,7 +93,7 @@ For more information, see [Getting started with VS Code for API design](tools/vs
 
 ### Which API styles are supported?
 
-WSO2 API Platform supports the following API styles:
+Choreo API Management supports the following API styles:
 
 - REST, with OpenAPI
 - GraphQL, with Schema Definition Language (SDL)
@@ -104,7 +104,7 @@ WSO2 API Platform supports the following API styles:
 - gRPC and other external contracts, registered and governed as third-party services
 - API Products, bundling resources from several APIs with their own lifecycle
 
-WSO2 Integrator and Ballerina compose several backends into one governed API.
+Choreo Integrator and Ballerina compose several backends into one governed API.
 
 ### How does generative AI help with API design?
 
@@ -135,7 +135,7 @@ For more information, see the [API governance overview](cloud/governance/overvie
 
 ## API Portal and MCP Hub
 
-### Does the API Platform include a developer portal?
+### Does API Management include a developer portal?
 
 Yes. In API Portal and MCP Hub, developers and AI agents discover APIs, MCP servers, Arazzo workflows, and documentation. They also subscribe to APIs and get credentials there. API Portal and MCP Hub provides the following features:
 
@@ -232,7 +232,7 @@ The platform also provides the following security features:
 You onboard agents as applications. Each agent gets its own credentials, subscriptions, scopes, policies, and analytics identity. Agent authentication works as follows:
 
 - **Flows:** OAuth2 client credentials, JWT bearer token exchange, mTLS, and API keys with IP address or Classless Inter-Domain Routing (CIDR) restrictions.
-- **Identity providers:** WSO2 Identity Server, Okta, Keycloak, Microsoft Entra ID, Auth0, and PingFederate.
+- **Identity providers:** Choreo Identity Server, Okta, Keycloak, Microsoft Entra ID, Auth0, and PingFederate.
 - **Identity propagation:** the gateway forwards the agent identity to backends in the `X-JWT-Assertion` header.
 - **Usage limits:** per-subscription token quotas limit each agent's LLM usage.
 
@@ -283,7 +283,7 @@ The platform handles versions, deprecation, and retirement as follows:
 
 ## AI Gateway and AI Workspace
 
-### What is the WSO2 AI Gateway?
+### What is the Choreo AI Gateway?
 
 The AI Gateway sits between applications or agents and the models, tools, and agents they call. It's one of the platform's three gateways, and runs on the same Go-based runtime and policy engine as the API Gateway. It also shares the Policy Hub, API Portal and MCP Hub, and analytics. The only difference is that the AI Gateway has its own control plane, AI Workspace.
 
@@ -318,7 +318,7 @@ For a walkthrough, see the [AI Gateway quick start guide](ai-gateway/1.2.0/quick
 
 You can deploy the AI Gateway in the following ways:
 
-- **Cloud:** the control plane and gateway run in WSO2 Cloud.
+- **Cloud:** the control plane and gateway run in Choreo Cloud.
 - **Hybrid:** the gateway runs in your infrastructure and connects to AI Workspace in the cloud.
 - **Self-managed:** AI Workspace, the AI Gateway, and MCP Hub all run in your infrastructure.
 - **Standalone:** only the gateway runs, with no control plane.
@@ -337,7 +337,7 @@ Rolling upgrades drain pods gracefully. A pod stops taking new requests and fini
 
 Yes. Policies and guardrails come from the Policy Hub on their own version track. A policy release doesn't affect running gateways, and any gateway version can use any Policy Hub policy.
 
-Independent versioning matters because AI evolves rapidly. New risks and model behaviors appear between gateway releases, and you shouldn't have to wait for a full upgrade to address them. For example, WSO2 shipped the Jev guardrails weeks after the gateway release. You can adopt protections as soon as WSO2 publishes them, without upgrading or redeploying the gateway.
+Independent versioning matters because AI evolves rapidly. New risks and model behaviors appear between gateway releases, and you shouldn't have to wait for a full upgrade to address them. For example, Choreo Labs shipped the Jev guardrails weeks after the gateway release. You can adopt protections as soon as Choreo Labs publishes them, without upgrading or redeploying the gateway.
 
 For more information, see the [Policy Hub](policy-hub/overview.md).
 
@@ -345,11 +345,11 @@ For more information, see the [Policy Hub](policy-hub/overview.md).
 
 Upgrade responsibility depends on the deployment model:
 
-- **Self-managed:** you control upgrades and their timing, with WSO2 update tools. The published support service level agreement (SLA) covers each version.
-- **Hybrid:** WSO2 upgrades the SaaS control plane, and you upgrade your gateways. The control plane stays compatible with earlier gateway versions within the support SLA.
-- **Cloud:** WSO2 manages planned upgrades and migrations, and announces them in advance.
+- **Self-managed:** you control upgrades and their timing, with Choreo update tools. The published support service level agreement (SLA) covers each version.
+- **Hybrid:** Choreo Labs upgrades the SaaS control plane, and you upgrade your gateways. The control plane stays compatible with earlier gateway versions within the support SLA.
+- **Cloud:** Choreo Labs manages planned upgrades and migrations, and announces them in advance.
 
-WSO2 publishes releases, dates, and end-of-life information in the WSO2 Release Matrix.
+Choreo Labs publishes releases, dates, and end-of-life information in the Choreo Release Matrix.
 
 ### How are upstream model version changes handled?
 
@@ -388,7 +388,7 @@ The gateway works with any identity provider that supports standard protocols:
 - **Standards:** OAuth2, OIDC, SAML, JWT, and API keys.
 - **Identity providers:** Microsoft Entra ID, Okta, Keycloak, Auth0, PingFederate, Google, and any other OIDC or SAML provider.
 
-With WSO2 Identity Server, you can also federate across these providers. You can add single sign-on (SSO), multi-factor authentication (MFA), and adaptive authentication too.
+With Choreo Identity Server, you can also federate across these providers. You can add single sign-on (SSO), multi-factor authentication (MFA), and adaptive authentication too.
 
 ### At what levels can access policies be enforced?
 
@@ -452,7 +452,7 @@ The AI Gateway protects MCP interactions in the following ways:
 - MCP-specific rate limits per capability, with several quotas
 - PII masking and URL validation on MCP traffic
 - Tool input validation and output inspection through custom policies
-- Tool poisoning detection, using the [tool poisoning detection model](https://huggingface.co/wso2/tool-poisoning-detection) that WSO2 publishes on Hugging Face
+- Tool poisoning detection, using the [tool poisoning detection model](https://huggingface.co/wso2/tool-poisoning-detection) that Choreo Labs publishes on Hugging Face
 - User context passed to upstream MCP servers after authentication terminates at the gateway
 
 ### What guardrails apply to agents and high-risk actions?
@@ -599,7 +599,7 @@ You then onboard the generated server to the AI Gateway for governance. For the 
 
 ### Can tools from several back-end systems be aggregated into one MCP server?
 
-Yes. WSO2 integration composes operations and resources from several APIs and systems into one governed MCP server.
+Yes. Choreo integration composes operations and resources from several APIs and systems into one governed MCP server.
 
 ### How are MCP servers governed at runtime?
 
@@ -761,7 +761,7 @@ For more information, see the [gateway federation overview](cloud/federation/ove
 
 ### Are analytics unified across gateways?
 
-Yes. Moesif is gateway-neutral, so one view covers WSO2 and third-party gateways. That view includes central alerts and webhooks.
+Yes. Moesif is gateway-neutral, so one view covers Choreo API Management gateways and third-party gateways. That view includes central alerts and webhooks.
 
 ## Analytics, monetization, and FinOps
 
@@ -809,7 +809,7 @@ Yes. Any agent routes model traffic through the gateway after you change its bas
 
 ### Can third-party agent management platforms integrate?
 
-Yes. The gateway exposes management APIs, OAuth-based identity, and OpenTelemetry events. WSO2 Agent Manager uses these interfaces, and any OpenTelemetry-compatible platform can do the same.
+Yes. The gateway exposes management APIs, OAuth-based identity, and OpenTelemetry events. Choreo Agent Manager uses these interfaces, and any OpenTelemetry-compatible platform can do the same.
 
 ### Can the AI Gateway run alongside other AI gateways?
 

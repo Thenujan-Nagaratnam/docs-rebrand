@@ -1,6 +1,6 @@
 ---
 title: "OpenAI guides"
-description: "Use WSO2 API Platform to route OpenAI Codex CLI through AI Gateway and govern traffic to OpenAI models with routing, token limits, and caching."
+description: "Use Choreo API Management to route OpenAI Codex CLI through AI Gateway and govern traffic to OpenAI models with routing, token limits, and caching."
 canonical_url: https://wso2.com/api-platform/docs/guides/service-providers/openai/
 md_url: https://wso2.com/api-platform/docs/guides/service-providers/openai.md
 tags:
@@ -8,14 +8,14 @@ tags:
   - openai
   - codex
   - service-provider-guides
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-10-21
 content_type: "reference"
 ---
 
 # Govern OpenAI models and Codex CLI
 
-WSO2 API Platform works alongside the OpenAI products you already use. Govern OpenAI model traffic, route Codex CLI through AI Gateway, and use OpenAI embeddings for semantic caching and guardrails.
+Choreo API Management works alongside the OpenAI products you already use. Govern OpenAI model traffic, route Codex CLI through AI Gateway, and use OpenAI embeddings for semantic caching and guardrails.
 
 ## End-to-end guides
 
@@ -33,7 +33,7 @@ A step-by-step guide for Codex CLI.
 
 ## AI Gateway with OpenAI models
 
-Route, secure, and govern traffic to OpenAI models through WSO2 AI Gateway, including traffic from Codex CLI.
+Route, secure, and govern traffic to OpenAI models through Choreo AI Gateway, including traffic from Codex CLI.
 
 <div class="vendor-cap" markdown="1">
 
@@ -107,12 +107,12 @@ Routing, token limits, cost control, and the gateway's other policies work the s
 
 ## Architecture and responsibility model
 
-WSO2 API Platform and OpenAI split the work like this:
+Choreo API Management and OpenAI split the work like this:
 
-| Scenario | WSO2 role | OpenAI role | Runtime traffic |
+| Scenario | Choreo API Management role | OpenAI role | Runtime traffic |
 | --- | --- | --- | --- |
-| Codex CLI through AI Gateway | Authenticates developers and applies guardrails, rate limits, and analytics | Hosts the models and bills the API key | Goes through WSO2 AI Gateway to OpenAI |
-| Applications calling OpenAI models | Proxies and governs LLM requests | Hosts the models | Goes through WSO2 AI Gateway to OpenAI |
+| Codex CLI through AI Gateway | Authenticates developers and applies guardrails, rate limits, and analytics | Hosts the models and bills the API key | Goes through Choreo AI Gateway to OpenAI |
+| Applications calling OpenAI models | Proxies and governs LLM requests | Hosts the models | Goes through Choreo AI Gateway to OpenAI |
 | Semantic caching and guardrails | Runs the cache or guardrail policy | Returns embeddings for each prompt | The gateway calls the OpenAI embeddings API alongside each request |
 
 ## Learn more

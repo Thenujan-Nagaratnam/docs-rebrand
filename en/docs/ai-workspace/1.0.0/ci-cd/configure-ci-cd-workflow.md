@@ -7,7 +7,7 @@ tags:
   - cloud
   - ai-workspace
   - ci-cd
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-07-08
 content_type: "how-to"
 ---
@@ -23,7 +23,7 @@ This guide shows how to validate and apply AI Workspace artifacts from project f
     - Configure access to the target AI Workspace.
     - Configure access to the target gateway.
     - Start the target AI Gateway with deployment synchronization disabled.
-    - For App LLM proxy and MCP proxy artifacts, get the API Platform project ID that the artifact belongs to.
+    - For App LLM proxy and MCP proxy artifacts, get the API Management project ID that the artifact belongs to.
     - Keep secrets out of project files. Use platform-managed secrets or environment variables supported by the CLI.
 
 ## Configure the AI Workspace connection
@@ -109,18 +109,18 @@ Create a project if you don't already have one.
 === "Example"
     ```shell
     ap project init \
-      --display-name wso2-claude-proxy \
+      --display-name choreo-claude-proxy \
       --type LLM-Proxy \
       --version v1.0 \
       --context /customer-support
 
-    cd wso2-claude-proxy
+    cd choreo-claude-proxy
     ```
 
 The project contains the files used by the AI Workspace build and apply commands.
 
 ```text
-wso2-claude-proxy/
+choreo-claude-proxy/
 |-- metadata.yaml
 |-- runtime.yaml
 |-- definition.yaml
@@ -147,7 +147,7 @@ For example, an App LLM proxy can define its metadata and intended gateways in `
 ```yaml
 kind: LlmProxyMetadata
 metadata:
-  name: wso2-claude-proxy
+  name: choreo-claude-proxy
 spec:
   displayName: Customer Support Proxy
   version: v1.0
@@ -162,9 +162,9 @@ The corresponding `runtime.yaml` uses the same artifact name and the matching ru
 ```yaml
 kind: LlmProxy
 metadata:
-  name: wso2-claude-proxy
+  name: choreo-claude-proxy
 spec:
-  context: /wso2-claude-proxy
+  context: /choreo-claude-proxy
   description: Proxy endpoint for the customer support assistant.
   provider:
     id: openai-provider
@@ -191,7 +191,7 @@ Run `ap ai-workspace build` to validate the project files. If you run the comman
     ap ai-workspace build
 
     # From another directory
-    ap ai-workspace build -f /path/to/wso2-claude-proxy
+    ap ai-workspace build -f /path/to/choreo-claude-proxy
     ```
 
 The build command validates that:
@@ -212,7 +212,7 @@ Apply `runtime.yaml` to the selected gateway so the runtime changes described in
 
 === "Example"
     ```shell
-    ap gateway apply -f /path/to/wso2-claude-proxy/runtime.yaml
+    ap gateway apply -f /path/to/choreo-claude-proxy/runtime.yaml
     ```
 
 This deploys or updates the runtime artifact on the active gateway. The AI Workspace apply step is separate and can be run before or after the gateway apply step in the same pipeline, depending on how you structure promotion for the environment.
@@ -261,7 +261,7 @@ For App LLM proxies and MCP proxies, include the project ID.
 
     # From another directory
     ap ai-workspace apply \
-      -f /path/to/wso2-claude-proxy \
+      -f /path/to/choreo-claude-proxy \
       --project-id customer-support-project
     ```
 
@@ -332,14 +332,14 @@ The following example validates an App LLM proxy or MCP proxy project, applies t
     ap gateway use --display-name "dev-gw"
     ap ai-workspace use --display-name "dev-aiws"
 
-    ap ai-workspace build -f /path/to/wso2-claude-proxy
+    ap ai-workspace build -f /path/to/choreo-claude-proxy
 
-    ap gateway apply -f /path/to/wso2-claude-proxy/runtime.yaml
+    ap gateway apply -f /path/to/choreo-claude-proxy/runtime.yaml
 
     ap ai-workspace apply \
-      -f /path/to/wso2-claude-proxy \
+      -f /path/to/choreo-claude-proxy \
       --project-id customer-support-project \
-      --env-file /path/to/wso2-claude-proxy/values.env
+      --env-file /path/to/choreo-claude-proxy/values.env
     ```
 
 For an LLM provider project, omit `--project-id`.

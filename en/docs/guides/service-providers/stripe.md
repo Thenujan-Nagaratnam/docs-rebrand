@@ -1,6 +1,6 @@
 ---
 title: "Stripe guides"
-description: "Use WSO2 API Platform with Stripe to sell paid subscription plans for your APIs and bill consumers for their usage."
+description: "Use Choreo API Management with Stripe to sell paid subscription plans for your APIs and bill consumers for their usage."
 canonical_url: https://wso2.com/api-platform/docs/guides/service-providers/stripe/
 md_url: https://wso2.com/api-platform/docs/guides/service-providers/stripe.md
 tags:
@@ -8,14 +8,14 @@ tags:
   - stripe
   - monetization
   - service-provider-guides
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-10-21
 content_type: "reference"
 ---
 
 # Bill for APIs with Stripe
 
-WSO2 API Platform works alongside Stripe Billing. Sell paid API subscription plans, and report usage to Stripe for metered billing.
+Choreo API Management works alongside Stripe Billing. Sell paid API subscription plans, and report usage to Stripe for metered billing.
 
 ## End-to-end guides
 
@@ -33,7 +33,7 @@ A step-by-step guide for billing with Stripe.
 
 ## Stripe billing for APIs
 
-In WSO2 Cloud, API Platform creates the Stripe products and prices for your plans and reports usage to Stripe, so you don't write billing code.
+In Choreo Cloud, API Management creates the Stripe products and prices for your plans and reports usage to Stripe, so you don't write billing code.
 
 <div class="vendor-cap" markdown="1">
 
@@ -81,11 +81,11 @@ See what each subscriber used and what they were billed.
 
 ## Architecture and responsibility model
 
-WSO2 API Platform and Stripe split the work like this:
+Choreo API Management and Stripe split the work like this:
 
-| Scenario | WSO2 role | Stripe role | Runtime traffic |
+| Scenario | Choreo API Management role | Stripe role | Runtime traffic |
 | --- | --- | --- | --- |
-| API monetization | Manages plans and subscriptions, and syncs per-request usage | Holds products and prices, invoices consumers, and collects payment | API calls go through the WSO2 gateway, and usage records go to Stripe |
+| API monetization | Manages plans and subscriptions, and syncs per-request usage | Holds products and prices, invoices consumers, and collects payment | API calls go through the Choreo API Gateway, and usage records go to Stripe |
 
 ## Learn more
 

@@ -8,7 +8,7 @@ tags:
   - api-portal
   - key-manager
   - keycloak
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-11-01
 content_type: "how-to"
 ---
@@ -22,7 +22,7 @@ Use it when your key manager implements:
 - **[RFC 7591](https://datatracker.ietf.org/doc/html/rfc7591)** — Dynamic Client Registration, for creating OAuth2 applications.
 - **[RFC 7592](https://datatracker.ietf.org/doc/html/rfc7592)** — the client configuration endpoint, for reading, updating and deleting them afterwards.
 
-If your key manager is ThunderID, WSO2 Identity Server or Asgardeo, use the driver built for it instead — those handle behaviour the specifications leave open. See [Key manager types](key-manager-integration.md#key-manager-types).
+If your key manager is ThunderID, Choreo Identity Server or Asgardeo, use the driver built for it instead — those handle behaviour the specifications leave open. See [Key manager types](key-manager-integration.md#key-manager-types).
 
 ## What the key manager has to provide
 

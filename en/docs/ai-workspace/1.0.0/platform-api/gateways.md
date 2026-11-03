@@ -6,7 +6,7 @@ md_url: https://wso2.com/api-platform/docs/ai-workspace/1.0.0/platform-api/gatew
 tags:
   - ai-workspace
   - platform-api
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-08-07
 content_type: "reference"
 ---
@@ -771,9 +771,9 @@ Required scopes (the token must carry at least one of): `ap:gateway:manifest:rea
 {
   "policies": [
     {
-      "name": "set-wso2-headers",
+      "name": "set-choreo-headers",
       "version": "v0.8.0",
-      "description": "Sets WSO2-specific headers in the request and response.",
+      "description": "Sets Choreo-specific headers in the request and response.",
       "isCustomPolicy": true,
       "policyDefinition": {}
     }

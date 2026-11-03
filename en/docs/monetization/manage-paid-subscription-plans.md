@@ -7,14 +7,14 @@ tags:
   - cloud
   - monetization
   - subscription-plans
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-23
 content_type: "how-to"
 ---
 
 # Manage Paid Subscription Plans
 
-Paid subscription plans allow organizations to monetize their APIs by charging API consumers based on usage or access. API Platform supports multiple pricing models, enabling you to tailor plans to different business requirements. Once created, you can assign these plans to specific APIs.
+Paid subscription plans allow organizations to monetize their APIs by charging API consumers based on usage or access. API Management supports multiple pricing models, enabling you to tailor plans to different business requirements. Once created, you can assign these plans to specific APIs.
 
 ---
 
@@ -23,13 +23,13 @@ Paid subscription plans allow organizations to monetize their APIs by charging A
 Before you begin, ensure you have:
 
 - [Stripe credentials configured](getting-started.md) at the organization level
-- Admin access to your API Platform organization
+- Admin access to your API Management organization
 
 ---
 
 ## Pricing Models
 
-API Platform supports the following pricing models for paid subscription plans.
+API Management supports the following pricing models for paid subscription plans.
 
 | Pricing Model | Description |
 |---------------|-------------|
@@ -46,8 +46,8 @@ API Platform supports the following pricing models for paid subscription plans.
 
 ## Step 1: Create a Paid Subscription Plan
 
-1. Sign in to the [API Platform Console](https://console.bijira.dev/).
-2. In the API Platform Console header, go to the **Organization** list and select your organization.
+1. Sign in to the [API Management Console](https://console.bijira.dev/).
+2. In the API Management Console header, go to the **Organization** list and select your organization.
 3. In the left navigation menu, click **Admin** and then click **Settings**. This opens the organization-level settings page.
 4. Click the **Subscription Plans** tab.
 

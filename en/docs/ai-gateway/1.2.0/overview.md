@@ -1,18 +1,18 @@
 ---
-title: "API Platform AI Gateway Overview"
-description: "Manage and secure AI traffic with API Platform AI Gateway: LLM providers, LLM proxies, MCP proxies, and guardrails for LLM APIs and MCP servers."
+title: "Choreo AI Gateway Overview"
+description: "Manage and secure AI traffic with Choreo AI Gateway: LLM providers, LLM proxies, MCP proxies, and guardrails for LLM APIs and MCP servers."
 canonical_url: https://wso2.com/api-platform/docs/ai-gateway/1.2.0/overview/
 md_url: https://wso2.com/api-platform/docs/ai-gateway/1.2.0/overview.md
 tags:
   - ai-gateway
   - llm
   - mcp
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-08-12
 content_type: "concept"
 ---
 
-# API Platform AI Gateway
+# Choreo AI Gateway
 
 A gateway for managing and securing AI traffic, including Large Language Model (LLM) APIs and Model Context Protocol (MCP) servers.
 
@@ -35,7 +35,7 @@ Two roles share the gateway. A platform administrator configures LLM providers, 
 You can run the AI Gateway in two ways:
 
 - **Standalone:** You configure LLM providers, LLM proxies, and MCP proxies through YAML files or the gateway's REST API. The gateway doesn't need a control plane.
-- **Connected to AI Workspace:** The gateway still runs in your infrastructure, and you manage its artifacts from AI Workspace. AI Workspace runs either in API Platform Cloud or on your infrastructure. To connect to AI Workspace in API Platform Cloud, follow the [AI Gateway LLM quick start guide in API Platform Cloud](../../cloud/ai-gateway/llm/quick-start-guide.md). For a self-hosted AI Workspace, see [Connect to AI Workspace](setup-and-deployment/production-deployment/control-plane-connection.md).
+- **Connected to AI Workspace:** The gateway still runs in your infrastructure, and you manage its artifacts from AI Workspace. AI Workspace runs either in API Management Cloud or on your infrastructure. To connect to AI Workspace in API Management Cloud, follow the [AI Gateway LLM quick start guide in API Management Cloud](../../cloud/ai-gateway/llm/quick-start-guide.md). For a self-hosted AI Workspace, see [Connect to AI Workspace](setup-and-deployment/production-deployment/control-plane-connection.md).
 
 ## Where to go next
 

@@ -8,7 +8,7 @@ tags:
   - graphql
   - policies
   - authorization
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-10-05
 content_type: "reference"
 ---

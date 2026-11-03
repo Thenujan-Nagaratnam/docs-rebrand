@@ -1,6 +1,6 @@
 ---
 title: "Insights overview"
-description: "Monitor API, LLM, and MCP traffic, errors, and platform health using the Insights dashboards in API Platform."
+description: "Monitor API, LLM, and MCP traffic, errors, and platform health using the Insights dashboards in API Management."
 canonical_url: https://wso2.com/api-platform/docs/cloud/monitoring-and-insights/insights/
 md_url: https://wso2.com/api-platform/docs/cloud/monitoring-and-insights/insights.md
 tags:
@@ -8,17 +8,17 @@ tags:
   - monitoring
   - insights
   - analytics
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-23
 content_type: "overview"
 ---
 
 # Insights
 
-Insights is now integrated into API Platform with Moesif, giving you visibility into your API usage directly from the console. You can monitor API traffic, LLM API usage, MCP activity, and overall platform health. Together, these dashboards help platform teams move from raw event data to operational insight by showing how traffic is distributed, where failures are occurring, which consumers are most active, and how usage changes over time.
+Insights is now integrated into API Management with Moesif, giving you visibility into your API usage directly from the console. You can monitor API traffic, LLM API usage, MCP activity, and overall platform health. Together, these dashboards help platform teams move from raw event data to operational insight by showing how traffic is distributed, where failures are occurring, which consumers are most active, and how usage changes over time.
 
 !!! note
-    If you created your organization **before February 20, 2026** and already have an existing Moesif organization that you want to connect, follow the [Integrate API Platform with Moesif](integrate-bijira-with-moesif.md) guide to configure the integration manually.
+    If you created your organization **before February 20, 2026** and already have an existing Moesif organization that you want to connect, follow the [Integrate API Management with Moesif](integrate-bijira-with-moesif.md) guide to configure the integration manually.
 
 ## Overview
 
@@ -170,7 +170,7 @@ Because REST traffic often represents the largest share of gateway traffic, this
 
 ## LLM APIs Analytics
 
-The LLM APIs Analytics dashboard provides observability for LLM usage on API Platform. It helps you track provider and model adoption, token consumption, estimated cost, latency, guardrail activity, and semantic cache performance.
+The LLM APIs Analytics dashboard provides observability for LLM usage on API Management. It helps you track provider and model adoption, token consumption, estimated cost, latency, guardrail activity, and semantic cache performance.
 
 This dashboard is especially useful for teams building AI-powered experiences because it combines operational insight with cost visibility. Instead of looking only at traffic volume, you can also understand how requests are distributed across providers and models, how much those requests are costing, and whether safeguards such as guardrails or semantic caching are working as expected.
 

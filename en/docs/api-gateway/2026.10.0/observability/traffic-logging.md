@@ -1,13 +1,13 @@
 ---
 title: "Configure Traffic Logging"
-description: "Emit a structured JSON log line for every API request from the API Platform Gateway — to stdout, a rotating file, or an HTTP log receiver — with no external SaaS and no policy dependency."
+description: "Emit a structured JSON log line for every API request from the Choreo API Gateway — to stdout, a rotating file, or an HTTP log receiver — with no external SaaS and no policy dependency."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/2026.10.0/observability/traffic-logging/
 md_url: https://wso2.com/api-platform/docs/api-gateway/2026.10.0/observability/traffic-logging.md
 tags:
   - api-gateway
   - observability
   - logging
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-08-20
 content_type: "how-to"
 ---
@@ -386,7 +386,7 @@ selected type is a **startup error**, not a silently unauthenticated `POST` carr
     ```toml
     # Splunk HEC
     [traffic_logging.http]
-    endpoint = "https://splunk.example.com:8088/services/collector/raw?sourcetype=wso2:gateway:traffic"
+    endpoint = "https://splunk.example.com:8088/services/collector/raw?sourcetype=choreo:gateway:traffic"
 
     [traffic_logging.http.auth]
     type = "header"

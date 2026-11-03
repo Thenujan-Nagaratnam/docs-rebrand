@@ -15,9 +15,9 @@
 # under the License.
 
 # Project information
-site_name: "API Platform Documentation"
-site_description: API Platform Documentation
-site_author: WSO2
+site_name: "API Management Documentation"
+site_description: API Management Documentation
+site_author: Choreo Labs
 site_url: https://wso2.com/bijira/docs
 
 
@@ -28,7 +28,7 @@ edit_uri: https://github.com/wso2/docs-bijira/edit/main/en/docs/
 dev_addr: localhost:8000
 
 # Copyright
-copyright: ©2025 WSO2 LLC.
+copyright: ©2025 Choreo Labs LLC.
 
 # Configuration
 watch:
@@ -79,7 +79,7 @@ nav:
   - Get Started: get-started.md
   - Cloud:
     - Introduction:
-        - What is API Platform Cloud?: cloud/introduction/what-is-bijira.md
+        - What is API Management Cloud?: cloud/introduction/what-is-bijira.md
         - Quick Start Guide:
           - API Proxy: cloud/introduction/quick-start-guide.md
           - MCP Server: cloud/introduction/quick-start-guide-mcp.md
@@ -138,11 +138,11 @@ nav:
     - Develop API Proxy:
         - Authentication and Authorization:
             - Secure API Access with Asgardeo: cloud/develop-api-proxy/authentication-and-authorization/secure-api-access-with-asgardeo.md
-            - Secure API Access with API Platform STS: cloud/develop-api-proxy/authentication-and-authorization/secure-api-access-with-bijira-sts.md
+            - Secure API Access with API Management STS: cloud/develop-api-proxy/authentication-and-authorization/secure-api-access-with-bijira-sts.md
             - Secure API Access with Azure AD: cloud/develop-api-proxy/authentication-and-authorization/secure-api-access-with-azure-ad.md
             - Secure API Access with an External Key Manager: cloud/develop-api-proxy/authentication-and-authorization/secure-api-access-with-external-idp.md
-            - Secure Communication Between the API Platform Gateway and Your Backend with OAuth2: cloud/develop-api-proxy/authentication-and-authorization/secure-communication-between-bijira-gateway-and-backend-with-oauth2.md
-            - Secure Communication Between the API Platform Gateway and Your Backend with Mutual TLS: cloud/develop-api-proxy/authentication-and-authorization/secure-communication-between-the-bijira-gateway-and-your-backend-with-mutual-tls.md
+            - Secure Communication Between the Choreo API Gateway and Your Backend with OAuth2: cloud/develop-api-proxy/authentication-and-authorization/secure-communication-between-bijira-gateway-and-backend-with-oauth2.md
+            - Secure Communication Between the Choreo API Gateway and Your Backend with Mutual TLS: cloud/develop-api-proxy/authentication-and-authorization/secure-communication-between-the-bijira-gateway-and-your-backend-with-mutual-tls.md
         - Policy:
             - Overview: cloud/develop-api-proxy/policy/overview.md
             - Policies: cloud/develop-api-proxy/policy/policies.md
@@ -263,7 +263,7 @@ nav:
         - Troubleshooting: cloud/event-gateway/troubleshooting.md
     - API Gateway:
         # - Overview: cloud/api-platform-gateway/overview.md
-        # - API Platform Cloud Gateway: cloud/api-platform-gateway/cloud-gateway.md
+        # - API Management Cloud Gateway: cloud/api-platform-gateway/cloud-gateway.md
         - Self-Hosted Gateway:
             - Architecture: cloud/api-platform-gateway/architecture.md
             - Quick Start Guide: cloud/api-platform-gateway/getting-started.md
@@ -291,8 +291,8 @@ nav:
           - Audit Logs: cloud/monitoring-and-insights/logs/audit-logs.md
         - Insights: cloud/monitoring-and-insights/insights.md
         - Compliance Dashboard: cloud/monitoring-and-insights/compliance.md
-        - Integrate API Platform with Moesif: cloud/monitoring-and-insights/integrate-bijira-with-moesif.md
-        - API Platform Status Page: cloud/monitoring-and-insights/status-page.md
+        - Integrate API Management with Moesif: cloud/monitoring-and-insights/integrate-bijira-with-moesif.md
+        - API Management Status Page: cloud/monitoring-and-insights/status-page.md
     - Administer:
         - Create API Subscription Plans: cloud/administer/settings/create-api-subscription-plans.md
         - Configure a Custom Domain for Your Organization: cloud/administer/settings/configure-a-custom-domain-for-your-organization.md
@@ -303,7 +303,7 @@ nav:
           - Configure Azure as an External Key Manager: cloud/administer/configure-an-external-idp/configure-azure-ad-as-an-external-idp.md
           - Configure Custom External Key Manager: cloud/administer/configure-an-external-idp/configure-custom-external-idp.md
         - Configure Enterprise Login: cloud/administer/configure-enterprise-login/configure-enterprise-login.md
-        - Configure VPNs on API Platform Cloud Data Plane: cloud/administer/configure-vpns/configure-vpns.md
+        - Configure VPNs on API Management Cloud Data Plane: cloud/administer/configure-vpns/configure-vpns.md
     - Workflows:
         - Configure Workflow Approvals: cloud/workflows/configure-workflow-approvals.md
         - Submit Workflow Approval Requests: cloud/workflows/submit-workflow-requests.md
@@ -311,7 +311,7 @@ nav:
     - Tutorials:
         - Expose a Service as a Managed API: cloud/tutorials/expose-a-service-as-a-managed-api.md
         - Secure an API with RBAC: cloud/tutorials/secure-an-api-with-role-based-access-control.md
-    - API Platform Samples:
+    - API Management Samples:
         - Samples Overview: cloud/samples/samples-overview.md
     - Developer Portal:
         - Quick Start Guide: guides/developer-portal/api-discovery-and-tryout.md
@@ -1757,7 +1757,7 @@ nav:
         - GitHub: guides/service-providers/github.md
         - Stripe: guides/service-providers/stripe.md
   - Tools:
-    - API Platform CLI:
+    - API Management CLI:
         - Quick Start Guide: tools/cli/quick-start-guide.md
         - Customizing Gateway Policies: tools/cli/customizing-gateway-policies.md
         - Reference: tools/cli/reference.md
@@ -2274,7 +2274,7 @@ plugins:
         api-monetization/overview.md: monetization/overview.md
         api-monetization/subscribe-to-paid-plan.md: monetization/subscribe-to-paid-plan.md
         api-monetization/view-billing-and-usage.md: monetization/view-billing-and-usage.md
-        # API Platform Gateway
+        # Choreo API Gateway
         api-platform-gateway/analytics.md: cloud/api-platform-gateway/analytics.md
         api-platform-gateway/apply-custom-policies-to-apis.md: cloud/api-platform-gateway/apply-custom-policies-to-apis.md
         api-platform-gateway/build-gateway-with-custom-policies.md: cloud/api-platform-gateway/build-gateway-with-custom-policies.md
@@ -2483,7 +2483,7 @@ extra_javascript:
 extra:
   sts_downloads_page: "https://wso2.com/products/downloads/?product=wso2am&package=platform-gateway"
   show_repo_in_nav: false
-  page_title_suffix: "API Platform Docs"
+  page_title_suffix: "API Management Docs"
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/wso2
@@ -2633,7 +2633,7 @@ extra:
     Introduction:
       icon: octicons/info-16
       level: 1
-    API Platform Samples:
+    API Management Samples:
       icon: octicons/file-code-16
       level: 1
     Tutorials:

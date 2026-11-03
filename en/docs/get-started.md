@@ -1,5 +1,5 @@
 ---
-title: "Get Started with WSO2 API Platform"
+title: "Get Started with Choreo API Management"
 description: "Find the quick start guide for your goal: manage APIs, run a standalone gateway, govern AI services, publish a portal, analyze traffic, or monetize APIs."
 canonical_url: https://wso2.com/api-platform/docs/get-started/
 md_url: https://wso2.com/api-platform/docs/get-started.md
@@ -7,7 +7,7 @@ tags:
   - getting-started
   - api-management
   - ai-gateway
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-11
 content_type: "quickstart"
 ---
@@ -21,14 +21,14 @@ Not sure where to begin? This page helps you find the right quick start guide ba
 ### I want to manage and govern APIs
 You want the full platform experience: a web console to create, deploy, test, and govern APIs visually.
 
-**If you want WSO2 to host it:**
+**If you want Choreo Labs to host it:**
 
 | Guide | What you will do |
 | :--- | :--- |
 | [Publish your first API proxy](cloud/introduction/quick-start-guide.md) | Create a REST API proxy, deploy it, and invoke it from the cloud console. Takes about 10 minutes. |
 | [Publish your first MCP server](cloud/introduction/quick-start-guide-mcp.md) | Turn an existing API into an MCP server and call its tools from the cloud console. |
 
-**If you want WSO2 to host the console and you run the gateway (hybrid):**
+**If you want Choreo Labs to host the console and you run the gateway (hybrid):**
 
 | Guide | What you will do |
 | :--- | :--- |

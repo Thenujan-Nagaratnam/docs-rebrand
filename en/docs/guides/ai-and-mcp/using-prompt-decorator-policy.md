@@ -8,7 +8,7 @@ tags:
   - ai-and-mcp
   - llm
   - ai-workspace
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-07-02
 content_type: "tutorial"
 ---
@@ -30,7 +30,7 @@ The scenario throughout this guide is a customer-facing booking assistant for th
 
 ## Prerequisites
 
-- A WSO2 API Platform account. [Sign up for free](https://console.bijira.dev).
+- A Choreo API Management account. [Sign up for free](https://console.bijira.dev).
 - An OpenAI API key
 - `curl` for testing
 
@@ -42,7 +42,7 @@ Your application
     |  { "messages": [ { "role": "user", "content": "Hi, I'd like to book a room." } ] }
     v
 +---------------------------------------------------+
-|  WSO2 AI Gateway                                  |
+|  Choreo AI Gateway                                |
 |  [ LLM Proxy ]                                    |
 |  auth · prompt decoration · audit logging         |
 |                                                   |
@@ -60,7 +60,7 @@ The LLM proxy is deployed on the AI Gateway, which sits between your application
 
 ## Step 1: Create an organization and project
 
-Go to the [WSO2 AI Workspace](https://ai-workspace.bijira.dev/) and sign in with your Google, GitHub, or Microsoft account.
+Go to the [Choreo AI Workspace](https://ai-workspace.bijira.dev/) and sign in with your Google, GitHub, or Microsoft account.
 
 If this is your first time signing in, you'll be prompted to create an organization. Enter a name, accept the privacy policy and terms of use, and click **Create**.
 

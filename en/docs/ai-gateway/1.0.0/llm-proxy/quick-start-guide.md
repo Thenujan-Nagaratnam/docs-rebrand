@@ -1,13 +1,13 @@
 ---
 title: "LLM Proxy Quick Start Guide"
-description: "Run API Platform AI Gateway with Docker Compose, configure an LLM provider, and route your first LLM request through a managed proxy."
+description: "Run Choreo AI Gateway with Docker Compose, configure an LLM provider, and route your first LLM request through a managed proxy."
 canonical_url: https://wso2.com/api-platform/docs/ai-gateway/1.0.0/llm-proxy/quick-start-guide/
 md_url: https://wso2.com/api-platform/docs/ai-gateway/1.0.0/llm-proxy/quick-start-guide.md
 tags:
   - ai-gateway
   - llm
   - quickstart
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-08-05
 content_type: "quickstart"
 ---
@@ -49,7 +49,7 @@ docker --version
 docker compose version
 ```
 
-<!-- Replace ${version} with the actual release version of the API Platform Gateway. -->
+<!-- Replace ${version} with the actual release version of the Choreo API Gateway. -->
 ```bash
 # Download distribution.
 wget https://github.com/wso2/api-platform/releases/download/ai-gateway/v1.0.0/wso2apip-ai-gateway-1.0.0.zip
@@ -88,7 +88,7 @@ curl http://localhost:9094/health
 
 ## Deploy an OpenAI LLM provider configuration
 
-The API Platform Gateway currently includes first-class support for the OpenAI LLM provider. As a platform administrator, replace `<openai-apikey>` with your openai API key and run the following command to deploy a sample OpenAI LLM provider.
+The Choreo API Gateway currently includes first-class support for the OpenAI LLM provider. As a platform administrator, replace `<openai-apikey>` with your openai API key and run the following command to deploy a sample OpenAI LLM provider.
 
 ```bash
 curl -X POST http://localhost:9090/llm-providers \
@@ -140,7 +140,7 @@ curl -X POST https://localhost:8443/openai/latest/chat/completions \
 
 ## Deploy an LLM proxy configuration to consume an LLM provider
 
-The API Platform Gateway provides first-class support for configuring and deploying LLM proxies. As an AI developer, run the following command to deploy a sample LLM proxy that consumes the OpenAI LLM provider previously deployed by the platform administrator.
+The Choreo API Gateway provides first-class support for configuring and deploying LLM proxies. As an AI developer, run the following command to deploy a sample LLM proxy that consumes the OpenAI LLM provider previously deployed by the platform administrator.
 
 ```bash
 curl -X POST http://localhost:9090/llm-proxies \

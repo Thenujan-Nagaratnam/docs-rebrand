@@ -1,13 +1,13 @@
 ---
 title: "Configuring External Storage and Backends"
-description: "Configure PostgreSQL as the Gateway Controller storage backend and Redis for distributed rate limiting in API Platform Gateway."
+description: "Configure PostgreSQL as the Gateway Controller storage backend and Redis for distributed rate limiting in Choreo API Gateway."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/1.0.0/setup/storage-and-backends/
 md_url: https://wso2.com/api-platform/docs/api-gateway/1.0.0/setup/storage-and-backends.md
 tags:
   - api-gateway
   - configuration
   - devops
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-11
 content_type: "how-to"
 ---

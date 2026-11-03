@@ -1,30 +1,30 @@
 ---
 title: "Secure Gateway-to-Backend Communication with OAuth2"
-description: "Configure the Outbound OAuth2 policy so the WSO2 API Platform Gateway obtains and forwards access tokens to your backend."
+description: "Configure the Outbound OAuth2 policy so the Choreo API Gateway obtains and forwards access tokens to your backend."
 canonical_url: https://wso2.com/api-platform/docs/cloud/develop-api-proxy/authentication-and-authorization/secure-communication-between-bijira-gateway-and-backend-with-oauth2/
 md_url: https://wso2.com/api-platform/docs/cloud/develop-api-proxy/authentication-and-authorization/secure-communication-between-bijira-gateway-and-backend-with-oauth2.md
 tags:
   - cloud
   - authentication
   - oauth2
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-18
 content_type: "how-to"
 ---
 
-# Secure Communication Between the API Platform Gateway and Your Backend with OAuth2
+# Secure Communication Between the Choreo API Gateway and Your Backend with OAuth2
 
 OAuth2 is an industry-standard authorization framework that enables secure, delegated access to protected resources without exposing user credentials. By issuing scoped access tokens, OAuth2 ensures that clients can authenticate to backend services in a controlled, auditable manner.
 
 ## Configure OAuth2 to establish secure connectivity
 
-When you need the API Platform Gateway to call your backend over OAuth2, use the Outbound OAuth2 mediation policy. This policy obtains an access token from your key manager and injects it into the outbound request..
+When you need the Choreo API Gateway to call your backend over OAuth2, use the Outbound OAuth2 mediation policy. This policy obtains an access token from your key manager and injects it into the outbound request..
 
 ### Prerequisites
 
 - **Protected Backend**: The target endpoint must enforce OAuth2 (e.g., bearer-token validation).
 - **Token Endpoint**: The URL of the Key manager's token endpoint that protects your backend.
-- **OAuth2 Application Credentials**: A client ID and secret for an OAuth2 application dedicated to the API Platform Gateway's outbound calls.
+- **OAuth2 Application Credentials**: A client ID and secret for an OAuth2 application dedicated to the Choreo API Gateway's outbound calls.
 
 !!! note
     Only the client-credentials grant type is currently supported.
@@ -33,7 +33,7 @@ When you need the API Platform Gateway to call your backend over OAuth2, use the
 
 To configure the OAuth2 policy, follow the steps given below:
 
-1. Sign in to the [API Platform Console](https://console.bijira.dev/).
+1. Sign in to the [API Management Console](https://console.bijira.dev/).
 2. In the **Proxies** pane, click on the API proxy for which you want to configure OAuth2. For instructions on how to create an API proxy component, see [Develop an API Proxy: Step 1](../../create-api-proxy/my-apis/http/import-api-contract.md).
 3. In the left navigation menu, click **Develop** and then click **Policies**.
 4. Choose the resource you want to secure, then click **Attach Mediation Policy**.

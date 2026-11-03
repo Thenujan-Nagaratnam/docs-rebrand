@@ -8,7 +8,7 @@ tags:
   - ai-workspace
   - quickstart
   - docker
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-08-31
 content_type: "quickstart"
 ---
@@ -28,7 +28,7 @@ This guide walks you through:
 
 By the end, you'll have a local AI Workspace deployment managing an AI Gateway connected to an LLM provider. You'll send a real chat completion request through the resulting endpoint.
 
-It's written for platform engineers, developers, and anyone evaluating a self-hosted AI governance layer. No prior WSO2 API Platform experience is required. For optional background on the concepts this guide uses, see:
+It's written for platform engineers, developers, and anyone evaluating a self-hosted AI governance layer. No prior Choreo API Management experience is required. For optional background on the concepts this guide uses, see:
 
 - [AI Workspace and how it relates to the AI Gateway](overview.md)
 - [LLM providers](llm-providers/overview.md)

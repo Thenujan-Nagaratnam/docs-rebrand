@@ -10,7 +10,7 @@ tags:
   - ai-workspace
   - policies
   - security
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-09-14
 content_type: "how-to"
 ---
@@ -19,7 +19,7 @@ content_type: "how-to"
 
 ## Overview
 
-MCP tool poisoning is a prompt-injection technique. A malicious or compromised MCP server embeds malicious instructions in tool metadata, such as a tool's `description` field. An MCP client may pass that metadata to an LLM. A person reviewing a tool list in a UI can easily miss wording that a model still reads. This guide explains what tool poisoning is and why it's a real risk for any agent connected to an MCP server you don't fully control. It also explains how attaching the **MCP Access Control** policy to an **MCP Proxy** in WSO2 API Platform reduces your exposure to it.
+MCP tool poisoning is a prompt-injection technique. A malicious or compromised MCP server embeds malicious instructions in tool metadata, such as a tool's `description` field. An MCP client may pass that metadata to an LLM. A person reviewing a tool list in a UI can easily miss wording that a model still reads. This guide explains what tool poisoning is and why it's a real risk for any agent connected to an MCP server you don't fully control. It also explains how attaching the **MCP Access Control** policy to an **MCP Proxy** in Choreo API Management reduces your exposure to it.
 
 The MCP Access Control policy is one layer of defense, not a complete solution. It's described precisely in that context throughout this guide.
 
@@ -78,7 +78,7 @@ The rest of this guide walks through attaching the policy to a real MCP Proxy in
 
 ### Prerequisites
 
-- A WSO2 API Platform account. [Sign up for free](https://console.bijira.dev).
+- A Choreo API Management account. [Sign up for free](https://console.bijira.dev).
 - AI Workspace access with an **Admin** or **Developer** role.
 - Docker and Docker Compose, to run the self-hosted AI gateway.
 - `curl`, for testing.
@@ -99,7 +99,7 @@ MCP Client
     |  With an MCP Proxy in front of it
     v
 +---------------------------------------------------+
-|  WSO2 AI Gateway                                   |
+|  Choreo AI Gateway                                 |
 |  [ MCP Proxy ]                                     |
 |  MCP Access Control (tools.mode=deny,               |
 |             tools.exceptions=[<your reviewed tools>]) |
@@ -117,7 +117,7 @@ The upstream server continues to return its own full capability list to the prox
 
 ### Step 1: Create an organization and project
 
-Go to the [WSO2 API Platform console](https://console.bijira.dev) and sign in. If this is your first time, you're prompted to create an organization first. Full walkthrough: [Quick start guide](../../cloud/introduction/quick-start-guide.md).
+Go to the [Choreo API Management console](https://console.bijira.dev) and sign in. If this is your first time, you're prompted to create an organization first. Full walkthrough: [Quick start guide](../../cloud/introduction/quick-start-guide.md).
 
 Then create a project. Once it exists, click **AI Workspace** in the top navigation bar to enter AI Workspace. It opens in a new tab. Confirm that your project is selected via **Select Project**.
 
@@ -147,7 +147,7 @@ The AI gateway is the runtime that hosts your proxy and enforces the MCP Access 
 ### Step 3: Create the MCP Proxy
 
 1. Click **MCP Proxies** > **+ Create MCP Proxy**.
-2. Click **Try with Sample URL** to point the proxy at a public reference MCP server hosted by WSO2, so you don't need to stand up your own server to follow along. It exercises the full MCP protocol (tools, resources, and prompts) with a small pizza-ordering scenario. AI Workspace fetches its capabilities immediately.
+2. Click **Try with Sample URL** to point the proxy at a public reference MCP server hosted by Choreo Labs, so you don't need to stand up your own server to follow along. It exercises the full MCP protocol (tools, resources, and prompts) with a small pizza-ordering scenario. AI Workspace fetches its capabilities immediately.
 
     ![Create MCP Proxy from Endpoint page with the sample URL filled in and the discovered server showing 4 tools, 10 resources, and 3 prompts](../../assets/img/guides/ai-and-mcp/mcp-tool-poisoning/mcp-proxy-sample-url-fetch-success.png){.cInlineImage-full}
 

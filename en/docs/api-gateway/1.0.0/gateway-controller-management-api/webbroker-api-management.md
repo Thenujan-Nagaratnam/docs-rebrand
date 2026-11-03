@@ -1,12 +1,12 @@
 ---
 title: "Management API: WebBroker API Management"
-description: "REST API reference for creating, listing, retrieving, and deleting WebBroker API configurations in API Platform Gateway."
+description: "REST API reference for creating, listing, retrieving, and deleting WebBroker API configurations in Choreo API Gateway."
 canonical_url: https://wso2.com/api-platform/docs/api-gateway/1.0.0/gateway-controller-management-api/webbroker-api-management/
 md_url: https://wso2.com/api-platform/docs/api-gateway/1.0.0/gateway-controller-management-api/webbroker-api-management.md
 tags:
   - api-gateway
   - management-api
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-17
 content_type: "reference"
 ---

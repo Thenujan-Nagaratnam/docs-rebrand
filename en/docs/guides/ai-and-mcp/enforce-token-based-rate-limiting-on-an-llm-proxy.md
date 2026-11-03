@@ -13,7 +13,7 @@ This guide shows you how to put a token quota on an LLM proxy so no single appli
 
 ## Prerequisites
 
-- A WSO2 API Platform account. [Sign up for free](https://console.bijira.dev).
+- A Choreo API Management account. [Sign up for free](https://console.bijira.dev).
 - An OpenAI API key
 - `curl` for testing
 
@@ -24,7 +24,7 @@ Your application
     |  HTTPS + API key
     v
 +---------------------------------------+
-|  WSO2 AI Gateway                      |
+|  Choreo AI Gateway                    |
 |  [ LLM Proxy ]                        |
 |  auth · rate limiting · audit logging |
 +---------------------------------------+
@@ -37,7 +37,7 @@ The LLM proxy is deployed on the AI Gateway, which sits between your application
 
 ## Step 1: Create an organization and project
 
-Go to the [WSO2 AI Workspace](https://ai-workspace.bijira.dev/) and sign in with your Google, GitHub, or Microsoft account.
+Go to the [Choreo AI Workspace](https://ai-workspace.bijira.dev/) and sign in with your Google, GitHub, or Microsoft account.
 
 If this is your first time signing in, you'll be prompted to create an organization. Enter a name, accept the privacy policy and terms of use, and click **Create**.
 

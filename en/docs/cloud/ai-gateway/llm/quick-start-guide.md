@@ -8,7 +8,7 @@ tags:
   - ai-gateway
   - llm
   - quickstart
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-09-03
 content_type: "quickstart"
 ---
@@ -175,5 +175,5 @@ A successful response returns the model's completion.
 
 - [Manage LLM Provider](../../ai-workspace/llm-providers/manage-provider.md): configure access control, rate limiting, and guardrails on the provider you just deployed
 - [Configure App LLM Proxy](../../ai-workspace/llm-proxies/configure-proxy.md): create an application-specific endpoint on top of this provider, with its own guardrails and authentication
-- [LLM Provider Templates](llm-templates.md): the metadata WSO2 API Platform extracts for each supported provider
+- [LLM Provider Templates](llm-templates.md): the metadata Choreo API Management extracts for each supported provider
 - [AI Workspace Overview](../../ai-workspace/overview.md): everything else the control plane manages
