@@ -144,7 +144,7 @@ gateway:
 !!! note "Choreo Subscription Users"
     If you have a Choreo subscription, use image tags that include the **U2 update version (4th digit)**, for example `1.1.0.1`, instead of the base release `1.1.0`.
 
-    The 4th digit represents **patch-level (U2) updates**, which include the latest fixes and security updates delivered through the Choreo private registry. See [Choreo Subscription Users](#wso2-subscription-users) below for registry configuration.
+    The 4th digit represents **patch-level (U2) updates**, which include the latest fixes and security updates delivered through the Choreo private registry. See [Choreo Subscription Users](#choreo-subscription-users) below for registry configuration.
 
 ### Choreo Subscription Users
 

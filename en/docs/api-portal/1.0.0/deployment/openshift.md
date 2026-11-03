@@ -179,7 +179,7 @@ For optional inputs, such as database passwords and the OpenID Connect (OIDC) cl
     **Images**: use the update-level images.
 
     !!! note "Use Platform API 0.16.0.4 and API Portal 1.0.0.7 or later"
-        These update levels are verified on OpenShift. With a Choreo subscription, create the registry pull Secret in the project, as described in [Choreo Subscription Users](../../../api-gateway/1.2.0/deployment/high-availability-production-deployment.md#wso2-subscription-users), and set it in `global.wso2.subscription.imagePullSecret`. The chart then pulls from `registry.wso2.com/wso2-api-platform/`, but it keeps the default tags, so set the update-level tags too:
+        These update levels are verified on OpenShift. With a Choreo subscription, create the registry pull Secret in the project, as described in [Choreo Subscription Users](../../../api-gateway/1.2.0/deployment/high-availability-production-deployment.md#choreo-subscription-users), and set it in `global.wso2.subscription.imagePullSecret`. The chart then pulls from `registry.wso2.com/wso2-api-platform/`, but it keeps the default tags, so set the update-level tags too:
 
         ```yaml
         global:

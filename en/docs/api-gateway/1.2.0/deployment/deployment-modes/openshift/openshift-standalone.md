@@ -181,7 +181,7 @@ The gateway controller encrypts sensitive data at rest with an AES-256 key. The 
     **Gateway images:** set the update-level images from [Step 4](#step-4).
 
     !!! note "Use update level 1.2.0.19 or later"
-        With a Choreo subscription, create the registry pull Secret as described in [Choreo Subscription Users](../../high-availability-production-deployment.md#wso2-subscription-users), and set it in `wso2.subscription.imagePullSecret`. The chart then pulls from `registry.wso2.com/wso2-api-platform/`, but it keeps the default `1.2.0` tags, so set the update-level tags too:
+        With a Choreo subscription, create the registry pull Secret as described in [Choreo Subscription Users](../../high-availability-production-deployment.md#choreo-subscription-users), and set it in `wso2.subscription.imagePullSecret`. The chart then pulls from `registry.wso2.com/wso2-api-platform/`, but it keeps the default `1.2.0` tags, so set the update-level tags too:
 
         ```yaml
         wso2:
