@@ -14,7 +14,7 @@ content_type: "troubleshooting"
 
 # Troubleshooting
 
-This guide covers common issues you may encounter when deploying and operating the API Platform Event Gateway, along with their solutions.
+This guide covers common issues you may encounter when deploying and operating the Choreo Event Gateway, along with their solutions.
 
 ## Connection Issues
 

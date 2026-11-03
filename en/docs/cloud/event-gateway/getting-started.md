@@ -14,14 +14,14 @@ content_type: "quickstart"
 
 # Event Gateway quick start guide
 
-This guide walks you through setting up an API Platform Event Gateway in your environment. Follow these quick steps to get your gateway running and connected to API Platform's control plane.
+This guide walks you through setting up a Choreo Event Gateway in your environment. Follow these quick steps to get your gateway running and connected to API Platform's control plane.
 
 !!! note
     This feature is currently available in the **US region** only.
 
 ## Overview
 
-The Event Gateway enables you to run the API Platform Event Gateway in your own infrastructure while maintaining centralized management through API Platform's control plane. This guide covers the fastest way to get started.
+The Event Gateway enables you to run the Choreo Event Gateway in your own infrastructure while maintaining centralized management through API Platform's control plane. This guide covers the fastest way to get started.
 
 
 ## Prerequisites

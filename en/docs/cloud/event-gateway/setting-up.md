@@ -1,6 +1,6 @@
 ---
 title: "Set up the Event Gateway for production"
-description: "Deploy the API Platform Event Gateway in production using a virtual machine, Docker, or Kubernetes."
+description: "Deploy the Choreo Event Gateway in production using a virtual machine, Docker, or Kubernetes."
 canonical_url: https://wso2.com/api-platform/docs/cloud/event-gateway/setting-up/
 md_url: https://wso2.com/api-platform/docs/cloud/event-gateway/setting-up.md
 tags:
@@ -14,7 +14,7 @@ content_type: "how-to"
 
 # Setting Up
 
-This guide provides detailed instructions for deploying the API Platform Event Gateway in production environments. Choose the infrastructure option that matches your environment.
+This guide provides detailed instructions for deploying the Choreo Event Gateway in production environments. Choose the infrastructure option that matches your environment.
 
 !!! tip "Quick Start"
     If you're just getting started, see the [Getting Started](getting-started.md) guide for a quick setup.
