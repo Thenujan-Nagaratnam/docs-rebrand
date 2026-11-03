@@ -16,7 +16,7 @@ This guide covers common issues you may encounter when deploying and operating t
 1. **Verify network connectivity:**
 
    ```bash
-   # Test connectivity to API Platform endpoints
+   # Test connectivity to API Management endpoints
    curl -v https://gateway.bijira.dev/health
    curl -v https://config.bijira.dev/health
    ```

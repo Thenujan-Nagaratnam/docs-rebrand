@@ -21,7 +21,7 @@ The API Management Cloud Gateway is the default gateway available in your organi
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
-│                     API Platform Control Plane                        │
+│                     API Management Control Plane                        │
 │  ┌─────────────┐  ┌─────────────┐  ┌─────────────────────────┐  │
 │  │ API Manager │  │ Policy Hub  │  │ Monitoring & Analytics  │  │
 │  └─────────────┘  └─────────────┘  └─────────────────────────┘  │
@@ -29,7 +29,7 @@ The API Management Cloud Gateway is the default gateway available in your organi
                             │
                             ▼
 ┌─────────────────────────────────────────────────────────────────┐
-│                  API Platform Cloud Gateway (WSO2-Managed)            │
+│                  API Management Cloud Gateway (WSO2-Managed)            │
 │  ┌─────────────────────────────────────────────────────────┐    │
 │  │              Managed Gateway Cluster                     │    │
 │  │  ┌─────────┐  ┌─────────┐  ┌─────────┐  ┌─────────┐     │    │

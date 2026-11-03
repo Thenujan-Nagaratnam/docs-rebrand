@@ -62,7 +62,7 @@ Both gateway types connect to API Management's unified control plane:
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
-│                     API Platform Control Plane                  │
+│                     API Management Control Plane                │
 │  ┌─────────────┐  ┌─────────────┐  ┌─────────────────────────┐  │
 │  │ API Manager │  │ Policy Hub  │  │ Monitoring & Analytics  │  │
 │  └─────────────┘  └─────────────┘  └─────────────────────────┘  │
@@ -70,7 +70,7 @@ Both gateway types connect to API Management's unified control plane:
             │                                   │
             ▼                                   ▼
 ┌───────────────────────────────┐    ┌───────────────────────────┐
-│  API Platform Cloud Gateway   │    │    Your Environment       │
+│  API Management Cloud Gateway │    │    Your Environment       │
 │  (WSO2-Managed)               │    │  ┌─────────────────────┐  │
 │  ┌─────────────────┐          │    │  │  Self-Hosted Gateway│  │
 │  │  Gateway Cluster│          │    │  │  ┌─────┐ ┌─────┐    │  │

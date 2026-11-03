@@ -146,7 +146,7 @@ API Management connects to AWS API Gateway using an **IAM user's** (AWS Identity
 2. Click the **Security credentials** tab.
 3. Under **Access keys**, click **Create access key**.
 4. On the **Access key best practices & alternatives** page, select **Third-party service** as the use case and click **Next**.
-5. Add an optional description tag (for example, `API Platform discovery key`) and click **Create access key**.
+5. Add an optional description tag (for example, `API Management discovery key`) and click **Create access key**.
 6. Copy both the **Access key** and **Secret access key** and store them securely.
 
 **Expected result:** You have an access key ID and a secret access key ready to enter in API Management.
