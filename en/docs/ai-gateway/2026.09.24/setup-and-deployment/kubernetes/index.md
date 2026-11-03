@@ -15,7 +15,7 @@ content_type: "overview"
 # API Platform Kubernetes Gateway (V2.0.0)
 
 API Platform Gateway is the latest evolution of the WSO2 Kubernetes gateway(APK) experience.  
-If you are coming from WSO2 Kubernetes Gateway `1.3.0`, treat this as the successor track with a broader API Platform integration model and improved Kubernetes-native workflows.
+If you are coming from APK `1.3.0`, treat this as the successor track with a broader API Platform integration model and improved Kubernetes-native workflows.
 
 - Previous generation (reference): [WSO2 APK 1.3.0 docs](https://apk.docs.wso2.com/en/latest/)
 - Current generation: API Platform Kubernetes Gateway V2.0.0 (this documentation set)
