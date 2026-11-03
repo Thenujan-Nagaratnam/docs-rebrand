@@ -1,6 +1,6 @@
 ---
 title: "Connect to a Control Plane"
-description: "Connect an AI Gateway 1.1.0 deployment to a WSO2 APIM or API Platform Cloud control plane, and what to know about AI Workspace version requirements."
+description: "Connect an AI Gateway 1.1.0 deployment to a Choreo APIM or API Platform Cloud control plane, and what to know about AI Workspace version requirements."
 canonical_url: https://wso2.com/api-platform/docs/ai-gateway/1.1.0/deployment/production-deployment/control-plane-connection/
 md_url: https://wso2.com/api-platform/docs/ai-gateway/1.1.0/deployment/production-deployment/control-plane-connection.md
 tags:
@@ -88,7 +88,7 @@ gateway:
         deployment_push_enabled: true
 ```
 
-Confirm your control plane supports this direction before enabling it. It's supported against an on-premises WSO2 APIM instance, not against the cloud control plane.
+Confirm your control plane supports this direction before enabling it. It's supported against an on-premises Choreo APIM instance, not against the cloud control plane.
 
 ## Step 4: Verify the connection
 
