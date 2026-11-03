@@ -20,10 +20,10 @@ This document describes the setup processes and the available features to help y
 
 Moesif is available in: 
 
-* SaaS/cloud-managed endpoints in WSO2 API Platform Cloud  
+* SaaS/cloud-managed endpoints in Choreo API Management Cloud  
 * Self-managed, hybrid deployments using the self-hosted API Platform Gateway and API Manager
 
-### SaaS control plane in WSO2 API Platform Cloud
+### SaaS control plane in Choreo API Management Cloud
 
 For managed SaaS environments, setup is executed entirely through the cloud Console.
 

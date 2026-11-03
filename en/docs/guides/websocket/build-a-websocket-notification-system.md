@@ -1,6 +1,6 @@
 ---
 title: "Build a WebSocket-based real-time notification system"
-description: "Create, deploy, and test a WebSocket API proxy on WSO2 API Platform Cloud that streams real-time stock price notifications to every connected client."
+description: "Create, deploy, and test a WebSocket API proxy on Choreo API Management Cloud that streams real-time stock price notifications to every connected client."
 canonical_url: https://wso2.com/api-platform/docs/guides/websocket/build-a-websocket-notification-system/
 md_url: https://wso2.com/api-platform/docs/guides/websocket/build-a-websocket-notification-system.md
 tags:
@@ -18,7 +18,7 @@ content_type: "tutorial"
 
 ## Overview
 
-A WebSocket API keeps a single connection open between the client and the server, so the server pushes each notification the moment it happens, instead of the client asking for it. This guide shows you how to front a WebSocket backend with a WebSocket API proxy on WSO2 API Platform Cloud, deploy it, and confirm that every connected client receives the same notification at the same time.
+A WebSocket API keeps a single connection open between the client and the server, so the server pushes each notification the moment it happens, instead of the client asking for it. This guide shows you how to front a WebSocket backend with a WebSocket API proxy on Choreo API Management Cloud, deploy it, and confirm that every connected client receives the same notification at the same time.
 
 The backend in this guide is a sample WebSocket server that streams simulated stock price notifications every few seconds. The pattern applies to any backend that pushes notifications on its own schedule, such as order status updates or system alerts. By the end, you'll have a deployed WebSocket API proxy that you tested with two concurrent connections to confirm broadcast delivery.
 
@@ -35,7 +35,7 @@ A *broadcast* is a message that a backend sends once and that reaches every clie
 
 ## Prerequisites
 
-- A WSO2 API Platform Cloud account. Sign up for free at [console.bijira.dev](https://console.bijira.dev).
+- A Choreo API Management Cloud account. Sign up for free at [console.bijira.dev](https://console.bijira.dev).
 - A place to deploy and host the sample WebSocket server so it's reachable from the public internet. WSO2 API Platform needs a `wss://` URL it can connect to as a backend, so a server running only on `localhost` doesn't work. The public URL of the deployed sample WebSocket server should be used.
 - Node.js 18 or later, if you want to run the backend code in this guide as-is.
 

@@ -1,6 +1,6 @@
 ---
 title: "API Platform Status Page"
-description: "Check the real-time operational health, active incidents, and scheduled maintenance for WSO2 API Platform Cloud."
+description: "Check the real-time operational health, active incidents, and scheduled maintenance for Choreo API Management Cloud."
 canonical_url: https://wso2.com/api-platform/docs/cloud/monitoring-and-insights/status-page/
 md_url: https://wso2.com/api-platform/docs/cloud/monitoring-and-insights/status-page.md
 tags:
@@ -14,7 +14,7 @@ content_type: "concept"
 
 # API Platform Status Page
 
-The **API Platform Status Page** is the official, public source of truth for the real-time operational health of WSO2 API Platform Cloud. It provides live availability information for the platform's services across all regions, so you can quickly confirm whether an issue you are seeing is caused by an ongoing platform incident.
+The **API Platform Status Page** is the official, public source of truth for the real-time operational health of Choreo API Management Cloud. It provides live availability information for the platform's services across all regions, so you can quickly confirm whether an issue you are seeing is caused by an ongoing platform incident.
 
 You can access the status page at **[https://status.bijira.dev](https://status.bijira.dev/)**.
 
