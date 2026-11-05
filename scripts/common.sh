@@ -27,10 +27,10 @@ export APPS="support-assistant employee-assistant"
 # shellcheck disable=SC2016 # Single quotes are intentional: envsubst expands these names.
 export SUBST_VARS='${AWS_REGION} ${GATEWAY_ROLE_ARN} ${BASELINE_GUARDRAIL_ID} ${BASELINE_GUARDRAIL_VERSION} ${SUPPORT_GUARDRAIL_ID} ${SUPPORT_GUARDRAIL_VERSION}'
 
-# The folder where you downloaded the gateway from AI Workspace. Pass it as the first argument.
+# The gateway folder that start-gateway.sh set up (choreo-ai-gateway). Pass it as the first argument.
 gateway_dir() {
-  local dir="${1:?Pass the folder where you downloaded the gateway from AI Workspace.}"
-  [ -f "${dir}/api-platform.env" ] || { echo "No api-platform.env in ${dir}. Run the AI Workspace Get Started commands first." >&2; return 1; }
+  local dir="${1:?Pass the gateway folder, for example choreo-ai-gateway.}"
+  [ -f "${dir}/api-platform.env" ] || { echo "No api-platform.env in ${dir}. Run ./scripts/start-gateway.sh first." >&2; return 1; }
   (cd "${dir}" && pwd)
 }
 

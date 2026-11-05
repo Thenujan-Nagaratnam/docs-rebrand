@@ -1,9 +1,9 @@
 # docker-compose.override.yaml
-# Docker Compose merges this file automatically, so AI Workspace's start command
-# (docker compose --env-file api-platform.env up) picks it up. It passes your
-# temporary AWS credentials from the shell to the gateway runtime. The values are
-# never written to a file. The gateway uses them only to call sts:AssumeRole on
-# the least-privilege role that Terraform created.
+# run-gateway.sh copies these settings into the gateway folder's
+# docker-compose.override.yaml, which Docker Compose merges automatically.
+# It passes your temporary AWS credentials from the shell to the gateway
+# runtime. The values are never written to a file. The gateway uses them only
+# to call sts:AssumeRole on the least-privilege role that Terraform created.
 services:
   gateway-runtime:
     environment:

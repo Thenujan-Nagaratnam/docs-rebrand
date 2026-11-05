@@ -1,8 +1,7 @@
 #!/usr/bin/env bash
-# Starts the gateway that you downloaded from AI Workspace, with your temporary AWS credentials.
-# Run it again to restart the gateway with fresh credentials when your AWS session expires.
+# Starts the gateway that start-gateway.sh set up, with your temporary AWS credentials. start-gateway.sh
+# runs it for you; run it again to restart the gateway with fresh credentials when your AWS session expires.
 # Usage: ./scripts/run-gateway.sh <gateway-folder>
-# Works for a gateway downloaded from AI Workspace and for the standalone gateway from start-gateway.sh.
 set -euo pipefail
 # shellcheck source=scripts/common.sh
 source "$(dirname "${BASH_SOURCE[0]}")/common.sh"
@@ -34,9 +33,8 @@ source "${GATEWAY_DIR}/.sample-images"
   sed -n '/^    environment:/,$p' "${ROOT_DIR}/compose/docker-compose.override.yaml"
 } > "${GATEWAY_DIR}/docker-compose.override.yaml"
 
-# 4. Export temporary credentials for this process only, and start the gateway with
-#    AI Workspace's own command. Compose recreates only the containers whose settings changed,
-#    such as the runtime when your credentials are new.
+# 4. Export temporary credentials for this process only, and start the gateway. Compose recreates
+#    only the containers whose settings changed, such as the runtime when your credentials are new.
 eval "$(aws configure export-credentials --format env)"
 cd "${GATEWAY_DIR}"
 gateway_compose up -d

@@ -1,7 +1,6 @@
 #!/usr/bin/env bash
-# Code-only path, without AI Workspace: deploys the provider and both App LLM proxies through the
-# standalone gateway's management API, and stores one proxy key per application in Secrets Manager.
-# Run it in a second terminal after ./scripts/start-gateway.sh.
+# Deploys the provider and both App LLM proxies through the gateway's management API, and stores one
+# proxy key per application in Secrets Manager. Run it after ./scripts/start-gateway.sh.
 # Usage: ./scripts/deploy-artifacts.sh
 set -euo pipefail
 # shellcheck source=scripts/common.sh
@@ -71,6 +70,4 @@ SECRET
   fi
 done
 
-# Standalone proxies live at the root path, not under an AI Workspace project name.
-printf '' > "${GATEWAY_DIR}/.sample-base-path"
 echo "Done. Test with: ./scripts/test-guardrails.sh ${GATEWAY_DIR}"

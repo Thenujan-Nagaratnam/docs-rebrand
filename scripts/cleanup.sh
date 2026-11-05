@@ -1,7 +1,6 @@
 #!/usr/bin/env bash
 # Stops the gateway, removes its data, and deletes the application key secrets.
-# If you used AI Workspace, delete the proxies, the provider, and the gateway there first. Then run this script,
-# and then run terraform destroy.
+# Run terraform destroy afterwards.
 # Usage: ./scripts/cleanup.sh <gateway-folder>
 set -euo pipefail
 # shellcheck source=scripts/common.sh

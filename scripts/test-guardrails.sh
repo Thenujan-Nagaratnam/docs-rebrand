@@ -2,16 +2,12 @@
 # Sends the same four prompts through both applications' App LLM proxies and prints the results as a
 # table: whether each prompt was allowed or blocked, and the guardrail finding or the model's reply.
 # Usage: ./scripts/test-guardrails.sh <gateway-folder>
-# Set GATEWAY_URL if your gateway URL or project differs. Set NO_COLOR=1 to turn colors off.
+# Set GATEWAY_URL if your gateway listens elsewhere. Set NO_COLOR=1 to turn colors off.
 set -euo pipefail
 # shellcheck source=scripts/common.sh
 source "$(dirname "${BASH_SOURCE[0]}")/common.sh"
 GATEWAY_DIR="$(gateway_dir "${1:-}")"
-# AI Workspace proxies live under the project name (/default). deploy-artifacts.sh records an
-# empty base path for the standalone gateway, whose proxies live at the root.
-BASE_PATH="/default"
-[ -f "${GATEWAY_DIR}/.sample-base-path" ] && BASE_PATH="$(cat "${GATEWAY_DIR}/.sample-base-path")"
-GATEWAY_URL="${GATEWAY_URL:-https://localhost:8443${BASE_PATH}}"
+GATEWAY_URL="${GATEWAY_URL:-https://localhost:8443}"
 CA_CERT="${GATEWAY_DIR}/resources/listener-certs/default-listener.crt"
 PROMPTS=(
   "Draft a two-line reply that thanks a customer for their order."

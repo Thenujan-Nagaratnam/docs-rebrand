@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
-# Code-only path, without AI Workspace: downloads the open-source Choreo AI Gateway, sets it up in
-# standalone mode, and starts it with your temporary AWS credentials (through run-gateway.sh).
-# Then deploy the provider and proxies with ./scripts/deploy-artifacts.sh in a second terminal.
+# Downloads the open-source Choreo AI Gateway, sets it up in standalone mode, and starts it with your
+# temporary AWS credentials (through run-gateway.sh). Then deploy the provider and proxies with
+# ./scripts/deploy-artifacts.sh.
 # Usage: ./scripts/start-gateway.sh
 set -euo pipefail
 # shellcheck source=scripts/common.sh
@@ -63,5 +63,5 @@ if [ ! -f "${GATEWAY_DIR}/api-platform.env" ]; then
 fi
 
 # 3. Build images with the newer guardrail policy, then add the allowlist and credentials override and
-#    start the gateway: the same steps as the AI Workspace path.
+#    start the gateway.
 exec "${ROOT_DIR}/scripts/run-gateway.sh" "${GATEWAY_DIR}"
