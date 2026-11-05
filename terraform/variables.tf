@@ -17,5 +17,5 @@ variable "model_regions" {
 variable "name_prefix" {
   description = "Prefix for the IAM role name."
   type        = string
-  default     = "wso2-ai-gateway"
+  default     = "choreo-ai-gateway"
 }

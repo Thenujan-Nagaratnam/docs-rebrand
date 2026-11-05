@@ -1,9 +1,9 @@
-# Baseline and per-app Amazon Bedrock Guardrails with WSO2 AI Gateway
+# Baseline and per-app Amazon Bedrock Guardrails with Choreo AI Gateway
 
-Sample code for the AWS Machine Learning Blog post *Apply baseline and per-app Amazon Bedrock Guardrails with WSO2 AI Gateway*.
+Sample code for the AWS Machine Learning Blog post *Safeguard LLM traffic with Amazon Bedrock Guardrails and Choreo AI Gateway*.
 
 - **AWS side, as code:** Terraform creates two Amazon Bedrock guardrails (an organization baseline and a support-assistant guardrail), their versions, and a least-privilege IAM role for the gateway.
-- **WSO2 side, in AI Workspace:** you configure the LLM provider, the App LLM proxies, and their guardrail policies in AI Workspace, which deploys them to a gateway that runs on your machine.
+- **Choreo side, in AI Workspace:** you configure the LLM provider, the App LLM proxies, and their guardrail policies in AI Workspace, which deploys them to a gateway that runs on your machine.
 - **No stored AWS keys:** your AWS CLI session's temporary credentials only call `sts:AssumeRole` on the gateway role. Every Amazon Bedrock call runs under that role.
 
 ![High-level architecture](images/figure-1-architecture.png)
@@ -57,14 +57,14 @@ To configure everything as code instead of in AI Workspace, use the standalone g
 ```bash
 ./scripts/start-gateway.sh        # downloads the gateway (SHA-256 verified), sets it up, and starts it
 ./scripts/deploy-artifacts.sh     # provider, both proxies, and one key per app in Secrets Manager
-./scripts/test-guardrails.sh wso2apip-ai-gateway
+./scripts/test-guardrails.sh choreo-ai-gateway
 ```
 
 `deploy-artifacts.sh` deploys `gateway/bedrock-provider.yaml` and the two proxy files, fills in the Terraform outputs, and stores each application's key in Secrets Manager without printing it. On its first run, `start-gateway.sh` asks you to choose an admin password for the management API (or reads `ADMIN_PASSWORD`) and keeps it in Secrets Manager. Standalone proxies live at `https://localhost:8443/<proxy>`, without the `/default` project prefix, and the test script picks that up automatically.
 
 ## Gateway version and the guardrail policy
 
-The sample uses WSO2 AI Gateway 1.2.0, which ships `aws-bedrock-guardrail` v1.1.0. On first start, `run-gateway.sh` runs `build-gateway-image.sh`, which pins the policy to v1.3.0 in the gateway's `build.yaml` and builds new controller and runtime images with the [`ap` CLI](https://github.com/wso2/api-platform/releases/tag/ap%2Fv0.9.1). The script downloads `ap` v0.9.1 into `.tools/` in this folder, verifies its SHA-256 checksum, and doesn't add it to your `PATH`; `cleanup.sh` removes it. `ap` keeps its own settings in `~/.wso2ap/`. v1.3.0 adds `applicableStatusCodes`, so a response check skips error responses, such as a 422 from another guardrail. The generated `docker-compose.override.yaml` points the gateway at the built images.
+The sample uses Choreo AI Gateway 1.2.0, which ships `aws-bedrock-guardrail` v1.1.0. On first start, `run-gateway.sh` runs `build-gateway-image.sh`, which pins the policy to v1.3.0 in the gateway's `build.yaml` and builds new controller and runtime images with the [`ap` CLI](https://github.com/wso2/api-platform/releases/tag/ap%2Fv0.9.1). The script downloads `ap` v0.9.1 into `.tools/` in this folder, verifies its SHA-256 checksum, and doesn't add it to your `PATH`; `cleanup.sh` removes it. `ap` keeps its own settings in `~/.wso2ap/`. v1.3.0 adds `applicableStatusCodes`, so a response check skips error responses, such as a 422 from another guardrail. The generated `docker-compose.override.yaml` points the gateway at the built images.
 
 ## Clean up
 

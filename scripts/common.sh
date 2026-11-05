@@ -19,8 +19,8 @@ export AWS_REGION BEDROCK_MODEL_ID GATEWAY_ROLE_ARN \
   BASELINE_GUARDRAIL_ID BASELINE_GUARDRAIL_VERSION SUPPORT_GUARDRAIL_ID SUPPORT_GUARDRAIL_VERSION
 export AWS_DEFAULT_REGION="${AWS_REGION}"
 
-export SECRET_PREFIX="wso2-ai-gateway/apps"
-export ADMIN_SECRET="wso2-ai-gateway/admin-password"
+export SECRET_PREFIX="choreo-ai-gateway/apps"
+export ADMIN_SECRET="choreo-ai-gateway/admin-password"
 export APPS="support-assistant employee-assistant"
 
 # Only these variables are substituted, so other ${...} text stays intact.
