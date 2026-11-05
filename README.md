@@ -1,4 +1,4 @@
-# Baseline and per-app Amazon Bedrock Guardrails with Choreo AI Gateway
+# Safeguard LLM traffic with Amazon Bedrock Guardrails and Choreo AI Gateway
 
 Sample code for the AWS Machine Learning Blog post *Safeguard LLM traffic with Amazon Bedrock Guardrails and Choreo AI Gateway*.
 
