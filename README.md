@@ -6,7 +6,7 @@ Sample code for the AWS Machine Learning Blog post *Safeguard LLM traffic with A
 - **Gateway side, as code:** YAML files define the LLM provider, both App LLM proxies, and their guardrail policies. The scripts deploy them through the management API of a gateway that runs on your machine.
 - **No stored AWS keys:** your AWS CLI session's temporary credentials only call `sts:AssumeRole` on the gateway role. Every Amazon Bedrock call runs under that role.
 
-![High-level architecture](images/gateway-only/figure-1-architecture.png)
+![High-level architecture](images/figure-1-architecture.png)
 
 ## Layout
 
