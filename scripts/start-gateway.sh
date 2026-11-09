@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Downloads the open-source Choreo AI Gateway, sets it up in standalone mode, and starts it with your
+# Downloads the open-source WSO2 AI Gateway, sets it up in standalone mode, and starts it with your
 # temporary AWS credentials (through run-gateway.sh). Then deploy the provider and proxies with
 # ./scripts/deploy-artifacts.sh.
 # Usage: ./scripts/start-gateway.sh
@@ -10,7 +10,7 @@ source "$(dirname "${BASH_SOURCE[0]}")/common.sh"
 GATEWAY_VERSION="1.2.0"
 GATEWAY_ZIP_URL="https://github.com/wso2/api-platform/releases/download/ai-gateway/v${GATEWAY_VERSION}/wso2apip-ai-gateway-${GATEWAY_VERSION}.zip"
 GATEWAY_ZIP_SHA256="6fe3581223b2522d41a79fdebdfb1f04232f5c35dc8a2daeff54fdc80fce5308"
-GATEWAY_DIR="${ROOT_DIR}/choreo-ai-gateway"
+GATEWAY_DIR="${ROOT_DIR}/wso2-ai-gateway"
 
 # 1. Download the distribution and verify its checksum.
 if [ ! -d "${GATEWAY_DIR}" ]; then
@@ -18,7 +18,7 @@ if [ ! -d "${GATEWAY_DIR}" ]; then
   echo "${GATEWAY_ZIP_SHA256}  ${ROOT_DIR}/gateway.zip" | shasum -a 256 -c -
   # The zip extracts to wso2apip-ai-gateway-<version>; rename it to a version-independent folder.
   (cd "${ROOT_DIR}" && unzip -q gateway.zip && rm gateway.zip \
-    && mv "wso2apip-ai-gateway-${GATEWAY_VERSION}" choreo-ai-gateway)
+    && mv "wso2apip-ai-gateway-${GATEWAY_VERSION}" wso2-ai-gateway)
 fi
 
 # Asks for the management API admin password, without echoing it, and prints it to stdout for the caller.
@@ -53,7 +53,7 @@ if [ ! -f "${GATEWAY_DIR}/api-platform.env" ]; then
   if ! aws secretsmanager describe-secret --secret-id "${ADMIN_SECRET}" >/dev/null 2>&1; then
     admin_password="$(read_admin_password)"
     printf '%s' "${admin_password}" | aws secretsmanager create-secret --name "${ADMIN_SECRET}" \
-      --description "Choreo AI Gateway management API admin password" \
+      --description "WSO2 AI Gateway management API admin password" \
       --secret-string file:///dev/stdin >/dev/null
     unset admin_password
     echo "Stored the admin password in Secrets Manager as ${ADMIN_SECRET}."

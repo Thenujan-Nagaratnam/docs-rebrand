@@ -19,17 +19,17 @@ export AWS_REGION BEDROCK_MODEL_ID GATEWAY_ROLE_ARN \
   BASELINE_GUARDRAIL_ID BASELINE_GUARDRAIL_VERSION SUPPORT_GUARDRAIL_ID SUPPORT_GUARDRAIL_VERSION
 export AWS_DEFAULT_REGION="${AWS_REGION}"
 
-export SECRET_PREFIX="choreo-ai-gateway/apps"
-export ADMIN_SECRET="choreo-ai-gateway/admin-password"
+export SECRET_PREFIX="wso2-ai-gateway/apps"
+export ADMIN_SECRET="wso2-ai-gateway/admin-password"
 export APPS="support-assistant employee-assistant"
 
 # Only these variables are substituted, so other ${...} text stays intact.
 # shellcheck disable=SC2016 # Single quotes are intentional: envsubst expands these names.
 export SUBST_VARS='${AWS_REGION} ${GATEWAY_ROLE_ARN} ${BASELINE_GUARDRAIL_ID} ${BASELINE_GUARDRAIL_VERSION} ${SUPPORT_GUARDRAIL_ID} ${SUPPORT_GUARDRAIL_VERSION}'
 
-# The gateway folder that start-gateway.sh set up (choreo-ai-gateway). Pass it as the first argument.
+# The gateway folder that start-gateway.sh set up (wso2-ai-gateway). Pass it as the first argument.
 gateway_dir() {
-  local dir="${1:?Pass the gateway folder, for example choreo-ai-gateway.}"
+  local dir="${1:?Pass the gateway folder, for example wso2-ai-gateway.}"
   [ -f "${dir}/api-platform.env" ] || { echo "No api-platform.env in ${dir}. Run ./scripts/start-gateway.sh first." >&2; return 1; }
   (cd "${dir}" && pwd)
 }

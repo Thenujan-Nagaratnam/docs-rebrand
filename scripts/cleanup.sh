@@ -16,7 +16,7 @@ if [ -f "${GATEWAY_DIR}/.sample-images" ]; then
 fi
 rm -rf "${ROOT_DIR}/.tools"   # The ap CLI that build-gateway-image.sh downloaded
 
-for secret in $(aws secretsmanager list-secrets --filters Key=name,Values=choreo-ai-gateway/ \
+for secret in $(aws secretsmanager list-secrets --filters Key=name,Values=wso2-ai-gateway/ \
     --query 'SecretList[].Name' --output text); do
   aws secretsmanager delete-secret --secret-id "${secret}" --force-delete-without-recovery >/dev/null
   echo "Deleted secret ${secret}"
