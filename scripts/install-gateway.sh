@@ -34,6 +34,7 @@ if ! aws secretsmanager describe-secret --secret-id "${ADMIN_SECRET}" >/dev/null
     --secret-string file:///dev/stdin >/dev/null
   echo "Stored a generated admin password in Secrets Manager as ${ADMIN_SECRET}."
 fi
+# shellcheck disable=SC2016 # The dollar signs in the sed expression are literal.
 ADMIN_HASH="$(aws secretsmanager get-secret-value --secret-id "${ADMIN_SECRET}" --query SecretString --output text \
   | docker run --rm -i httpd:2.4-alpine htpasswd -niBC 10 admin 2>/dev/null | cut -d: -f2 | tr -d '\r\n' | sed 's/^\$2y\$/$2a$/')"
 [ -n "${ADMIN_HASH}" ] || { echo "Couldn't hash the admin password." >&2; exit 1; }
